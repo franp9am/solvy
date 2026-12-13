@@ -18,6 +18,6 @@
 </nav>
 {% else %}
 {% for member in group_progress.exercises if member.exercise.id == exercise.id %}
-<p class="exercise-position">Příklad {{ member.number_in_group }} z {{ group_progress.exercises|length }}</p>
+<p class="exercise-position">{{ member.number_in_group }} / {{ group_progress.exercises|length }}{% if shows_points %} ({{ exercise.points }} ⭐){% endif %}</p>
 {% endfor %}
 {% endif %}

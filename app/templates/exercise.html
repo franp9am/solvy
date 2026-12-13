@@ -1,7 +1,11 @@
 {% extends "base.html" %}
 {% block content %}
+{% set shows_points = true %}
 {% include "group_steps.html" %}
 {% include "correct_answer_note.html" %}
+{% if topic.is_practised_in_groups %}
+<p class="exercise-points">{{ exercise.points }} ⭐</p>
+{% endif %}
 {% include "exercise_body.html" %}
 {% if rejected_answer is not none %}
 {% if rejected_answer_is_right_but_incomplete %}

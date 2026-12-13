@@ -1,0 +1,268 @@
+{
+  "exercises": [
+    {
+      "id": "cermat-jpz2019-12",
+      "prompt": "Kolik krychliček je třeba přidat k rozestavěné stavbě, aby byla hotová krychle (při dodržení stanovených pravidel) co nejmenší?",
+      "correct_answer": "51",
+      "points": 3,
+      "story": "Na podložce je rozestavěná stavba z krychliček. Tuto stavbu dokončíme podle následujících pravidel:\n– hotová stavba vytvoří krychli;\n– v rozestavěné stavbě se smí přemístit jen jedna krychlička;\n– ke stavbě lze přidat libovolný počet nových krychliček;\n– mezi sousedními krychličkami nesmí být žádné mezery.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-jpz2019-12.png",
+        "credit": "CERMAT, ilustrační test 2019",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5a-2020-13",
+      "prompt": "Jaký je největší možný počet černých puntíků na povrchu tělesa (i zespodu)?",
+      "correct_answer": "20",
+      "points": 3,
+      "story": "Krychle mají na každé stěně jeden puntík. Na každé krychli jsou 2 bílé a 4 černé puntíky. Bílé puntíky jsou na krychli umístěny vždy proti sobě (buď nahoře a dole, nebo vpředu a vzadu, nebo vpravo a vlevo).\nPodle schématu slepíme ze 6 takových krychlí těleso.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5a-2020-13.png",
+        "credit": "CERMAT, přijímací zkouška 2020",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5a-2022-13",
+      "prompt": "Kolik kostek je v tělese vpravo na obrázku otočeno ve směru B (z boku na druhý bok)?",
+      "correct_answer": "2",
+      "points": 3,
+      "story": "Ze stejných kostek tvaru krychle se slepují tělesa. Skrz každou kostku je provrtaný jeden otvor. Kostky v tělese mohou být otočeny třemi směry: otvor směřuje buď zepředu dozadu (P), z boku na druhý bok (B), nebo shora dolů (H).\nOtvory v tělese jsou vyznačeny dvěma způsoby: světlé otvory vedou skrz naskrz celým tělesem, tmavé otvory jsou uvnitř tělesa uzavřeny jinou kostkou.\nV tělese určíme počty kostek otočených v daném směru. Např. v ukázkovém tělese jsou 2 kostky ve směru P, 1 kostka ve směru B a 2 kostky ve směru H.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5a-2022-13.png",
+        "credit": "CERMAT, přijímací zkouška 2022",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5a-2025-13",
+      "prompt": "Kolik teček je na povrchu tělesa?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Kostka tvaru krychle má na třech stěnách po 1 tečce a na zbývajících třech stěnách po 3 tečkách. Součet počtu teček na protějších stěnách je vždy 4. Počet všech teček na povrchu kostky je tedy 12.\nZe tří takových kostek slepíme těleso podle obrázku. Kostky před slepováním vhodně natočíme, aby mělo těleso na svém povrchu co nejméně teček.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5a-2025-13.png",
+        "credit": "CERMAT, přijímací zkouška 2025",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5b-2021-13",
+      "prompt": "Jaké číslo je zakryto kartičkou M?",
+      "correct_answer": "6",
+      "points": 3,
+      "story": "Na podložce vytváříme stavby ze stejně velkých krychliček. Spodní krychlička každého sloupce stojí na podložce a patří do prvního patra stavby.\nStavbu popisuje tabulka. Číslo v tabulce představuje počet krychliček umístěných ve sloupci nad sebou (počet pater). Stavba na ukázce má v prvním patře celkem 6 krychliček, ve druhém 5 krychliček, ve třetím 2 krychličky a ve čtvrtém a pátém po 1 krychličce.\nV tabulce jiné stavby (vpravo) je kartičkou M zakryto jedno číslo. V této stavbě je v nejvyšších třech patrech celkem 9 krychliček.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5b-2021-13.png",
+        "credit": "CERMAT, přijímací zkouška 2021",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5c-2021-13",
+      "prompt": "Kolik nejvíce krychliček mohl Mirek odebrat z Klářiny stavby?",
+      "correct_answer": "5",
+      "points": 3,
+      "story": "Na podložce byla ze stejných krychliček postavena velká krychle, která měla 4 vrstvy po 16 krychličkách.\nKlára odebrala z velké krychle několik krychliček, aby vytvořila stavbu podle nákresu 1.\nMirek odebral z Klářiny stavby několik krychliček, aby vytvořil stavbu podle nákresu 2.\n(Děti krychličky pouze odebíraly, s ostatními krychličkami nehýbaly.)",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5c-2021-13.png",
+        "credit": "CERMAT, přijímací zkouška 2021, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5c-2022-13",
+      "prompt": "Z kolika nejvíce krychliček může být slepeno těleso podle návodu dole na obrázku?",
+      "correct_answer": "15",
+      "points": 3,
+      "story": "Ze stejně velkých krychliček lepíme těleso podle návodu. Návod obsahuje zobrazení tělesa při pohledu zepředu a při pohledu zprava.\nTěleso slepené podle vzorového návodu (VZOR) může obsahovat nejvíce 12 krychliček. Podle téhož návodu je možné slepit i těleso z menšího počtu krychliček (vynechat lze např. některé tmavé krychličky).",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5c-2022-13.png",
+        "credit": "CERMAT, přijímací zkouška 2022, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5c-2025-12",
+      "prompt": "Kolik centimetrů měří vyznačená mravencova trasa?",
+      "correct_answer": "57",
+      "points": 2,
+      "story": "Ze tří stejných kvádrů o rozměrech 7 cm, 5 cm a 4 cm jsme v rohu místnosti postavili stavbu jako na obrázku. Po černě vyznačené trase vedoucí po hranách kvádrů lezl od startu do cíle mravenec.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5c-2025-12.png",
+        "credit": "CERMAT, přijímací zkouška 2025, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5c-2026-11",
+      "prompt": "Kolik krychliček celkem obsahuje Matějova stavba?",
+      "correct_answer": "108",
+      "points": 3,
+      "story": "Matěj postavil stavbu ze stejně velkých krychliček (viz obrázek). Stavba má čtyři patra a v každém patře jsou krychličky naskládány v 5 řadách. Na obrázku dole je zobrazeno 1. patro Matějovy stavby. V každém vyšším patře má kterákoli řada vždy o 2 krychličky méně než řada pod ní.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5c-2026-11.png",
+        "credit": "CERMAT, přijímací zkouška 2026, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5d-2021-10",
+      "prompt": "Kolik ležících dílů stavba obsahuje?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Všechny díly stavebnice jsou pravidelné čtyřboké hranoly s rozměry 1 cm × 1 cm × 2 cm. Ve stavbě, která má podobu tří spojených kvádrů, jsou jednotlivé díly naskládány bez mezer tak, aby stavba obsahovala co největší počet stojících dílů. Stojící díl má dole čtvercovou stěnu, ležící díl nikoli.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5d-2021-10.png",
+        "credit": "CERMAT, přijímací zkouška 2021, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5d-2025-13",
+      "prompt": "Kolik kostek v Jitčině stavbě se dotýkalo podložky?",
+      "correct_answer": "27",
+      "points": 3,
+      "story": "Všechny kostky ve stavebnici jsou stejné a mají tvar krychle. Ze všech kostek stavebnice byla na podložce postavena pyramida (na obrázku vlevo). Jitka pyramidu zbourala a ze všech kostek postavila na podložce stavbu, jaká je naznačena na obrázku vpravo. Žádná stavba neměla mezi kostkami mezery.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5d-2025-13.png",
+        "credit": "CERMAT, přijímací zkouška 2025, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5d-2026-11",
+      "prompt": "Kolik teček je na povrchu toho tělesa, které jich má na svém povrchu nejvíce?",
+      "correct_answer": "26",
+      "points": 3,
+      "story": "Ze stejných krychliček, které mají na každé své stěně po jedné tečce, jsme slepili 5 různých těles (viz obrázek). Každé těleso obsahuje 6 těchto krychliček. Každé slepené těleso jsme si prohlédli ze všech stran (i zespodu) a spočítali počet všech teček na jeho povrchu.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5d-2026-11.png",
+        "credit": "CERMAT, přijímací zkouška 2026, náhradní termín",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5pad18-13",
+      "prompt": "Kolik krychliček v tělese vpravo má právě jednu stěnu obarvenou na šedo?",
+      "correct_answer": "48",
+      "points": 2,
+      "story": "Krychle vlevo byla slepena ze 125 bílých krychliček, má tedy v každé řadě 5 krychliček. Krychle je na povrchu obarvena na šedo. Když se z každého rohu a ze středu každé stěny této krychle odebere jedna krychlička, vznikne těleso vpravo.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5pad18-13.png",
+        "credit": "CERMAT, přijímací zkouška 2018",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5pad23-12",
+      "prompt": "Kolik dílků stavebnice je třeba ke složení nejmenší možné krychle?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Stavebnice obsahuje samé stejné dílky. Každý dílek má tvar kvádru s rozměry 6 cm, 4 cm a 4 cm.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5pad23-12.png",
+        "credit": "CERMAT, přijímací zkouška 2023",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5pid20-11",
+      "prompt": "Kolik krychliček musela Marta odebrat z 1. stavby, aby vytvořila 2. stavbu?",
+      "correct_answer": "20",
+      "points": 3,
+      "story": "Marta postavila na podložce krychli, která měla v každé řadě 4 krychličky. Když z krychle odebrala několik krychliček, vytvořila 1. stavbu. Po odebrání dalších krychliček vytvořila 2. stavbu.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5pid20-11.png",
+        "credit": "CERMAT, ilustrační test 2020",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5-2021-13",
+      "prompt": "O kolik se liší součet všech zapsaných čísel 4 (pohled zleva) od součtu všech zapsaných čísel 1 (pohled zepředu)?",
+      "correct_answer": "34",
+      "points": 3,
+      "story": "Na podložce postavíme stavbu ze stejných krychliček. Každá krychlička má 6 stěn. Při pohledu na stavbu z různých stran jsou některé stěny krychliček viditelné a jiné nejsou.\n\nNa všechny stěny viditelné při pohledu na stavbu zepředu napíšeme číslo 1, na stěny viditelné zezadu číslo 2, na stěny viditelné zprava číslo 3, na stěny viditelné zleva číslo 4 a na stěny viditelné shora číslo 5. Na ostatní stěny žádná čísla nezapisujeme.\n\nU stavby VZOR sestavené z 8 krychliček je každé z čísel 1–5 zapsáno pětkrát. Např. na stěnách viditelných při pohledu zprava je zapsáno celkem pět čísel 3, jejichž součet je 15.\n\nVáclav postavil na podložce stavbu ze 16 stejných krychliček a zapsal na ni čísla podle zadání.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5-2021-13.png",
+        "credit": "CERMAT, přijímací zkouška 2021",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5-2023-12",
+      "prompt": "Kolik tyček leží na hranách Filipovy krychle?",
+      "correct_answer": "36",
+      "points": 2,
+      "story": "Stavebnice obsahuje stejně dlouhé dřevěné tyčky a plastové kuličky se šesti dírami, do nichž lze tyčky připevňovat.\n\nDenisa vytvořila z 8 kuliček a 12 tyček model nejmenší možné krychle.\n\nEmil vytvořil model druhé nejmenší krychle. Jeho model obsahuje celkem 27 kuliček a 54 tyček, z nichž pouze tyčky znázorněné černou barvou leží na hranách této krychle.\n\nFilip vytvořil stejným způsobem model třetí nejmenší krychle. Ten obsahuje celkem 144 tyček.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5-2023-12.png",
+        "credit": "CERMAT, přijímací zkouška 2023",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5-2019-1term-13",
+      "prompt": "Kolik puntíků je na 3. tělese?",
+      "correct_answer": "36",
+      "points": 3,
+      "story": "Z malých krychliček byly slepeny tři stejné kvádry. Z každého kvádru jsme odstranili dvě malé krychličky a vytvořili tak tři nová tělesa.\n\nNa každé nové těleso jsme doprostřed každého čtverečku na jeho povrchu (i zespodu) nalepili jeden černý puntík.\n\nNa obrázku je nahoře jeden z kvádrů a dole 3. těleso.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5-2019-1term-13.png",
+        "credit": "CERMAT, přijímací zkouška 2019",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-m5-2019-2term-13",
+      "prompt": "Jaký je součet čísel zakrytých kartičkami L a M?",
+      "correct_answer": "5",
+      "points": 2,
+      "story": "Na podložce stavíme různé stavby ze stejných krychliček. Každá krychlička stavby stojí buď na podložce, nebo na jiné krychličce.\n\nStavbu z krychliček popisujeme dvěma plánky. Na prvním plánku jsou v jednotlivých polích uvedeny počty krychliček nad sebou při pohledu shora. Na druhém plánku jsou počty krychliček za sebou při pohledu zepředu. Nahoře na obrázku je vzor: oba plánky a stavba.\n\nNa plánkách jiné stavby (dole na obrázku) jsou tři čísla zakryta šedými kartičkami K, L, M.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-m5-2019-2term-13.png",
+        "credit": "CERMAT, přijímací zkouška 2019",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-ma-2017-5b-13",
+      "prompt": "U kolika staveb je možné použít dvakrát třetí díl stavebnice (a případně i jiné díly)?",
+      "correct_answer": "3",
+      "points": 3,
+      "story": "Čtyři různé díly stavebnice jsou složené z 1–4 kostek (nahoře na obrázku).\n\nZ těchto dílů je možné postavit několika způsoby pět staveb, které jsou dole na obrázku.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-ma-2017-5b-13.png",
+        "credit": "CERMAT, přijímací zkouška 2017",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-ma-2018-5b-12",
+      "prompt": "Kolik krychliček zbyde v krychli po vytvoření všech 9 otvorů?",
+      "correct_answer": "89",
+      "points": 3,
+      "story": "V krychli slepené ze 125 krychliček (po 5 v každé řadě) se vytvoří 9 otvorů skrz naskrz (ústí každého otvoru je vyznačeno tmavě).\n\nV první fázi se vytvoří svislé otvory tak, že se vytlačí celkem 15 krychliček ze tří svislých sloupců. Ve druhé fázi se prorazí tři otvory směřující zepředu dozadu. Ve třetí fázi se vytlačí poslední krychličky tak, aby vznikly tři otvory směřující zprava doleva.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-ma-2018-5b-12.png",
+        "credit": "CERMAT, přijímací zkouška 2018",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    },
+    {
+      "id": "cermat-ma-it-jpz17-8leta-13",
+      "prompt": "Kolik kostek se dotýká alespoň jedné stěny místnosti?",
+      "correct_answer": "17",
+      "points": 2,
+      "story": "V rohu místnosti je postavena stavba z dřevěných kostek. Stavba stojí na podlaze, dotýká se dvou stěn místnosti a mezi kostkami nejsou žádné mezery.",
+      "illustration": {
+        "static_path": "illustrations/cermat/cermat-ma-it-jpz17-8leta-13.png",
+        "credit": "CERMAT, ilustrační test 2017",
+        "source_url": "https://prijimacky.cermat.gov.cz/menu/testova-zadani-k-procvicovani/testova-zadani-v-pdf/osmilete-obory-matematika.html"
+      }
+    }
+  ]
+}

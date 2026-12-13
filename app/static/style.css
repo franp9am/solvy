@@ -220,6 +220,7 @@ td {
 }
 
 .exercise-story {
+  white-space: pre-line;
   padding: 1rem 1.25rem;
   border-radius: 0.75rem;
   background: var(--surface);
@@ -492,6 +493,12 @@ body:has(.construction) main {
 .exercise-position {
   color: var(--muted);
   text-align: center;
+}
+
+.exercise-points {
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.9rem;
 }
 
 .form-note {

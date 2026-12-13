@@ -86,7 +86,15 @@ TOPICS = [
         is_practised_in_groups=True,
         answers_are_whole_numbers=True,
     ),
-    load_topic("construction", Subject.MATH, "Rýsování", answer_placeholder=None),
+    load_topic("construction-basics", Subject.MATH, "Geometrie – základy", answer_placeholder=None),
+    load_topic("construction", Subject.MATH, "Geometrie – naostro", answer_placeholder=None),
+    load_topic(
+        "cube-buildings",
+        Subject.MATH,
+        "Krychlové stavby",
+        answer_placeholder="číslo",
+        answers_are_whole_numbers=True,
+    ),
     load_topic("i-or-y", Subject.CZECH, "Vyjmenovaná slova", answer_placeholder="i, í, y nebo ý"),
 ]
 

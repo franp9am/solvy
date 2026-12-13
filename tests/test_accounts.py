@@ -208,3 +208,17 @@ def test_same_child_name_twice_is_refused():
     register(parent_browser, "tata")
     add_child_and_read_login_link(parent_browser, "Anička")
     assert "už máte" in parent_browser.post("/children", data={"name": "Anička"}).text
+
+
+@pytest.mark.parametrize("topic", TOPICS, ids=lambda topic: topic.id)
+def test_exercise_page_shows_points_the_exercise_is_worth(topic):
+    parent_browser = new_browser()
+    register(parent_browser, "tata")
+    child_browser = new_browser()
+    child_browser.get(add_child_and_read_login_link(parent_browser, "Anička"))
+    exercise = topic.exercises[0]
+    page = child_browser.get(f"/topics/{topic.id}/exercises/{exercise.id}").text
+    if topic.is_practised_in_groups:
+        assert f"{exercise.points} ⭐" in page
+    else:
+        assert f"1 / {len(topic.exercises)} ({exercise.points} ⭐)" in page
