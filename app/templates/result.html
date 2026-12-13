@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+{% include "group_steps.html" %}
+{% include "exercise_body.html" %}
+{% include "correct_answer_note.html" %}
+{% include "reward_picture.html" %}
+<div class="topic-list">
+  {% if group_progress.first_unsolved_exercise %}
+  <a class="topic-card" href="/topics/{{ topic.id }}/exercises/{{ group_progress.first_unsolved_exercise.id }}" autofocus>Další příklad</a>
+  {% elif group_progress.next_group_exercises %}
+  <a class="topic-card" href="/topics/{{ topic.id }}/exercises/{{ group_progress.next_group_exercises[0].id }}" autofocus>
+    {% if group_progress.next_group_exercises|length == group_progress.exercises|length %}
+    Další {{ group_progress.next_group_exercises|length }}
+    {% else %}
+    Další příklady
+    {% endif %}
+  </a>
+  {% endif %}
+  <a class="quiet-link" href="/topics">Zpět na témata</a>
+</div>
+{% endblock %}

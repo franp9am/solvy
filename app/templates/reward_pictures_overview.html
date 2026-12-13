@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+{% for topic in topics_with_reward_pictures %}
+<h1>{{ topic.title }}: obrázky za odměnu</h1>
+{% for picture in topic.reward_pictures %}
+<article class="reward-picture-overview">
+  <img src="/static/{{ picture.static_path }}" alt="">
+  <div>
+    <p><strong>{{ loop.index }}.</strong> {{ picture.caption }}</p>
+    <p class="picture-credit"><a href="{{ picture.source_url }}">{{ picture.credit }}</a></p>
+  </div>
+</article>
+{% endfor %}
+{% endfor %}
+{% endblock %}

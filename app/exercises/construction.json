@@ -1,0 +1,5705 @@
+{
+  "exercises": [
+    {
+      "id": "triangle-on-circle-with-midpoint-2022",
+      "prompt": "Sestroj vrcholy Q, R trojúhelníku PQR a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body P, S a přímka q. Bod P je vrchol trojúhelníku PQR. Na přímce q leží vrchol Q tohoto trojúhelníku. Vrcholy P a Q leží na téže kružnici se středem S. Bod S je zároveň středem strany QR.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.76,
+          "points": [
+            {
+              "label": "P",
+              "position": {
+                "x": 2.612,
+                "y": 8.34
+              },
+              "label_position": {
+                "x": 2.57,
+                "y": 8.868
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 6.147,
+                "y": 5.396
+              },
+              "label_position": {
+                "x": 6.2,
+                "y": 5.926
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "q",
+              "start": {
+                "x": 2.212,
+                "y": 10.219
+              },
+              "end": {
+                "x": 13.582,
+                "y": 5.675
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.412,
+                "y": 6.151
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.612,
+                "y": 8.34
+              },
+              {
+                "x": 4.043232,
+                "y": 9.487151
+              },
+              {
+                "x": 8.250768,
+                "y": 1.304849
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 2.612,
+                "y": 8.34
+              },
+              {
+                "x": 10.490984,
+                "y": 6.910319
+              },
+              {
+                "x": 1.803016,
+                "y": 3.881681
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-cut-by-line-2022",
+      "prompt": "Sestroj vrcholy B, C, D čtverce ABCD a čtverec obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body A, T, V a přímka p procházející body T, V. Bod A je vrchol čtverce ABCD. Přímka p protíná stranu AB tohoto čtverce v bodě T a stranu CD v bodě V.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.26,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 5.775,
+                "y": 7.976
+              },
+              "label_position": {
+                "x": 5.734,
+                "y": 8.51
+              }
+            },
+            {
+              "label": "T",
+              "position": {
+                "x": 9.946,
+                "y": 6.54
+              },
+              "label_position": {
+                "x": 9.98,
+                "y": 6.295
+              }
+            },
+            {
+              "label": "V",
+              "position": {
+                "x": 5.57,
+                "y": 2.391
+              },
+              "label_position": {
+                "x": 5.618,
+                "y": 2.146
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 5.57,
+                "y": 2.391
+              },
+              "end": {
+                "x": 9.946,
+                "y": 6.54
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 11.299,
+                "y": 8.292
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 5.775,
+                "y": 7.976
+              },
+              {
+                "x": 10.831259,
+                "y": 6.235221
+              },
+              {
+                "x": 9.09048,
+                "y": 1.178962
+              },
+              {
+                "x": 4.034221,
+                "y": 2.919741
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-in-circle-with-perpendicular-2022",
+      "prompt": "Sestroj vrcholy L, M trojúhelníku KLM a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body K, S a přímka q procházející bodem K. Bod K je vrchol trojúhelníku KLM. Všechny tři vrcholy K, L, M tohoto trojúhelníku leží na kružnici se středem S. Na přímce q leží ještě druhý vrchol trojúhelníku KLM a třetí vrchol leží na přímce s, která prochází bodem S a je kolmá k přímce q.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.76,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 4.859,
+                "y": 5.957
+              },
+              "label_position": {
+                "x": 4.694,
+                "y": 6.536
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 8.565,
+                "y": 4.954
+              },
+              "label_position": {
+                "x": 8.629,
+                "y": 5.481
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "q",
+              "start": {
+                "x": 4.859,
+                "y": 5.957
+              },
+              "end": {
+                "x": 11.656,
+                "y": 9.009
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.577,
+                "y": 5.365
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.859,
+                "y": 5.957
+              },
+              {
+                "x": 10.277735,
+                "y": 8.390129
+              },
+              {
+                "x": 10.137675,
+                "y": 1.451552
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.859,
+                "y": 5.957
+              },
+              {
+                "x": 10.277735,
+                "y": 8.390129
+              },
+              {
+                "x": 6.992325,
+                "y": 8.456448
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-between-parallels-2022",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body A, X a rovnoběžné přímky c, p. Bod A je vrchol obdélníku ABCD. Bod X leží uvnitř strany AB obdélníku. Na přímce c leží vrchol C obdélníku ABCD a na přímce p jeden ze zbývajících dvou vrcholů obdélníku.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.27,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 4.514,
+                "y": 7.147
+              },
+              "label_position": {
+                "x": 4.468,
+                "y": 7.688
+              }
+            },
+            {
+              "label": "X",
+              "position": {
+                "x": 7.888,
+                "y": 5.521
+              },
+              "label_position": {
+                "x": 7.856,
+                "y": 6.066
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "c",
+              "start": {
+                "x": 0.656,
+                "y": 1.314
+              },
+              "end": {
+                "x": 14.157,
+                "y": 1.314
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 0.808,
+                "y": 1.734
+              }
+            },
+            {
+              "label": "p",
+              "start": {
+                "x": 0.656,
+                "y": 3.42
+              },
+              "end": {
+                "x": 14.157,
+                "y": 3.42
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 0.829,
+                "y": 3.833
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.514,
+                "y": 7.147
+              },
+              {
+                "x": 12.24764,
+                "y": 3.42
+              },
+              {
+                "x": 11.232715,
+                "y": 1.314
+              },
+              {
+                "x": 3.499075,
+                "y": 5.041
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.514,
+                "y": 7.147
+              },
+              {
+                "x": 8.884015,
+                "y": 5.041
+              },
+              {
+                "x": 7.087897,
+                "y": 1.314
+              },
+              {
+                "x": 2.717882,
+                "y": 3.42
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-on-crossing-lines-2025",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod R a přímky p, q, které se protínají v bodě A. Bod A je vrchol obdélníku ABCD. Na jedné z přímek p, q leží vrchol B a na druhé přímce vrchol C tohoto obdélníku. Bodem R prochází strana BC obdélníku ABCD.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.76,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 3.928,
+                "y": 7.406
+              },
+              "label_position": {
+                "x": 4.078,
+                "y": 7.926
+              }
+            },
+            {
+              "label": "R",
+              "position": {
+                "x": 6.816,
+                "y": 4.312
+              },
+              "label_position": {
+                "x": 7.015,
+                "y": 4.066
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 3.928,
+                "y": 7.406
+              },
+              "end": {
+                "x": 13.405,
+                "y": 5.227
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 1.598,
+                "y": 8.349
+              }
+            },
+            {
+              "label": "q",
+              "start": {
+                "x": 3.928,
+                "y": 7.406
+              },
+              "end": {
+                "x": 6.509,
+                "y": 0.606
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 3.63,
+                "y": 9.027
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.928,
+                "y": 7.406
+              },
+              {
+                "x": 7.346659,
+                "y": 6.619965
+              },
+              {
+                "x": 6.169535,
+                "y": 1.500367
+              },
+              {
+                "x": 2.750876,
+                "y": 2.286403
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 3.928,
+                "y": 7.406
+              },
+              {
+                "x": 5.318144,
+                "y": 3.743475
+              },
+              {
+                "x": 10.802941,
+                "y": 5.825279
+              },
+              {
+                "x": 9.412797,
+                "y": 9.487803
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-vertices-equally-far-2025",
+      "prompt": "Sestroj vrcholy trojúhelníku EFG a trojúhelník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží bod S a různoběžné přímky m, n. Na přímce m leží strana EF trojúhelníku EFG a na přímce n leží strana EG tohoto trojúhelníku. Bod S má od všech tří vrcholů trojúhelníku EFG stejnou vzdálenost.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 7.77,
+          "points": [
+            {
+              "label": "S",
+              "position": {
+                "x": 7.509,
+                "y": 2.252
+              },
+              "label_position": {
+                "x": 7.533,
+                "y": 2.009
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "m",
+              "start": {
+                "x": 1.93,
+                "y": 4.217
+              },
+              "end": {
+                "x": 11.218,
+                "y": 7.103
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.15,
+                "y": 4.69
+              }
+            },
+            {
+              "label": "n",
+              "start": {
+                "x": 1.905,
+                "y": 6.263
+              },
+              "end": {
+                "x": 12.904,
+                "y": 0.605
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.088,
+                "y": 6.567
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.394012,
+                "y": 4.982626
+              },
+              {
+                "x": 8.527923,
+                "y": 6.26713
+              },
+              {
+                "x": 11.541863,
+                "y": 1.305697
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-from-midpoints-2026",
+      "prompt": "Sestroj vrchol C, střed P a vrchol B a trojúhelník ABC obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body A, S a přímka p procházející bodem A. Bod A je vrchol trojúhelníku ABC. Bod S je střed strany AC tohoto trojúhelníku. Na přímce p leží střed P strany BC trojúhelníku ABC. Body P a S mají od vrcholu C stejnou vzdálenost.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.76,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 2.646,
+                "y": 6.502
+              },
+              "label_position": {
+                "x": 2.533,
+                "y": 7.012
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 4.877,
+                "y": 3.977
+              },
+              "label_position": {
+                "x": 4.882,
+                "y": 3.724
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 2.646,
+                "y": 6.502
+              },
+              "end": {
+                "x": 12.626,
+                "y": 2.158
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 12.599,
+                "y": 2.535
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.646,
+                "y": 6.502
+              },
+              {
+                "x": 6.085324,
+                "y": 8.112787
+              },
+              {
+                "x": 7.108,
+                "y": 1.452
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 2.646,
+                "y": 6.502
+              },
+              {
+                "x": 12.679777,
+                "y": 5.242415
+              },
+              {
+                "x": 7.108,
+                "y": 1.452
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-vertices-equally-far-2026",
+      "prompt": "Sestroj všechny vrcholy obdélníku KLMN a obdélník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body U, V a přímka k. Bod U leží uvnitř strany KN obdélníku KLMN. Na přímce k leží strana KL tohoto obdélníku. Všechny čtyři vrcholy obdélníku KLMN mají od bodu V stejnou vzdálenost.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.26,
+          "points": [
+            {
+              "label": "U",
+              "position": {
+                "x": 2.039,
+                "y": 5.002
+              },
+              "label_position": {
+                "x": 2.187,
+                "y": 4.753
+              }
+            },
+            {
+              "label": "V",
+              "position": {
+                "x": 5.942,
+                "y": 4.961
+              },
+              "label_position": {
+                "x": 5.981,
+                "y": 4.718
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "k",
+              "start": {
+                "x": 1.153,
+                "y": 8.57
+              },
+              "end": {
+                "x": 13.645,
+                "y": 5.064
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.495,
+                "y": 5.551
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.902579,
+                "y": 8.078964
+              },
+              {
+                "x": 10.159933,
+                "y": 6.042118
+              },
+              {
+                "x": 8.981421,
+                "y": 1.843036
+              },
+              {
+                "x": 1.724067,
+                "y": 3.879882
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-isosceles-triangles-2026",
+      "prompt": "Sestroj vrchol C a oba trojúhelníky ABC a BCD obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body A, B, D. Body A, B jsou vrcholy trojúhelníku ABC, jehož strany AB a AC mají stejnou délku. Body B, D jsou vrcholy trojúhelníku BCD, jehož strany BD a CD mají stejnou délku. Úsečka BC je společnou stranou obou trojúhelníků ABC a BCD.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.76,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 6.338,
+                "y": 4.753
+              },
+              "label_position": {
+                "x": 6.364,
+                "y": 4.507
+              }
+            },
+            {
+              "label": "B",
+              "position": {
+                "x": 4.591,
+                "y": 9.266
+              },
+              "label_position": {
+                "x": 4.575,
+                "y": 9.799
+              }
+            },
+            {
+              "label": "D",
+              "position": {
+                "x": 13.093,
+                "y": 2.355
+              },
+              "label_position": {
+                "x": 13.106,
+                "y": 2.109
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.338,
+                "y": 4.753
+              },
+              {
+                "x": 4.591,
+                "y": 9.266
+              },
+              {
+                "x": 2.136453,
+                "y": 2.351712
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.591,
+                "y": 9.266
+              },
+              {
+                "x": 2.136453,
+                "y": 2.351712
+              },
+              {
+                "x": 13.093,
+                "y": 2.355
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-with-side-halved-by-line-2026",
+      "prompt": "Sestroj střed P a vrcholy K, M, N čtverce KLMN a čtverec obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod L a přímka p. Bod L je vrchol čtverce KLMN. Přímka p je kolmá ke straně LM tohoto čtverce a protíná ji v bodě P. Bod P je střed strany LM čtverce KLMN.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.76,
+          "points": [
+            {
+              "label": "L",
+              "position": {
+                "x": 8.477,
+                "y": 7.193
+              },
+              "label_position": {
+                "x": 8.403,
+                "y": 7.727
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 0.656,
+                "y": 6.581
+              },
+              "end": {
+                "x": 14.157,
+                "y": 3.222
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.993,
+                "y": 3.624
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 13.294473,
+                "y": 5.99443
+              },
+              {
+                "x": 8.477,
+                "y": 7.193
+              },
+              {
+                "x": 7.27843,
+                "y": 2.375527
+              },
+              {
+                "x": 12.095903,
+                "y": 1.176957
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 3.659527,
+                "y": 8.39157
+              },
+              {
+                "x": 8.477,
+                "y": 7.193
+              },
+              {
+                "x": 7.27843,
+                "y": 2.375527
+              },
+              {
+                "x": 2.460957,
+                "y": 3.574097
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-side-twice-as-long-2020",
+      "prompt": "Sestroj vrchol P trojúhelníku NOP a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímka p a body N, O. Body N, O jsou vrcholy trojúhelníku NOP. Vrchol P tohoto trojúhelníku leží na přímce p. Délka strany NO je polovinou délky strany OP.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.26,
+          "points": [
+            {
+              "label": "N",
+              "position": {
+                "x": 9.287,
+                "y": 3.076
+              },
+              "label_position": {
+                "x": 9.096,
+                "y": 2.845
+              }
+            },
+            {
+              "label": "O",
+              "position": {
+                "x": 8.872,
+                "y": 5.542
+              },
+              "label_position": {
+                "x": 8.789,
+                "y": 6.08
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 1.656,
+                "y": 6.648
+              },
+              "end": {
+                "x": 14.843,
+                "y": 3.339
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 14.714,
+                "y": 3.741
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 9.287,
+                "y": 3.076
+              },
+              {
+                "x": 8.872,
+                "y": 5.542
+              },
+              {
+                "x": 3.900197,
+                "y": 6.084866
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 9.287,
+                "y": 3.076
+              },
+              {
+                "x": 8.872,
+                "y": 5.542
+              },
+              {
+                "x": 13.511091,
+                "y": 3.673215
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-point-as-far-as-vertex-2026",
+      "prompt": "Sestroj vrcholy obdélníku EFGH a obdélník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží bod T a přímky k, p. Na přímce p leží strana EF obdélníku EFGH a bod T leží uvnitř strany EH. Body T a F mají od vrcholu E stejnou vzdálenost. Na přímce k leží vrchol G obdélníku EFGH.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "T",
+              "position": {
+                "x": 7.735,
+                "y": 2.784
+              },
+              "label_position": {
+                "x": 7.687,
+                "y": 2.539
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "k",
+              "start": {
+                "x": 1.654,
+                "y": 6.624
+              },
+              "end": {
+                "x": 13.155,
+                "y": 2.038
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 12.973,
+                "y": 2.578
+              }
+            },
+            {
+              "label": "p",
+              "start": {
+                "x": 1.707,
+                "y": 3.763
+              },
+              "end": {
+                "x": 11.045,
+                "y": 8.106
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 11.063,
+                "y": 7.827
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.288635,
+                "y": 5.893868
+              },
+              {
+                "x": 9.398503,
+                "y": 7.340232
+              },
+              {
+                "x": 11.570698,
+                "y": 2.669737
+              },
+              {
+                "x": 8.460831,
+                "y": 1.223372
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-from-equilateral-triangle-2026",
+      "prompt": "Sestroj vrcholy B, C trojúhelníku ABC a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body A, M. Body A, M jsou vrcholy rovnostranného trojúhelníku AMC. Body A, C jsou zároveň vrcholy trojúhelníku ABC. Bod M leží uvnitř strany BC trojúhelníku ABC a strana BC je dvakrát delší než strana AC.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.76,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 4.611,
+                "y": 7.54
+              },
+              "label_position": {
+                "x": 4.595,
+                "y": 8.069
+              }
+            },
+            {
+              "label": "M",
+              "position": {
+                "x": 7.221,
+                "y": 4.843
+              },
+              "label_position": {
+                "x": 7.454,
+                "y": 4.612
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.611,
+                "y": 7.54
+              },
+              {
+                "x": 6.190329,
+                "y": 1.234174
+              },
+              {
+                "x": 8.251671,
+                "y": 8.451826
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.611,
+                "y": 7.54
+              },
+              {
+                "x": 10.861671,
+                "y": 5.754826
+              },
+              {
+                "x": 3.580329,
+                "y": 3.931174
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-next-to-equilateral-triangle-2021",
+      "prompt": "Sestroj vrcholy C, D, E trojúhelníku CDE a trojúhelník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží přímka p a přímka AB. Úsečka AB tvoří jednu stranu rovnostranného trojúhelníku ABC. Vrchol C trojúhelníku ABC je současně vrcholem trojúhelníku CDE. Strany CD a CE trojúhelníku CDE mají stejnou délku jako úsečka AB. Strana DE leží na přímce p.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.0,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 4.375,
+                "y": 6.858
+              },
+              "label_position": {
+                "x": 4.4,
+                "y": 7.445
+              }
+            },
+            {
+              "label": "B",
+              "position": {
+                "x": 8.372,
+                "y": 6.858
+              },
+              "label_position": {
+                "x": 8.425,
+                "y": 7.449
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 2.234,
+                "y": 0.7
+              },
+              "end": {
+                "x": 13.766,
+                "y": 4.055
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.637,
+                "y": 4.411
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 4.375,
+                "y": 6.858
+              },
+              "end": {
+                "x": 8.372,
+                "y": 6.858
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 8.372,
+                "y": 6.858
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.3735,
+                "y": 3.396496
+              },
+              {
+                "x": 3.190922,
+                "y": 0.978397
+              },
+              {
+                "x": 10.356571,
+                "y": 3.063096
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-side-on-one-line-2021",
+      "prompt": "Sestroj vrcholy L, M, N obdélníku KLMN a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod K a přímky a, b. Bod K je vrchol obdélníku KLMN. Jedna strana tohoto obdélníku leží na některé z přímek a, b a zbývající vrchol obdélníku leží na druhé z těchto přímek.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.26,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 11.948,
+                "y": 3.407
+              },
+              "label_position": {
+                "x": 11.93,
+                "y": 3.917
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "a",
+              "start": {
+                "x": 2.273,
+                "y": 2.055
+              },
+              "end": {
+                "x": 10.76,
+                "y": 7.914
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.442,
+                "y": 1.949
+              }
+            },
+            {
+              "label": "b",
+              "start": {
+                "x": 2.244,
+                "y": 3.205
+              },
+              "end": {
+                "x": 14.348,
+                "y": 0.605
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.318,
+                "y": 3.631
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 11.948,
+                "y": 3.407
+              },
+              {
+                "x": 9.457393,
+                "y": 7.014745
+              },
+              {
+                "x": 6.931342,
+                "y": 5.270886
+              },
+              {
+                "x": 9.421949,
+                "y": 1.663141
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 11.948,
+                "y": 3.407
+              },
+              {
+                "x": 11.478518,
+                "y": 1.221379
+              },
+              {
+                "x": 5.593188,
+                "y": 2.485578
+              },
+              {
+                "x": 6.06267,
+                "y": 4.671198
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-vertex-as-far-as-another-2025",
+      "prompt": "Sestroj vrcholy L, M, N obdélníku KLMN a obdélník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží bod R a přímka m procházející bodem K. Bod K je vrchol obdélníku KLMN. Na přímce m leží vrchol M tohoto obdélníku. Přitom úsečka MR má stejnou délku jako úsečka KR. Vrchol L obdélníku KLMN leží na přímce KR.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.26,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 4.494,
+                "y": 7.526
+              },
+              "label_position": {
+                "x": 4.81,
+                "y": 7.847
+              }
+            },
+            {
+              "label": "R",
+              "position": {
+                "x": 8.377,
+                "y": 6.092
+              },
+              "label_position": {
+                "x": 8.357,
+                "y": 6.627
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "m",
+              "start": {
+                "x": 4.494,
+                "y": 7.526
+              },
+              "end": {
+                "x": 10.495,
+                "y": 0.605
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 10.617,
+                "y": 1.024
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.494,
+                "y": 7.526
+              },
+              {
+                "x": 10.457262,
+                "y": 5.323755
+              },
+              {
+                "x": 9.246413,
+                "y": 2.045005
+              },
+              {
+                "x": 3.283151,
+                "y": 4.24725
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-from-midpoints-of-sides-2021",
+      "prompt": "Sestroj vrcholy obdélníku ABCD a obdélník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body N, O, P. Body N, O jsou středy protějších stran AB a CD obdélníku ABCD a bod P leží na straně BC tohoto obdélníku.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "N",
+              "position": {
+                "x": 8.37,
+                "y": 5.785
+              },
+              "label_position": {
+                "x": 8.257,
+                "y": 6.312
+              }
+            },
+            {
+              "label": "O",
+              "position": {
+                "x": 7.342,
+                "y": 2.966
+              },
+              "label_position": {
+                "x": 7.238,
+                "y": 3.504
+              }
+            },
+            {
+              "label": "P",
+              "position": {
+                "x": 12.799,
+                "y": 3.358
+              },
+              "label_position": {
+                "x": 12.708,
+                "y": 3.896
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.679682,
+                "y": 7.49541
+              },
+              {
+                "x": 13.060318,
+                "y": 4.07459
+              },
+              {
+                "x": 12.032318,
+                "y": 1.25559
+              },
+              {
+                "x": 2.651682,
+                "y": 4.67641
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-vertex-twice-as-far-2022",
+      "prompt": "Sestroj vrcholy A, B, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímky a, b, které se protínají v bodě C. Na přímce b leží bod M. Bod C je vrchol obdélníku ABCD. Vrchol A tohoto obdélníku leží na přímce a. Úsečka AM je dvakrát delší než úsečka CM. Vrchol B obdélníku ABCD leží na přímce b.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.26,
+          "points": [
+            {
+              "label": "C",
+              "position": {
+                "x": 5.763,
+                "y": 5.711
+              },
+              "label_position": {
+                "x": 5.882,
+                "y": 6.236
+              }
+            },
+            {
+              "label": "M",
+              "position": {
+                "x": 7.087,
+                "y": 3.022
+              },
+              "label_position": {
+                "x": 6.673,
+                "y": 2.987
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "a",
+              "start": {
+                "x": 5.763,
+                "y": 5.711
+              },
+              "end": {
+                "x": 14.157,
+                "y": 4.32
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.993,
+                "y": 4.73
+              }
+            },
+            {
+              "label": "b",
+              "start": {
+                "x": 5.763,
+                "y": 5.711
+              },
+              "end": {
+                "x": 7.087,
+                "y": 3.022
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 8.438,
+                "y": 1.026
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.081872,
+                "y": 6.321013
+              },
+              {
+                "x": 4.802959,
+                "y": 7.660812
+              },
+              {
+                "x": 5.763,
+                "y": 5.711
+              },
+              {
+                "x": 3.041914,
+                "y": 4.371201
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 12.888743,
+                "y": 4.530167
+              },
+              {
+                "x": 7.6214,
+                "y": 1.936652
+              },
+              {
+                "x": 5.763,
+                "y": 5.711
+              },
+              {
+                "x": 11.030343,
+                "y": 8.304515
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-with-two-of-three-points-on-sides-2023",
+      "prompt": "Sestroj všechny vrcholy čtverce ABCD a čtverec obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body P, Q, R a přímka a. Na přímce a leží strana AB čtverce ABCD. Dva ze tří bodů P, Q, R leží uvnitř dvou různých stran tohoto čtverce a třetí bod leží vně čtverce ABCD.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 7.76,
+          "points": [
+            {
+              "label": "P",
+              "position": {
+                "x": 5.202,
+                "y": 3.483
+              },
+              "label_position": {
+                "x": 4.879,
+                "y": 3.629
+              }
+            },
+            {
+              "label": "Q",
+              "position": {
+                "x": 6.172,
+                "y": 2.548
+              },
+              "label_position": {
+                "x": 5.979,
+                "y": 2.303
+              }
+            },
+            {
+              "label": "R",
+              "position": {
+                "x": 10.271,
+                "y": 5.112
+              },
+              "label_position": {
+                "x": 10.597,
+                "y": 5.262
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "a",
+              "start": {
+                "x": 2.155,
+                "y": 5.153
+              },
+              "end": {
+                "x": 12.654,
+                "y": 7.012
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.328,
+                "y": 5.598
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.822666,
+                "y": 5.625349
+              },
+              {
+                "x": 8.038124,
+                "y": 6.194692
+              },
+              {
+                "x": 8.607467,
+                "y": 2.979235
+              },
+              {
+                "x": 5.392009,
+                "y": 2.409891
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 5.602657,
+                "y": 5.763458
+              },
+              {
+                "x": 10.017245,
+                "y": 6.545124
+              },
+              {
+                "x": 10.798911,
+                "y": 2.130536
+              },
+              {
+                "x": 6.384323,
+                "y": 1.34887
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-equilateral-part-2025",
+      "prompt": "Sestroj bod S a vrchol L trojúhelníku KLM a trojúhelník KLM obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body K, M. Body K, M jsou vrcholy trojúhelníku KLM. Střed strany LM tohoto trojúhelníku je bod S. Přitom trojúhelník KMS je rovnostranný.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 7.76,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 7.383,
+                "y": 4.072
+              },
+              "label_position": {
+                "x": 7.583,
+                "y": 4.596
+              }
+            },
+            {
+              "label": "M",
+              "position": {
+                "x": 6.115,
+                "y": 1.876
+              },
+              "label_position": {
+                "x": 5.923,
+                "y": 1.632
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.383,
+                "y": 4.072
+              },
+              {
+                "x": 11.186584,
+                "y": 1.87576
+              },
+              {
+                "x": 6.115,
+                "y": 1.876
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.383,
+                "y": 4.072
+              },
+              {
+                "x": 3.579416,
+                "y": 6.26824
+              },
+              {
+                "x": 6.115,
+                "y": 1.876
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-with-vertices-equally-far-from-point-2025",
+      "prompt": "Sestroj vrcholy B, C, D čtverce ABCD a čtverec obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod A a přímka p procházející bodem R. Bod A je vrchol čtverce ABCD. Na přímce p leží vrchol B tohoto čtverce. Bod R má od obou vrcholů A i B stejnou vzdálenost. Bod R neleží uvnitř čtverce ABCD.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.26,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 6.016,
+                "y": 5.401
+              },
+              "label_position": {
+                "x": 5.946,
+                "y": 5.163
+              }
+            },
+            {
+              "label": "R",
+              "position": {
+                "x": 7.54,
+                "y": 7.651
+              },
+              "label_position": {
+                "x": 7.578,
+                "y": 8.228
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.54,
+                "y": 7.651
+              },
+              "end": {
+                "x": 13.405,
+                "y": 7.06
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.234,
+                "y": 7.491
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.016,
+                "y": 5.401
+              },
+              {
+                "x": 4.836143,
+                "y": 7.92346
+              },
+              {
+                "x": 2.313683,
+                "y": 6.743603
+              },
+              {
+                "x": 3.49354,
+                "y": 4.221143
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 6.016,
+                "y": 5.401
+              },
+              {
+                "x": 10.243857,
+                "y": 7.37854
+              },
+              {
+                "x": 12.221397,
+                "y": 3.150683
+              },
+              {
+                "x": 7.99354,
+                "y": 1.173143
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-touching-line-2021",
+      "prompt": "Sestroj vrcholy B, C, D čtverce ABCD a čtverec obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímka p a přímka a procházející bodem A. Bod A je vrchol čtverce ABCD, jeho strana AB leží na přímce a. Na přímce p leží jeden z vrcholů B, D tohoto čtverce. Čtverec ABCD má s přímkou p jediný společný bod.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 11.27,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 8.182,
+                "y": 6.319
+              },
+              "label_position": {
+                "x": 8.076,
+                "y": 6.896
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 3.585,
+                "y": 0.93
+              },
+              "end": {
+                "x": 14.655,
+                "y": 6.352
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 14.459,
+                "y": 6.705
+              }
+            },
+            {
+              "label": "a",
+              "start": {
+                "x": 8.182,
+                "y": 6.319
+              },
+              "end": {
+                "x": 5.225,
+                "y": 0.772
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 5.622,
+                "y": 1.008
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 8.182,
+                "y": 6.319
+              },
+              {
+                "x": 5.918501,
+                "y": 2.072931
+              },
+              {
+                "x": 1.672432,
+                "y": 4.336429
+              },
+              {
+                "x": 3.935931,
+                "y": 8.582499
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 8.182,
+                "y": 6.319
+              },
+              {
+                "x": 9.817102,
+                "y": 9.386267
+              },
+              {
+                "x": 12.884369,
+                "y": 7.751165
+              },
+              {
+                "x": 11.249267,
+                "y": 4.683898
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-on-three-lines-2018",
+      "prompt": "Sestroj chybějící vrcholy obdélníku ABCD a obdélník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží přímky b, c, d a mimo ně bod R. V průsečíku přímek b, c je vrchol A obdélníku ABCD. Vrchol B téhož obdélníku leží na přímce b, vrchol C na přímce c a vrchol D na přímce d.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.76,
+          "points": [
+            {
+              "label": "R",
+              "position": {
+                "x": 6.748,
+                "y": 9.236
+              },
+              "label_position": {
+                "x": 6.689,
+                "y": 9.778
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "b",
+              "start": {
+                "x": 1.369,
+                "y": 4.246
+              },
+              "end": {
+                "x": 12.217,
+                "y": 10.173
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 11.949,
+                "y": 9.806
+              }
+            },
+            {
+              "label": "c",
+              "start": {
+                "x": 1.158,
+                "y": 5.315
+              },
+              "end": {
+                "x": 13.752,
+                "y": 4.246
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.337,
+                "y": 4.137
+              }
+            },
+            {
+              "label": "d",
+              "start": {
+                "x": 1.158,
+                "y": 1.283
+              },
+              "end": {
+                "x": 14.094,
+                "y": 1.283
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 1.472,
+                "y": 1.724
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.034094,
+                "y": 5.155754
+              },
+              {
+                "x": 8.884629,
+                "y": 8.352299
+              },
+              {
+                "x": 11.000578,
+                "y": 4.479545
+              },
+              {
+                "x": 5.150043,
+                "y": 1.283
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "right-triangle-with-vertex-on-line-2018",
+      "prompt": "Sestroj bod S a trojúhelník ARS obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímky b, c, d a mimo ně bod R. V průsečíku přímek b, c je bod A. Na přímce c leží bod S tak, že obrazec ARS je pravoúhlý trojúhelník.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.76,
+          "points": [
+            {
+              "label": "R",
+              "position": {
+                "x": 6.748,
+                "y": 9.236
+              },
+              "label_position": {
+                "x": 6.689,
+                "y": 9.778
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "b",
+              "start": {
+                "x": 1.369,
+                "y": 4.246
+              },
+              "end": {
+                "x": 12.217,
+                "y": 10.173
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 11.949,
+                "y": 9.806
+              }
+            },
+            {
+              "label": "c",
+              "start": {
+                "x": 1.158,
+                "y": 5.315
+              },
+              "end": {
+                "x": 13.752,
+                "y": 4.246
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.337,
+                "y": 4.137
+              }
+            },
+            {
+              "label": "d",
+              "start": {
+                "x": 1.158,
+                "y": 1.283
+              },
+              "end": {
+                "x": 14.094,
+                "y": 1.283
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 1.472,
+                "y": 1.724
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.034094,
+                "y": 5.155754
+              },
+              {
+                "x": 6.748,
+                "y": 9.236
+              },
+              {
+                "x": 6.377572,
+                "y": 4.871954
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 3.034094,
+                "y": 5.155754
+              },
+              {
+                "x": 6.748,
+                "y": 9.236
+              },
+              {
+                "x": 12.073705,
+                "y": 4.388456
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-with-side-parallel-to-line-2023",
+      "prompt": "Sestroj vrcholy A, B trojúhelníku ABC a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod C a přímky a, b. Bod C je vrchol trojúhelníku ABC. Na přímce a leží vrchol A a na přímce b vrchol B tohoto trojúhelníku. Strana AC trojúhelníku ABC je rovnoběžná s přímkou b. Strany AB a AC mají stejnou délku.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 7.76,
+          "points": [
+            {
+              "label": "C",
+              "position": {
+                "x": 9.61,
+                "y": 1.641
+              },
+              "label_position": {
+                "x": 9.751,
+                "y": 1.396
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "a",
+              "start": {
+                "x": 5.045,
+                "y": 7.104
+              },
+              "end": {
+                "x": 5.542,
+                "y": 0.606
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 5.771,
+                "y": 1.026
+              }
+            },
+            {
+              "label": "b",
+              "start": {
+                "x": 1.153,
+                "y": 6.793
+              },
+              "end": {
+                "x": 13.656,
+                "y": 4.183
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.501,
+                "y": 4.67
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 5.395549,
+                "y": 2.520766
+              },
+              {
+                "x": 3.38405,
+                "y": 6.327268
+              },
+              {
+                "x": 9.61,
+                "y": 1.641
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 5.395549,
+                "y": 2.520766
+              },
+              {
+                "x": 8.761913,
+                "y": 5.20464
+              },
+              {
+                "x": 9.61,
+                "y": 1.641
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-line-through-midpoints-2023",
+      "prompt": "Sestroj vrcholy L, M, N obdélníku KLMN a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body K, S a přímka p procházející bodem S. Bod K je vrchol obdélníku KLMN. Bod S je střed strany KL tohoto obdélníku. Přímka p prochází středem S strany KL a středem ještě jedné strany obdélníku KLMN.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 10.33,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 6.3,
+                "y": 7.646
+              },
+              "label_position": {
+                "x": 6.345,
+                "y": 8.189
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 7.456,
+                "y": 5.201
+              },
+              "label_position": {
+                "x": 7.639,
+                "y": 5.738
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.456,
+                "y": 5.201
+              },
+              "end": {
+                "x": 12.957,
+                "y": 1.695
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 12.785,
+                "y": 2.284
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.3,
+                "y": 7.646
+              },
+              {
+                "x": 8.612,
+                "y": 2.756
+              },
+              {
+                "x": 11.689515,
+                "y": 4.211054
+              },
+              {
+                "x": 9.377515,
+                "y": 9.101054
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 6.3,
+                "y": 7.646
+              },
+              {
+                "x": 8.612,
+                "y": 2.756
+              },
+              {
+                "x": 5.534485,
+                "y": 1.300946
+              },
+              {
+                "x": 3.222485,
+                "y": 6.190946
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-of-two-squares-2020",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží tři různé body A, M, N. Bod A je vrchol obdélníku ABCD. Uvnitř jedné strany tohoto obdélníku leží bod M a uvnitř protější strany bod N. Obdélník ABCD je možné rozdělit na dva čtverce.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.81,
+          "paper_height_cm": 10.76,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 2.278,
+                "y": 4.907
+              },
+              "label_position": {
+                "x": 2.068,
+                "y": 5.5
+              }
+            },
+            {
+              "label": "M",
+              "position": {
+                "x": 7.462,
+                "y": 8.285
+              },
+              "label_position": {
+                "x": 7.425,
+                "y": 8.866
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 6.335,
+                "y": 3.364
+              },
+              "label_position": {
+                "x": 6.298,
+                "y": 3.948
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.278,
+                "y": 4.907
+              },
+              {
+                "x": 8.155576,
+                "y": 8.736948
+              },
+              {
+                "x": 10.07055,
+                "y": 5.79816
+              },
+              {
+                "x": 4.192974,
+                "y": 1.968212
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 2.278,
+                "y": 4.907
+              },
+              {
+                "x": 11.625184,
+                "y": 1.351983
+              },
+              {
+                "x": 13.402692,
+                "y": 6.025575
+              },
+              {
+                "x": 4.055509,
+                "y": 9.580592
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "right-triangle-in-circle-2020",
+      "prompt": "Sestroj vrcholy P, Q trojúhelníku OPQ a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body O, S a přímka p procházející bodem O. Bod O je vrchol pravoúhlého trojúhelníku OPQ. Nejkratší strana OP tohoto trojúhelníku leží na přímce p. Všechny vrcholy trojúhelníku OPQ mají stejnou vzdálenost od bodu S (leží na kružnici se středem S).",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.81,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "O",
+              "position": {
+                "x": 7.046,
+                "y": 4.219
+              },
+              "label_position": {
+                "x": 6.612,
+                "y": 4.411
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 10.048,
+                "y": 4.21
+              },
+              "label_position": {
+                "x": 9.819,
+                "y": 4.729
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.046,
+                "y": 4.219
+              },
+              "end": {
+                "x": 9.896,
+                "y": 0.605
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 4.659,
+                "y": 7.791
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.046,
+                "y": 4.219
+              },
+              {
+                "x": 9.356898,
+                "y": 1.28862
+              },
+              {
+                "x": 13.05,
+                "y": 4.201
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.046,
+                "y": 4.219
+              },
+              {
+                "x": 9.356898,
+                "y": 1.28862
+              },
+              {
+                "x": 10.739102,
+                "y": 7.13138
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "right-isosceles-triangle-on-two-lines-2023",
+      "prompt": "Sestroj vrcholy P, Q trojúhelníku PQR a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímka p a přímka q procházející bodem R. Bod R je vrchol pravoúhlého rovnoramenného trojúhelníku PQR se základnou PQ. Na přímce p leží vrchol P a na přímce q leží vrchol Q trojúhelníku PQR.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 7.27,
+          "points": [
+            {
+              "label": "R",
+              "position": {
+                "x": 6.629,
+                "y": 4.91
+              },
+              "label_position": {
+                "x": 6.689,
+                "y": 5.494
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 1.355,
+                "y": 1.06
+              },
+              "end": {
+                "x": 13.451,
+                "y": 1.899
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.282,
+                "y": 2.298
+              }
+            },
+            {
+              "label": "q",
+              "start": {
+                "x": 6.629,
+                "y": 4.91
+              },
+              "end": {
+                "x": 13.448,
+                "y": 3.042
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.289,
+                "y": 3.501
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 5.656054,
+                "y": 1.358329
+              },
+              {
+                "x": 10.180671,
+                "y": 3.937054
+              },
+              {
+                "x": 6.629,
+                "y": 4.91
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 5.656054,
+                "y": 1.358329
+              },
+              {
+                "x": 3.077329,
+                "y": 5.882946
+              },
+              {
+                "x": 6.629,
+                "y": 4.91
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-with-points-on-opposite-sides-2019",
+      "prompt": "Sestroj vrcholy A, B, C, D čtverce ABCD a čtverec obtáhni.",
+      "points": 3,
+      "story": "V rovině leží přímka p a mimo ni body M a N. Na přímce p leží vrcholy C, D čtverce ABCD. Bod M leží uvnitř strany AD tohoto čtverce, bod N uvnitř strany BC.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.75,
+          "paper_height_cm": 13.46,
+          "points": [
+            {
+              "label": "M",
+              "position": {
+                "x": 5.532,
+                "y": 9.497
+              },
+              "label_position": {
+                "x": 4.999,
+                "y": 9.701
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 10.453,
+                "y": 4.576
+              },
+              "label_position": {
+                "x": 10.866,
+                "y": 4.604
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 12.816,
+                "y": 0.37
+              },
+              "end": {
+                "x": 0.861,
+                "y": 5.905
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 1.229,
+                "y": 6.071
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.082825,
+                "y": 10.686722
+              },
+              {
+                "x": 12.011361,
+                "y": 7.941892
+              },
+              {
+                "x": 9.266531,
+                "y": 2.013355
+              },
+              {
+                "x": 3.337994,
+                "y": 4.758186
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "right-isosceles-triangle-with-vertex-on-line-2019",
+      "prompt": "Sestroj trojúhelník NOP a obtáhni ho. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímka p a mimo ni body M a N. Bod N je vrchol pravoúhlého rovnoramenného trojúhelníku NOP s pravým úhlem při vrcholu N. Vrchol O tohoto trojúhelníku leží na přímce MN, vrchol P na přímce p.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.75,
+          "paper_height_cm": 13.46,
+          "points": [
+            {
+              "label": "M",
+              "position": {
+                "x": 5.532,
+                "y": 9.497
+              },
+              "label_position": {
+                "x": 4.999,
+                "y": 9.701
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 10.453,
+                "y": 4.576
+              },
+              "label_position": {
+                "x": 10.866,
+                "y": 4.604
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 12.816,
+                "y": 0.37
+              },
+              "end": {
+                "x": 0.861,
+                "y": 5.905
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 1.229,
+                "y": 6.071
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 10.453,
+                "y": 4.576
+              },
+              {
+                "x": 12.580131,
+                "y": 2.448869
+              },
+              {
+                "x": 8.325869,
+                "y": 2.448869
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 10.453,
+                "y": 4.576
+              },
+              {
+                "x": 8.325869,
+                "y": 6.703131
+              },
+              {
+                "x": 8.325869,
+                "y": 2.448869
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-vertices-on-ray-2020",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží polopřímka XY a bod A. Bod A je vrchol obdélníku ABCD. Jiné dva vrcholy tohoto obdélníku leží na polopřímce XY a délka strany AB je 7 cm.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 11.27,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 7.727,
+                "y": 9.775
+              },
+              "label_position": {
+                "x": 7.657,
+                "y": 10.329
+              }
+            },
+            {
+              "label": "X",
+              "position": {
+                "x": 1.54,
+                "y": 7.639
+              },
+              "label_position": {
+                "x": 1.515,
+                "y": 8.23
+              }
+            },
+            {
+              "label": "Y",
+              "position": {
+                "x": 7.505,
+                "y": 4.871
+              },
+              "label_position": {
+                "x": 7.472,
+                "y": 5.468
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 1.54,
+                "y": 7.639
+              },
+              "end": {
+                "x": 7.505,
+                "y": 4.871
+              },
+              "extent": "ray",
+              "label_position": {
+                "x": 1.54,
+                "y": 7.639
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.727,
+                "y": 9.775
+              },
+              {
+                "x": 14.076658,
+                "y": 6.828503
+              },
+              {
+                "x": 12.164872,
+                "y": 2.708632
+              },
+              {
+                "x": 5.815214,
+                "y": 5.655129
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.727,
+                "y": 9.775
+              },
+              {
+                "x": 10.646861,
+                "y": 3.41305
+              },
+              {
+                "x": 5.222125,
+                "y": 0.923329
+              },
+              {
+                "x": 2.302263,
+                "y": 7.285279
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-twice-as-long-on-ray-2021",
+      "prompt": "Sestroj vrcholy obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží polopřímka PX a bod S. Bod S je střed jedné strany obdélníku ABCD. Na polopřímce PX leží strana AB tohoto obdélníku a její délka je dvakrát větší než délka sousední strany BC.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.76,
+          "points": [
+            {
+              "label": "P",
+              "position": {
+                "x": 1.304,
+                "y": 5.139
+              },
+              "label_position": {
+                "x": 1.234,
+                "y": 5.71
+              }
+            },
+            {
+              "label": "X",
+              "position": {
+                "x": 10.18,
+                "y": 7.368
+              },
+              "label_position": {
+                "x": 10.111,
+                "y": 7.936
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 4.857,
+                "y": 3.675
+              },
+              "label_position": {
+                "x": 4.989,
+                "y": 4.222
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 1.304,
+                "y": 5.139
+              },
+              "end": {
+                "x": 10.18,
+                "y": 7.368
+              },
+              "extent": "ray",
+              "label_position": {
+                "x": 1.304,
+                "y": 5.139
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.083913,
+                "y": 5.334857
+              },
+              {
+                "x": 6.516857,
+                "y": 6.448087
+              },
+              {
+                "x": 7.073472,
+                "y": 4.231615
+              },
+              {
+                "x": 2.640528,
+                "y": 3.118385
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.300385,
+                "y": 5.891472
+              },
+              {
+                "x": 13.166273,
+                "y": 8.117933
+              },
+              {
+                "x": 14.279503,
+                "y": 3.684989
+              },
+              {
+                "x": 5.413615,
+                "y": 1.458528
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-side-of-four-centimetres-2021",
+      "prompt": "Sestroj vrcholy B, C trojúhelníku ABC a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body A, S a přímka p procházející bodem S. Bod A je vrchol trojúhelníku ABC, jehož strana AC měří 4 cm. Oba vrcholy B, C tohoto trojúhelníku leží na přímce p. Bod S je střed strany BC.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 11.27,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 4.86,
+                "y": 8.437
+              },
+              "label_position": {
+                "x": 4.834,
+                "y": 8.974
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 8.042,
+                "y": 3.71
+              },
+              "label_position": {
+                "x": 7.94,
+                "y": 3.467
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 8.042,
+                "y": 3.71
+              },
+              "end": {
+                "x": 15.107,
+                "y": 1.107
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 0.826,
+                "y": 6.79
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.86,
+                "y": 8.437
+              },
+              {
+                "x": 14.448868,
+                "y": 1.349479
+              },
+              {
+                "x": 1.635132,
+                "y": 6.070521
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.86,
+                "y": 8.437
+              },
+              {
+                "x": 10.305382,
+                "y": 2.876089
+              },
+              {
+                "x": 5.778618,
+                "y": 4.543911
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "right-triangle-with-vertex-on-ray-2025",
+      "prompt": "Sestroj všechny vrcholy trojúhelníku ABC a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod U a přímka p procházející bodem S. Na přímce p leží strana AB pravoúhlého trojúhelníku ABC s pravým úhlem při vrcholu A. Bod S je střed strany AB a vzdálenost bodu A od bodu S je 3 cm. Vrchol C trojúhelníku ABC leží na polopřímce US.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 9.76,
+          "points": [
+            {
+              "label": "U",
+              "position": {
+                "x": 13.834,
+                "y": 2.788
+              },
+              "label_position": {
+                "x": 13.86,
+                "y": 2.553
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 6.86,
+                "y": 4.707
+              },
+              "label_position": {
+                "x": 7.189,
+                "y": 5.075
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 6.86,
+                "y": 4.707
+              },
+              "end": {
+                "x": 8.089,
+                "y": 0.606
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 5.881,
+                "y": 8.981
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.721208,
+                "y": 1.833271
+              },
+              {
+                "x": 5.998792,
+                "y": 7.580729
+              },
+              {
+                "x": 12.308083,
+                "y": 3.207879
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 5.998792,
+                "y": 7.580729
+              },
+              {
+                "x": 7.721208,
+                "y": 1.833271
+              },
+              {
+                "x": 1.411917,
+                "y": 6.206121
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-with-legs-twice-the-base-2021",
+      "prompt": "Sestroj vrcholy K, M trojúhelníku KLM a trojúhelník obtáhni. Najdi všechna 3 řešení.",
+      "points": 3,
+      "story": "V rovině leží polopřímka LS a bod U. Bod L je vrchol rovnoramenného trojúhelníku KLM, bod S je střed strany LM. V tomto trojúhelníku je každé z obou ramen dvakrát delší než základna. Bod U leží uvnitř trojúhelníku KLM.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 14.26,
+          "points": [
+            {
+              "label": "L",
+              "position": {
+                "x": 13.323,
+                "y": 6.831
+              },
+              "label_position": {
+                "x": 13.662,
+                "y": 6.856
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 12.075,
+                "y": 4.104
+              },
+              "label_position": {
+                "x": 12.433,
+                "y": 4.129
+              }
+            },
+            {
+              "label": "U",
+              "position": {
+                "x": 11.051,
+                "y": 3.607
+              },
+              "label_position": {
+                "x": 11.004,
+                "y": 4.139
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 13.323,
+                "y": 6.831
+              },
+              "end": {
+                "x": 12.075,
+                "y": 4.104
+              },
+              "extent": "ray",
+              "label_position": {
+                "x": 13.323,
+                "y": 6.831
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 1.513374,
+                "y": 8.937483
+              },
+              {
+                "x": 13.323,
+                "y": 6.831
+              },
+              {
+                "x": 10.827,
+                "y": 1.377
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 10.370594,
+                "y": 7.357621
+              },
+              {
+                "x": 13.323,
+                "y": 6.831
+              },
+              {
+                "x": 10.827,
+                "y": 1.377
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 8.498594,
+                "y": 3.267121
+              },
+              {
+                "x": 13.323,
+                "y": 6.831
+              },
+              {
+                "x": 10.827,
+                "y": 1.377
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-two-sides-of-five-centimetres-2022",
+      "prompt": "Sestroj vrcholy G, H trojúhelníku FGH a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod F a různoběžné přímky g, h. Bod F je vrchol trojúhelníku FGH. Na přímce g leží vrchol G tohoto trojúhelníku a na přímce h leží vrchol H. Obě strany FG i GH mají stejnou délku, a to 5 cm.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "F",
+              "position": {
+                "x": 10.936,
+                "y": 5.669
+              },
+              "label_position": {
+                "x": 10.913,
+                "y": 6.21
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "g",
+              "start": {
+                "x": 0.66,
+                "y": 3.815
+              },
+              "end": {
+                "x": 14.157,
+                "y": 0.954
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.987,
+                "y": 1.367
+              }
+            },
+            {
+              "label": "h",
+              "start": {
+                "x": 0.66,
+                "y": 1.719
+              },
+              "end": {
+                "x": 10.745,
+                "y": 8.08
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 10.73,
+                "y": 7.837
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 10.936,
+                "y": 5.669
+              },
+              {
+                "x": 7.112319,
+                "y": 2.447282
+              },
+              {
+                "x": 2.115932,
+                "y": 2.637312
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 10.936,
+                "y": 5.669
+              },
+              {
+                "x": 7.112319,
+                "y": 2.447282
+              },
+              {
+                "x": 9.093209,
+                "y": 7.038151
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-side-through-point-2023",
+      "prompt": "Sestroj vrchol M trojúhelníku KLM a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží úsečka KL a bod U. Úsečka KL je strana trojúhelníku KLM. Jedna ze dvou zbývajících stran tohoto trojúhelníku má stejnou délku jako strana KL a druhá z nich prochází bodem U.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 6.83,
+                "y": 1.18
+              },
+              "label_position": {
+                "x": 7.022,
+                "y": 1.035
+              }
+            },
+            {
+              "label": "L",
+              "position": {
+                "x": 2.714,
+                "y": 4.582
+              },
+              "label_position": {
+                "x": 2.51,
+                "y": 4.937
+              }
+            },
+            {
+              "label": "U",
+              "position": {
+                "x": 7.025,
+                "y": 3.245
+              },
+              "label_position": {
+                "x": 6.706,
+                "y": 3.176
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 6.83,
+                "y": 1.18
+              },
+              "end": {
+                "x": 2.714,
+                "y": 4.582
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 6.83,
+                "y": 1.18
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.83,
+                "y": 1.18
+              },
+              {
+                "x": 2.714,
+                "y": 4.582
+              },
+              {
+                "x": 12.148696,
+                "y": 1.655953
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 6.83,
+                "y": 1.18
+              },
+              {
+                "x": 2.714,
+                "y": 4.582
+              },
+              {
+                "x": 7.394072,
+                "y": 7.153378
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-with-vertex-on-ray-2021",
+      "prompt": "Sestroj vrcholy L, M trojúhelníku KLM a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží polopřímka KX a bod S. Bod K je vrchol rovnoramenného trojúhelníku KLM. Bod S je střed úsečky KM. Úsečka KM tvoří jedno z obou ramen trojúhelníku KLM. Na polopřímce KX leží vrchol L tohoto trojúhelníku.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 1.302,
+                "y": 3.598
+              },
+              "label_position": {
+                "x": 1.23,
+                "y": 4.178
+              }
+            },
+            {
+              "label": "X",
+              "position": {
+                "x": 5.781,
+                "y": 4.339
+              },
+              "label_position": {
+                "x": 5.725,
+                "y": 4.919
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 4.43,
+                "y": 2.411
+              },
+              "label_position": {
+                "x": 4.446,
+                "y": 2.143
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 1.302,
+                "y": 3.598
+              },
+              "end": {
+                "x": 5.781,
+                "y": 4.339
+              },
+              "extent": "ray",
+              "label_position": {
+                "x": 1.302,
+                "y": 3.598
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 1.302,
+                "y": 3.598
+              },
+              {
+                "x": 7.903561,
+                "y": 4.690154
+              },
+              {
+                "x": 7.558,
+                "y": 1.224
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 1.302,
+                "y": 3.598
+              },
+              {
+                "x": 12.716094,
+                "y": 5.486333
+              },
+              {
+                "x": 7.558,
+                "y": 1.224
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-points-on-adjacent-sides-2021",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží body A, K, L. Bodem A prochází přímka p. Bod A je vrchol obdélníku ABCD. Na přímce p leží ještě jeden vrchol tohoto obdélníku. Bod K leží uvnitř jedné strany obdélníku ABCD a bod L uvnitř sousední strany.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 3.774,
+                "y": 6.065
+              },
+              "label_position": {
+                "x": 3.79,
+                "y": 6.614
+              }
+            },
+            {
+              "label": "K",
+              "position": {
+                "x": 9.716,
+                "y": 2.662
+              },
+              "label_position": {
+                "x": 9.834,
+                "y": 2.387
+              }
+            },
+            {
+              "label": "L",
+              "position": {
+                "x": 4.483,
+                "y": 3.08
+              },
+              "label_position": {
+                "x": 4.317,
+                "y": 2.832
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 3.774,
+                "y": 6.065
+              },
+              "end": {
+                "x": 13.466,
+                "y": 2.094
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.354,
+                "y": 7.062
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.774,
+                "y": 6.065
+              },
+              {
+                "x": 10.055757,
+                "y": 3.491243
+              },
+              {
+                "x": 9.110452,
+                "y": 1.184043
+              },
+              {
+                "x": 2.828696,
+                "y": 3.7578
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 3.774,
+                "y": 6.065
+              },
+              {
+                "x": 4.856442,
+                "y": 1.507753
+              },
+              {
+                "x": 11.212272,
+                "y": 3.017396
+              },
+              {
+                "x": 10.129831,
+                "y": 7.574643
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-vertex-on-broken-line-2021",
+      "prompt": "Sestroj vrchol A trojúhelníku ABC a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží lomená čára BCDEFG. Body B, C jsou vrcholy trojúhelníku ABC. Vrchol A tohoto trojúhelníku leží na lomené čáře BCDEFG. Délka strany AC je stejná jako délka úsečky EF.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "B",
+              "position": {
+                "x": 8.072,
+                "y": 1.317
+              },
+              "label_position": {
+                "x": 8.062,
+                "y": 1.017
+              }
+            },
+            {
+              "label": "C",
+              "position": {
+                "x": 2.703,
+                "y": 2.199
+              },
+              "label_position": {
+                "x": 2.516,
+                "y": 2.037
+              }
+            },
+            {
+              "label": "D",
+              "position": {
+                "x": 1.712,
+                "y": 6.454
+              },
+              "label_position": {
+                "x": 1.556,
+                "y": 6.888
+              }
+            },
+            {
+              "label": "E",
+              "position": {
+                "x": 9.046,
+                "y": 7.579
+              },
+              "label_position": {
+                "x": 9.053,
+                "y": 8.002
+              }
+            },
+            {
+              "label": "F",
+              "position": {
+                "x": 14.059,
+                "y": 3.314
+              },
+              "label_position": {
+                "x": 14.269,
+                "y": 3.416
+              }
+            },
+            {
+              "label": "G",
+              "position": {
+                "x": 6.852,
+                "y": 4.012
+              },
+              "label_position": {
+                "x": 6.829,
+                "y": 4.584
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 8.072,
+                "y": 1.317
+              },
+              "end": {
+                "x": 2.703,
+                "y": 2.199
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 8.072,
+                "y": 1.317
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 2.703,
+                "y": 2.199
+              },
+              "end": {
+                "x": 1.712,
+                "y": 6.454
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 2.703,
+                "y": 2.199
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 1.712,
+                "y": 6.454
+              },
+              "end": {
+                "x": 9.046,
+                "y": 7.579
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 1.712,
+                "y": 6.454
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 9.046,
+                "y": 7.579
+              },
+              "end": {
+                "x": 14.059,
+                "y": 3.314
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 9.046,
+                "y": 7.579
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 14.059,
+                "y": 3.314
+              },
+              "end": {
+                "x": 6.852,
+                "y": 4.012
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 14.059,
+                "y": 3.314
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.919558,
+                "y": 7.252814
+              },
+              {
+                "x": 8.072,
+                "y": 1.317
+              },
+              {
+                "x": 2.703,
+                "y": 2.199
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 9.088284,
+                "y": 3.795415
+              },
+              {
+                "x": 8.072,
+                "y": 1.317
+              },
+              {
+                "x": 2.703,
+                "y": 2.199
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-side-twice-the-segment-2023",
+      "prompt": "Sestroj všechny vrcholy obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží úsečka KL a přímka a. Body K, L leží uvnitř dvou různých stran obdélníku ABCD. Strana AB tohoto obdélníku leží na přímce a. Některá strana obdélníku ABCD je dvakrát delší než úsečka KL.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.31,
+          "paper_height_cm": 8.76,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 4.477,
+                "y": 6.315
+              },
+              "label_position": {
+                "x": 4.083,
+                "y": 6.469
+              }
+            },
+            {
+              "label": "L",
+              "position": {
+                "x": 4.477,
+                "y": 3.315
+              },
+              "label_position": {
+                "x": 4.122,
+                "y": 3.336
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "a",
+              "start": {
+                "x": 2.946,
+                "y": 8.106
+              },
+              "end": {
+                "x": 12.855,
+                "y": 3.943
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 12.696,
+                "y": 4.426
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 4.477,
+                "y": 6.315
+              },
+              "end": {
+                "x": 4.477,
+                "y": 3.315
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 4.477,
+                "y": 6.315
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.88687,
+                "y": 7.290596
+              },
+              {
+                "x": 5.958154,
+                "y": 6.840524
+              },
+              {
+                "x": 3.63418,
+                "y": 1.308875
+              },
+              {
+                "x": 2.562896,
+                "y": 1.758946
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 4.88687,
+                "y": 7.290596
+              },
+              {
+                "x": 10.41852,
+                "y": 4.966622
+              },
+              {
+                "x": 8.937365,
+                "y": 1.441097
+              },
+              {
+                "x": 3.405716,
+                "y": 3.765071
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-vertex-on-circle-2022",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "Uvnitř kružnice k se středem S leží body A, L. Kružnici k protíná přímka c. Bod A je vrchol obdélníku ABCD. Strana CD leží na přímce c. Vrchol B leží na kružnici k.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.88,
+          "paper_height_cm": 14.66,
+          "points": [
+            {
+              "label": "S",
+              "position": {
+                "x": 8.959,
+                "y": 6.828
+              },
+              "label_position": {
+                "x": 8.731,
+                "y": 7.299
+              }
+            },
+            {
+              "label": "A",
+              "position": {
+                "x": 7.631,
+                "y": 5.597
+              },
+              "label_position": {
+                "x": 7.28,
+                "y": 5.503
+              }
+            },
+            {
+              "label": "L",
+              "position": {
+                "x": 7.421,
+                "y": 9.647
+              },
+              "label_position": {
+                "x": 7.177,
+                "y": 10.096
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "c",
+              "start": {
+                "x": 1.485,
+                "y": 2.984
+              },
+              "end": {
+                "x": 15.268,
+                "y": 0.212
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 15.005,
+                "y": 0.628
+              }
+            }
+          ],
+          "circles": [
+            {
+              "label": "k",
+              "center": {
+                "x": 8.959,
+                "y": 6.828
+              },
+              "radius_cm": 6.001,
+              "label_position": {
+                "x": 14.709,
+                "y": 9.264
+              }
+            }
+          ]
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.631,
+                "y": 5.597
+              },
+              {
+                "x": 2.965138,
+                "y": 6.535386
+              },
+              {
+                "x": 2.221119,
+                "y": 2.835954
+              },
+              {
+                "x": 6.88698,
+                "y": 1.897568
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.631,
+                "y": 5.597
+              },
+              {
+                "x": 14.373706,
+                "y": 4.240925
+              },
+              {
+                "x": 13.629686,
+                "y": 0.541493
+              },
+              {
+                "x": 6.88698,
+                "y": 1.897568
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-with-vertex-on-circle-2022",
+      "prompt": "Sestroj vrchol K trojúhelníku AKL a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "Uvnitř kružnice k se středem S leží body A, L. Kružnici k protíná přímka c. Body A, L jsou vrcholy rovnoramenného trojúhelníku AKL. Vrchol K leží na kružnici k a strany AL, KL jsou stejně dlouhé.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.88,
+          "paper_height_cm": 14.66,
+          "points": [
+            {
+              "label": "S",
+              "position": {
+                "x": 8.959,
+                "y": 6.828
+              },
+              "label_position": {
+                "x": 8.731,
+                "y": 7.299
+              }
+            },
+            {
+              "label": "A",
+              "position": {
+                "x": 7.631,
+                "y": 5.597
+              },
+              "label_position": {
+                "x": 7.28,
+                "y": 5.503
+              }
+            },
+            {
+              "label": "L",
+              "position": {
+                "x": 7.421,
+                "y": 9.647
+              },
+              "label_position": {
+                "x": 7.177,
+                "y": 10.096
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "c",
+              "start": {
+                "x": 1.485,
+                "y": 2.984
+              },
+              "end": {
+                "x": 15.268,
+                "y": 0.212
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 15.005,
+                "y": 0.628
+              }
+            }
+          ],
+          "circles": [
+            {
+              "label": "k",
+              "center": {
+                "x": 8.959,
+                "y": 6.828
+              },
+              "radius_cm": 6.001,
+              "label_position": {
+                "x": 14.709,
+                "y": 9.264
+              }
+            }
+          ]
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.631,
+                "y": 5.597
+              },
+              {
+                "x": 10.058799,
+                "y": 12.727359
+              },
+              {
+                "x": 7.421,
+                "y": 9.647
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.631,
+                "y": 5.597
+              },
+              {
+                "x": 3.403145,
+                "y": 9.096144
+              },
+              {
+                "x": 7.421,
+                "y": 9.647
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-centre-of-circle-on-side-2022",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod O, přímka p a kružnice k se středem S. Bod A je jedním ze dvou průsečíků přímky p a kružnice k. Bod A je vrchol obdélníku ABCD. Strana AB tohoto obdélníku leží na přímce p, bod S leží uvnitř některé ze tří zbývajících stran obdélníku ABCD. Jeden krajní bod strany, která obsahuje bod S, leží na kružnici k.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.88,
+          "paper_height_cm": 13.23,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 7.16,
+                "y": 7.784
+              },
+              "label_position": {
+                "x": 6.989,
+                "y": 8.177
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 10.222,
+                "y": 5.196
+              },
+              "label_position": {
+                "x": 10.409,
+                "y": 5.659
+              }
+            },
+            {
+              "label": "O",
+              "position": {
+                "x": 10.114,
+                "y": 11.834
+              },
+              "label_position": {
+                "x": 10.35,
+                "y": 12.291
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.16,
+                "y": 7.784
+              },
+              "end": {
+                "x": 15.554,
+                "y": 10.372
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 15.365,
+                "y": 10.657
+              }
+            }
+          ],
+          "circles": [
+            {
+              "label": "k",
+              "center": {
+                "x": 10.222,
+                "y": 5.196
+              },
+              "radius_cm": 4.009187947702127,
+              "label_position": {
+                "x": 6.563,
+                "y": 3.196
+              }
+            }
+          ]
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.16,
+                "y": 7.784
+              },
+              {
+                "x": 9.227542,
+                "y": 8.421455
+              },
+              {
+                "x": 11.403226,
+                "y": 1.364774
+              },
+              {
+                "x": 9.335684,
+                "y": 0.727319
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.16,
+                "y": 7.784
+              },
+              {
+                "x": 13.058768,
+                "y": 9.602681
+              },
+              {
+                "x": 14.053226,
+                "y": 6.377226
+              },
+              {
+                "x": 8.154458,
+                "y": 4.558545
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-with-two-equal-sides-on-line-2022",
+      "prompt": "Sestroj vrchol P trojúhelníku AOP a trojúhelník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží bod O, přímka p a kružnice k se středem S. Bod A je jedním ze dvou průsečíků přímky p a kružnice k. Body A, O jsou vrcholy trojúhelníku AOP. Vrchol P tohoto trojúhelníku leží na přímce p. Strana AO má stejnou délku jako jedna z dalších stran trojúhelníku AOP.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.88,
+          "paper_height_cm": 13.23,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 7.16,
+                "y": 7.784
+              },
+              "label_position": {
+                "x": 6.989,
+                "y": 8.177
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 10.222,
+                "y": 5.196
+              },
+              "label_position": {
+                "x": 10.409,
+                "y": 5.659
+              }
+            },
+            {
+              "label": "O",
+              "position": {
+                "x": 10.114,
+                "y": 11.834
+              },
+              "label_position": {
+                "x": 10.35,
+                "y": 12.291
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.16,
+                "y": 7.784
+              },
+              "end": {
+                "x": 15.554,
+                "y": 10.372
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 15.365,
+                "y": 10.657
+              }
+            }
+          ],
+          "circles": [
+            {
+              "label": "k",
+              "center": {
+                "x": 10.222,
+                "y": 5.196
+              },
+              "radius_cm": 4.009187947702127,
+              "label_position": {
+                "x": 6.563,
+                "y": 3.196
+              }
+            }
+          ]
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 7.16,
+                "y": 7.784
+              },
+              {
+                "x": 10.114,
+                "y": 11.834
+              },
+              {
+                "x": 11.950332,
+                "y": 9.260934
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.16,
+                "y": 7.784
+              },
+              {
+                "x": 10.114,
+                "y": 11.834
+              },
+              {
+                "x": 2.369668,
+                "y": 6.307066
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 7.16,
+                "y": 7.784
+              },
+              {
+                "x": 10.114,
+                "y": 11.834
+              },
+              {
+                "x": 14.835714,
+                "y": 10.150541
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-in-circle-2017",
+      "prompt": "Sestroj kružnici k, bod K a chybějící vrcholy L, M. Obdélník KLMN obtáhni.",
+      "points": 3,
+      "story": "V rovině leží bod S a přímka p, která prochází bodem N. Kružnice k má střed S a prochází bodem N. Další průsečík kružnice k a přímky p je bod K. Body K, N jsou dva ze čtyř vrcholů obdélníku KLMN. Všechny vrcholy tohoto obdélníku leží na kružnici k.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.63,
+          "paper_height_cm": 12.13,
+          "points": [
+            {
+              "label": "S",
+              "position": {
+                "x": 11.021,
+                "y": 4.872
+              },
+              "label_position": {
+                "x": 11.257,
+                "y": 4.625
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 7.779,
+                "y": 5.272
+              },
+              "label_position": {
+                "x": 7.504,
+                "y": 5.835
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.779,
+                "y": 5.272
+              },
+              "end": {
+                "x": 11.615,
+                "y": 9.596
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 4.792,
+                "y": 2.6
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 10.237464,
+                "y": 8.04322
+              },
+              {
+                "x": 14.263,
+                "y": 4.472
+              },
+              {
+                "x": 11.804536,
+                "y": 1.70078
+              },
+              {
+                "x": 7.779,
+                "y": 5.272
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-next-to-rectangle-in-circle-2017",
+      "prompt": "Sestroj bod O a trojúhelník MNO obtáhni.",
+      "points": 3,
+      "story": "V rovině leží bod S a přímka p, která prochází bodem N. Kružnice k má střed S a prochází bodem N. Další průsečík kružnice k a přímky p je bod K. Body K, N jsou dva ze čtyř vrcholů obdélníku KLMN. Všechny vrcholy tohoto obdélníku leží na kružnici k. Body M, N jsou vrcholy trojúhelníku MNO, který má stejně dlouhé strany MN a NO. Vrchol O leží na polopřímce SN.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.63,
+          "paper_height_cm": 12.13,
+          "points": [
+            {
+              "label": "S",
+              "position": {
+                "x": 11.021,
+                "y": 4.872
+              },
+              "label_position": {
+                "x": 11.257,
+                "y": 4.625
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 7.779,
+                "y": 5.272
+              },
+              "label_position": {
+                "x": 7.504,
+                "y": 5.835
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 7.779,
+                "y": 5.272
+              },
+              "end": {
+                "x": 11.615,
+                "y": 9.596
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 4.792,
+                "y": 2.6
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 11.804536,
+                "y": 1.70078
+              },
+              {
+                "x": 7.779,
+                "y": 5.272
+              },
+              {
+                "x": 2.438183,
+                "y": 5.930953
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-from-circle-and-line-2017",
+      "prompt": "Sestroj kružnici k, body B, D a chybějící vrchol C. Obdélník ABCD obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body A, S a přímka p procházející bodem S. Kružnice k má střed S a prochází bodem A. Průsečíky kružnice k s přímkou p jsou body B, D. Body A, B, D jsou vrcholy obdélníku ABCD.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.68,
+          "paper_height_cm": 14.04,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 4.877,
+                "y": 9.093
+              },
+              "label_position": {
+                "x": 4.586,
+                "y": 9.648
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 8.063,
+                "y": 6.657
+              },
+              "label_position": {
+                "x": 7.634,
+                "y": 7.024
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 8.063,
+                "y": 6.657
+              },
+              "end": {
+                "x": 11.081,
+                "y": 11.867
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 10.527,
+                "y": 11.765
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 4.877,
+                "y": 9.093
+              },
+              {
+                "x": 10.073282,
+                "y": 10.127368
+              },
+              {
+                "x": 11.249,
+                "y": 4.221
+              },
+              {
+                "x": 6.052718,
+                "y": 3.186632
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "equilateral-triangle-over-diameter-2017",
+      "prompt": "Sestroj kružnici k, body B, D a vrchol E. Trojúhelník BDE obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body A, S a přímka p procházející bodem S. Kružnice k má střed S a prochází bodem A. Průsečíky kružnice k s přímkou p jsou body B, D. Body B, D jsou vrcholy rovnostranného trojúhelníku BDE, uvnitř kterého leží bod A.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.68,
+          "paper_height_cm": 14.04,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 4.877,
+                "y": 9.093
+              },
+              "label_position": {
+                "x": 4.586,
+                "y": 9.648
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 8.063,
+                "y": 6.657
+              },
+              "label_position": {
+                "x": 7.634,
+                "y": 7.024
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 8.063,
+                "y": 6.657
+              },
+              "end": {
+                "x": 11.081,
+                "y": 11.867
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 10.527,
+                "y": 11.765
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 10.073282,
+                "y": 10.127368
+              },
+              {
+                "x": 6.052718,
+                "y": 3.186632
+              },
+              {
+                "x": 2.052146,
+                "y": 10.138911
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-from-diagonal-of-square-2024",
+      "prompt": "Sestroj čtverec KLMN a bod Z. Trojúhelník KZM obtáhni.",
+      "points": 3,
+      "story": "V rovině leží přímka p a bod K, který neleží na této přímce. Bod K je vrchol čtverce KLMN, jehož vrcholy L a M leží na přímce p. Rovnoramenný trojúhelník KZM má ramena KM a KZ a bod Z leží na přímce p.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 15.9,
+          "paper_height_cm": 11.07,
+          "points": [
+            {
+              "label": "K",
+              "position": {
+                "x": 5.293,
+                "y": 4.064
+              },
+              "label_position": {
+                "x": 5.306,
+                "y": 3.866
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 1.916,
+                "y": 9.68
+              },
+              "end": {
+                "x": 14.27,
+                "y": 3.341
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.727,
+                "y": 4.166
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 5.293,
+                "y": 4.064
+              },
+              {
+                "x": 9.944164,
+                "y": 5.560643
+              },
+              {
+                "x": 3.796357,
+                "y": 8.715164
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-from-three-vertices-2024",
+      "prompt": "Sestroj čtverec ABCD a obtáhni ho.",
+      "points": 3,
+      "story": "Jsou dány body A, C a D, které tvoří vrcholy rovnoramenného pravoúhlého trojúhelníku s rameny AD a DC a s pravým úhlem při vrcholu D.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 15.9,
+          "paper_height_cm": 16.08,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 1.348,
+                "y": 7.62
+              },
+              "label_position": {
+                "x": 1.364,
+                "y": 8.322
+              }
+            },
+            {
+              "label": "C",
+              "position": {
+                "x": 6.409,
+                "y": 2.559
+              },
+              "label_position": {
+                "x": 6.435,
+                "y": 2.159
+              }
+            },
+            {
+              "label": "D",
+              "position": {
+                "x": 1.348,
+                "y": 2.559
+              },
+              "label_position": {
+                "x": 1.383,
+                "y": 2.159
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 1.348,
+                "y": 7.62
+              },
+              {
+                "x": 6.409,
+                "y": 7.62
+              },
+              {
+                "x": 6.409,
+                "y": 2.559
+              },
+              {
+                "x": 1.348,
+                "y": 2.559
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-from-diagonal-2018",
+      "prompt": "Sestroj chybějící vrcholy B, D obdélníku ABCD a obdélník obtáhni.",
+      "points": 3,
+      "story": "V rovině leží úsečka AC a úsečka MN s krajními body na kružnici k. Bod S je střed kružnice k. Úsečka AC je úhlopříčka obdélníku ABCD. Strana AD tohoto obdélníku je rovnoběžná s přímkou MN.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.68,
+          "paper_height_cm": 12.67,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 3.537,
+                "y": 10.516
+              },
+              "label_position": {
+                "x": 3.291,
+                "y": 10.936
+              }
+            },
+            {
+              "label": "C",
+              "position": {
+                "x": 6.368,
+                "y": 4.748
+              },
+              "label_position": {
+                "x": 6.466,
+                "y": 4.516
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 10.56,
+                "y": 4.404
+              },
+              "label_position": {
+                "x": 10.911,
+                "y": 4.727
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 9.226753806340776,
+                "y": 1.6586113959781228
+              },
+              "label_position": {
+                "x": 9.148,
+                "y": 1.517
+              }
+            },
+            {
+              "label": "M",
+              "position": {
+                "x": 10.60109052822617,
+                "y": 7.455723376797133
+              },
+              "label_position": {
+                "x": 10.594,
+                "y": 7.902
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 3.537,
+                "y": 10.516
+              },
+              "end": {
+                "x": 6.368,
+                "y": 4.748
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 3.537,
+                "y": 10.516
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 10.60109052822617,
+                "y": 7.455723376797133
+              },
+              "end": {
+                "x": 9.226753806340776,
+                "y": 1.6586113959781228
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 10.60109052822617,
+                "y": 7.455723376797133
+              }
+            }
+          ],
+          "circles": [
+            {
+              "label": "k",
+              "center": {
+                "x": 10.56,
+                "y": 4.404
+              },
+              "radius_cm": 3.052,
+              "label_position": {
+                "x": 13.063,
+                "y": 2.222
+              }
+            }
+          ]
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.537,
+                "y": 10.516
+              },
+              {
+                "x": 7.512025,
+                "y": 9.57363
+              },
+              {
+                "x": 6.368,
+                "y": 4.748
+              },
+              {
+                "x": 2.392975,
+                "y": 5.69037
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-in-circle-2018",
+      "prompt": "Sestroj vrchol O a trojúhelník MNO obtáhni. Existují dva různé trojúhelníky MNO, obtáhni oba.",
+      "points": 3,
+      "story": "V rovině leží úsečka AC a úsečka MN s krajními body na kružnici k. Bod S je střed kružnice k. Úsečka MN je základna rovnoramenného trojúhelníku MNO. Vrchol O leží na kružnici k. Osa souměrnosti trojúhelníku prochází středem S kružnice k.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.68,
+          "paper_height_cm": 12.67,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 3.537,
+                "y": 10.516
+              },
+              "label_position": {
+                "x": 3.291,
+                "y": 10.936
+              }
+            },
+            {
+              "label": "C",
+              "position": {
+                "x": 6.368,
+                "y": 4.748
+              },
+              "label_position": {
+                "x": 6.466,
+                "y": 4.516
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 10.56,
+                "y": 4.404
+              },
+              "label_position": {
+                "x": 10.911,
+                "y": 4.727
+              }
+            },
+            {
+              "label": "N",
+              "position": {
+                "x": 9.226753806340776,
+                "y": 1.6586113959781228
+              },
+              "label_position": {
+                "x": 9.148,
+                "y": 1.517
+              }
+            },
+            {
+              "label": "M",
+              "position": {
+                "x": 10.60109052822617,
+                "y": 7.455723376797133
+              },
+              "label_position": {
+                "x": 10.594,
+                "y": 7.902
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "",
+              "start": {
+                "x": 3.537,
+                "y": 10.516
+              },
+              "end": {
+                "x": 6.368,
+                "y": 4.748
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 3.537,
+                "y": 10.516
+              }
+            },
+            {
+              "label": "",
+              "start": {
+                "x": 10.60109052822617,
+                "y": 7.455723376797133
+              },
+              "end": {
+                "x": 9.226753806340776,
+                "y": 1.6586113959781228
+              },
+              "extent": "segment",
+              "label_position": {
+                "x": 10.60109052822617,
+                "y": 7.455723376797133
+              }
+            }
+          ],
+          "circles": [
+            {
+              "label": "k",
+              "center": {
+                "x": 10.56,
+                "y": 4.404
+              },
+              "radius_cm": 3.052,
+              "label_position": {
+                "x": 13.063,
+                "y": 2.222
+              }
+            }
+          ]
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 10.601091,
+                "y": 7.455723
+              },
+              {
+                "x": 9.226754,
+                "y": 1.658611
+              },
+              {
+                "x": 13.529687,
+                "y": 3.699968
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 10.601091,
+                "y": 7.455723
+              },
+              {
+                "x": 9.226754,
+                "y": 1.658611
+              },
+              {
+                "x": 7.590313,
+                "y": 5.108032
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "triangle-from-parallel-and-perpendicular-2017",
+      "prompt": "Sestroj trojúhelník BCD a obtáhni ho.",
+      "points": 3,
+      "story": "V rovině leží dvě různoběžné přímky p, r a bod D. Bod D je vrchol trojúhelníku BCD. Strana BD leží na rovnoběžce s přímkou r. Strana CD leží na kolmici k přímce p. Strana BC leží na přímce p.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.69,
+          "paper_height_cm": 10.14,
+          "points": [
+            {
+              "label": "D",
+              "position": {
+                "x": 5.073,
+                "y": 1.053
+              },
+              "label_position": {
+                "x": 4.882,
+                "y": 0.811
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "r",
+              "start": {
+                "x": 2.875,
+                "y": 1.048
+              },
+              "end": {
+                "x": 7.163,
+                "y": 8.617
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.907,
+                "y": 1.94
+              }
+            },
+            {
+              "label": "p",
+              "start": {
+                "x": 13.753,
+                "y": 1.048
+              },
+              "end": {
+                "x": 8.726,
+                "y": 9.703
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.949,
+                "y": 1.799
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 9.357478,
+                "y": 8.615783
+              },
+              {
+                "x": 11.561265,
+                "y": 4.821516
+              },
+              {
+                "x": 5.073,
+                "y": 1.053
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-completed-from-triangle-2017",
+      "prompt": "Sestroj obdélník ABCD a obtáhni ho.",
+      "points": 3,
+      "story": "V rovině leží dvě různoběžné přímky p, r a bod D. Bod D je vrchol trojúhelníku BCD. Strana BD leží na rovnoběžce s přímkou r. Strana CD leží na kolmici k přímce p. Strana BC leží na přímce p. K bodům B, C, D je doplněn bod A tak, že obrazec ABCD je obdélník.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.69,
+          "paper_height_cm": 10.14,
+          "points": [
+            {
+              "label": "D",
+              "position": {
+                "x": 5.073,
+                "y": 1.053
+              },
+              "label_position": {
+                "x": 4.882,
+                "y": 0.811
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "r",
+              "start": {
+                "x": 2.875,
+                "y": 1.048
+              },
+              "end": {
+                "x": 7.163,
+                "y": 8.617
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.907,
+                "y": 1.94
+              }
+            },
+            {
+              "label": "p",
+              "start": {
+                "x": 13.753,
+                "y": 1.048
+              },
+              "end": {
+                "x": 8.726,
+                "y": 9.703
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 13.949,
+                "y": 1.799
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 2.869213,
+                "y": 4.847267
+              },
+              {
+                "x": 9.357478,
+                "y": 8.615783
+              },
+              {
+                "x": 11.561265,
+                "y": 4.821516
+              },
+              {
+                "x": 5.073,
+                "y": 1.053
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "square-with-vertex-on-ray-2018",
+      "prompt": "Sestroj chybějící vrcholy B, C, D čtverce ABCD a čtverec obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body A, F, G. Bod A je vrchol čtverce ABCD. Na polopřímce AF leží vrchol B tohoto čtverce a uvnitř strany CD tohoto čtverce leží bod G.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.68,
+          "paper_height_cm": 12.68,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 3.919,
+                "y": 10.261
+              },
+              "label_position": {
+                "x": 3.856,
+                "y": 10.901
+              }
+            },
+            {
+              "label": "F",
+              "position": {
+                "x": 12.668,
+                "y": 7.95
+              },
+              "label_position": {
+                "x": 12.887,
+                "y": 8.537
+              }
+            },
+            {
+              "label": "G",
+              "position": {
+                "x": 4.44,
+                "y": 3.491
+              },
+              "label_position": {
+                "x": 4.491,
+                "y": 3.104
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.919,
+                "y": 10.261
+              },
+              {
+                "x": 10.118806,
+                "y": 8.623356
+              },
+              {
+                "x": 8.481161,
+                "y": 2.42355
+              },
+              {
+                "x": 2.281356,
+                "y": 4.061194
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isosceles-triangle-with-vertex-on-side-of-square-2018",
+      "prompt": "Sestroj čtverec ABCD a bod E. Trojúhelník EFG obtáhni.",
+      "points": 3,
+      "story": "V rovině leží body A, F, G. Bod A je vrchol čtverce ABCD. Na polopřímce AF leží vrchol B tohoto čtverce a uvnitř strany CD tohoto čtverce leží bod G. Na úsečce AD leží bod E, který je vrchol rovnoramenného trojúhelníku EFG se základnou EG.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 16.68,
+          "paper_height_cm": 12.68,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 3.919,
+                "y": 10.261
+              },
+              "label_position": {
+                "x": 3.856,
+                "y": 10.901
+              }
+            },
+            {
+              "label": "F",
+              "position": {
+                "x": 12.668,
+                "y": 7.95
+              },
+              "label_position": {
+                "x": 12.887,
+                "y": 8.537
+              }
+            },
+            {
+              "label": "G",
+              "position": {
+                "x": 4.44,
+                "y": 3.491
+              },
+              "label_position": {
+                "x": 4.491,
+                "y": 3.104
+              }
+            }
+          ],
+          "lines": [],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 3.30944,
+                "y": 7.953322
+              },
+              {
+                "x": 12.668,
+                "y": 7.95
+              },
+              {
+                "x": 4.44,
+                "y": 3.491
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rectangle-with-midpoint-of-side-on-line-2024",
+      "prompt": "Sestroj vrcholy B, C, D obdélníku ABCD a obdélník obtáhni. Najdi všechna řešení.",
+      "points": 3,
+      "story": "V rovině leží přímka p a mimo ni body A a S. Bod A je vrchol obdélníku ABCD. Bod S je střed strany AB tohoto obdélníku. Na přímce p leží bod Q, střed některé ze sousedních stran strany AB tohoto obdélníku.",
+      "illustration": null,
+      "construction": {
+        "given": {
+          "paper_width_cm": 15.9,
+          "paper_height_cm": 15.0,
+          "points": [
+            {
+              "label": "A",
+              "position": {
+                "x": 6.015,
+                "y": 12.536
+              },
+              "label_position": {
+                "x": 6.124,
+                "y": 13.123
+              }
+            },
+            {
+              "label": "S",
+              "position": {
+                "x": 8.95,
+                "y": 9.664
+              },
+              "label_position": {
+                "x": 8.982,
+                "y": 10.266
+              }
+            }
+          ],
+          "lines": [
+            {
+              "label": "p",
+              "start": {
+                "x": 2.018,
+                "y": 10.968
+              },
+              "end": {
+                "x": 13.787,
+                "y": 7.094
+              },
+              "extent": "line",
+              "label_position": {
+                "x": 2.702,
+                "y": 11.254
+              }
+            }
+          ],
+          "circles": []
+        },
+        "solutions": [
+          {
+            "vertices": [
+              {
+                "x": 6.015,
+                "y": 12.536
+              },
+              {
+                "x": 11.885,
+                "y": 6.792
+              },
+              {
+                "x": 13.25881,
+                "y": 8.195945
+              },
+              {
+                "x": 7.38881,
+                "y": 13.939945
+              }
+            ]
+          },
+          {
+            "vertices": [
+              {
+                "x": 6.015,
+                "y": 12.536
+              },
+              {
+                "x": 11.885,
+                "y": 6.792
+              },
+              {
+                "x": 7.61636,
+                "y": 2.429724
+              },
+              {
+                "x": 1.74636,
+                "y": 8.173724
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

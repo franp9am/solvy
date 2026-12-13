@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+{% include "group_steps.html" %}
+{% include "correct_answer_note.html" %}
+{% include "exercise_body.html" %}
+{% if rejected_answer is not none %}
+{% if rejected_answer_is_right_but_incomplete %}
+<p class="wrong">Co máš obtažené, je správně, ale ještě to není všechno. Najdi i zbytek.</p>
+{% elif exercise.construction %}
+<p class="wrong">Takhle to ještě není správně. Zkus to znovu.</p>
+{% else %}
+<p class="wrong">{{ rejected_answer }} není správně. Zkus to znovu.</p>
+{% endif %}
+{% endif %}
+<form method="post" action="/topics/{{ topic.id }}/exercises/{{ exercise.id }}/answer" class="stacked-form">
+  {% if exercise.construction %}
+  {% include "construction_widget.html" %}
+  {% else %}
+  <input name="answer" placeholder="{{ topic.answer_placeholder }}" autocomplete="off" autocapitalize="none" required autofocus>
+  {% endif %}
+  <div class="answer-row">
+    {% set previous_exercise = group_progress.exercise_before(exercise) %}
+    {% set next_exercise = group_progress.exercise_after(exercise) %}
+    {% if previous_exercise %}
+    <a class="arrow-button" href="/topics/{{ topic.id }}/exercises/{{ previous_exercise.id }}" aria-label="Předchozí příklad" data-previous-exercise>←</a>
+    {% else %}
+    <span class="arrow-placeholder"></span>
+    {% endif %}
+    <button class="answer-button">Odpovědět</button>
+    {% if next_exercise %}
+    <a class="arrow-button" href="/topics/{{ topic.id }}/exercises/{{ next_exercise.id }}" aria-label="Další příklad" data-next-exercise>→</a>
+    {% else %}
+    <span class="arrow-placeholder"></span>
+    {% endif %}
+  </div>
+</form>
+{% include "reward_picture.html" %}
+<script src="{{ static_url('exercise_navigation.js') }}"></script>
+{% endblock %}

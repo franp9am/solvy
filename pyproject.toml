@@ -1,0 +1,23 @@
+[project]
+name = "solvy"
+version = "0.1.0"
+description = "Procvičování příkladů na přijímačky"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "itsdangerous",
+    "jinja2",
+    "python-multipart",
+    "uvicorn",
+    "zxcvbn>=4.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

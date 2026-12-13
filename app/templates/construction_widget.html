@@ -1,0 +1,21 @@
+<div class="construction" data-construction="{{ topic.id }}/{{ exercise.id }}">
+  <script type="application/json" data-construction-given>{{ exercise.construction.given.as_json_for_widget() | tojson }}</script>
+  <input type="hidden" name="answer" data-construction-answer>
+  <div class="construction-tools">
+    <button type="button" class="tool-button" data-tool="point">Bod</button>
+    <button type="button" class="tool-button" data-tool="label">Pojmenovat</button>
+    <button type="button" class="tool-button" data-tool="line">Přímka</button>
+    <button type="button" class="tool-button" data-tool="perpendicular">Kolmice</button>
+    <button type="button" class="tool-button" data-tool="parallel">Rovnoběžka</button>
+    <button type="button" class="tool-button" data-tool="circle">Kružnice</button>
+    <button type="button" class="tool-button" data-tool="circleWithRadiusInCm">Kružnice v cm</button>
+    <button type="button" class="tool-button" data-tool="compass">Kružítko</button>
+    <button type="button" class="tool-button" data-tool="midpoint">Střed</button>
+    <button type="button" class="tool-button trace-tool-button" data-tool="trace">Obtáhnout</button>
+    <button type="button" class="tool-button" data-undo>↶ Zpět</button>
+  </div>
+  <p class="construction-hint" data-construction-hint></p>
+  <svg class="construction-paper" data-construction-paper
+       viewBox="0 0 {{ exercise.construction.given.paper_width_cm }} {{ exercise.construction.given.paper_height_cm }}"></svg>
+</div>
+<script src="{{ static_url('construction_widget.js') }}" defer></script>

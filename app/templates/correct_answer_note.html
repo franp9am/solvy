@@ -1,0 +1,6 @@
+{% if correct_answer_note %}
+<p class="correct">Správně!{% if correct_answer_note.earned_points %} +{{ correct_answer_note.earned_points }} ⭐{% endif %}</p>
+{% if correct_answer_note.answered_exercise.shortcut %}
+<p class="shortcut">Všimni si: {{ correct_answer_note.answered_exercise.shortcut }}</p>
+{% endif %}
+{% endif %}

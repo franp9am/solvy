@@ -1,0 +1,3148 @@
+{
+  "exercises": [
+    {
+      "id": "asterix-trubadix-verses-1",
+      "prompt": "Za kolik dní složí 75 veršů?",
+      "correct_answer": "10",
+      "points": 2,
+      "story": "Bard Trubadix skládá dlouhou píseň na oslavu. Skládá ji stále stejným tempem. Za 8 dní složí 60 veršů.",
+      "illustration": {
+        "static_path": "illustrations/asterix_lyra.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-stone-age-firewood-1",
+      "prompt": "Kolik náručí dřeva potřebují lovci na 8 nocí?",
+      "correct_answer": "28",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla v době kamenné. V tábořišti lovců hoří oheň, který nesmí vyhasnout. Každou noc spálí stejně dřeva. Na 10 nocí potřebují lovci 35 náručí dřeva.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_lascaux.jpg",
+        "credit": "Jeskynní malba v Lascaux, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+      }
+    },
+    {
+      "id": "pompeii-oil-1",
+      "prompt": "Kolik asů zaplatí Bára za 12 džbánů oleje?",
+      "correct_answer": "32",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla na tržišti v Pompejích. Kupec tam prodává olivový olej a všechny džbány stojí stejně. 15 džbánů oleje stojí 40 asů.",
+      "illustration": {
+        "static_path": "illustrations/kobke_pompeje.jpg",
+        "credit": "Christen Købke: Fórum v Pompejích, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christen_Schjellerup_K%C3%B8bke_-_The_Forum,_Pompeii,_with_Vesuvius_in_the_Distance_-_85.PA.43_-_J._Paul_Getty_Museum.jpg"
+      }
+    },
+    {
+      "id": "hp-weasley-knitting-1",
+      "prompt": "Za kolik minut upletou jehlice 32 centimetrů šály?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Paní Weasleyová očarovala jehlice, aby samy pletly šálu pro Rona. Jehlice pletou stále stejně rychle. Za 6 minut upletou 16 centimetrů šály.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_pleteni.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-tigers-leaflets-1",
+      "prompt": "Kolik minut to trvá, když stejné letáky roznáší 6 dětí?",
+      "correct_answer": "40",
+      "points": 2,
+      "story": "Tygři roznášejí po sídlišti letáky a pomáhají jim kamarádi ze třídy. Všichni roznášejí stejně rychle. Když letáky roznáší 10 dětí, trvá to 24 minut.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_letaky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-motor-fuel-1",
+      "prompt": "Kolik litrů nafty spotřebuje motor za 8 hodin plavby?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Je bezvětří, a tak Crucis pluje na motor. Motor spotřebuje každou hodinu stejně nafty. Za 2 hodiny plavby spotřebuje motor 5 litrů nafty.",
+      "illustration": {
+        "static_path": "illustrations/alea_aivazovskij_klidne_more.jpg",
+        "credit": "Ivan Ajvazovskij: Klidné moře, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ruhige_See_by_Iwan_Aiwasowski,_1887.jpg"
+      }
+    },
+    {
+      "id": "hunters-supplies-1",
+      "prompt": "Na kolik dní cesty mu stačí 12 váčků sušeného masa?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla mezi Indiány. Lovec se chystá na dlouhou cestu a balí si sušené maso. Každý den ho sní stejně. Na 9 dní cesty potřebuje 6 váčků sušeného masa.",
+      "illustration": {
+        "static_path": "illustrations/catlin_lov_bizonu.jpg",
+        "credit": "George Catlin: Lov bizonů, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Catlin_-_Buffalo_Hunt,_A_Numerous_Group.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-britain-map-1",
+      "prompt": "Kolik mil je ve skutečnosti dlouhá cesta, která na mapě měří 6 palců?",
+      "correct_answer": "45",
+      "points": 2,
+      "story": "Morgavsa plánuje nad starou mapou Británie cestu ke kamennému kruhu. Mapa má všude stejné měřítko. Cesta, která na mapě měří 8 palců, je ve skutečnosti dlouhá 60 mil.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_stonehenge.jpg",
+        "credit": "Foto: Diego Delso, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_09.JPG"
+      }
+    },
+    {
+      "id": "minecraft-brewing-1",
+      "prompt": "Za kolik sekund uvaří 9 lektvarů?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Stavitelka vaří na varném stojanu lektvary vidění ve tmě. Při každém vaření zaplní všechna místa na lahvičky a každé vaření trvá stejně dlouho. Za 80 sekund uvaří 12 lektvarů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_lektvar.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "crucis-water-1",
+      "prompt": "Na kolik dní plavby stačí posádce 240 litrů vody?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Sammy doplňuje na Crucis zásoby pitné vody. Posádka spotřebuje každý den stejně. Na 12 dní plavby potřebuje posádka 160 litrů vody.",
+      "illustration": {
+        "static_path": "illustrations/alea_kanystr.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-chase-1",
+      "prompt": "Kolik metrů ujedou za 15 minut?",
+      "correct_answer": "5000",
+      "points": 2,
+      "story": "Luk, Biggi a Patrik sledují na kolech podezřelou dodávku. Jedou stále stejně rychle. Za 12 minut ujedou 4000 metrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_kolo.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-rowing-boat-1",
+      "prompt": "Na kolik záběrů ujede 21 metrů?",
+      "correct_answer": "6",
+      "points": 2,
+      "story": "Patrik vesluje na loďce přes rybník k ostrůvku. Každým záběrem vesel popojede stejně daleko. Na 10 záběrů ujede 35 metrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_lodka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-dried-kelp-fuel-1",
+      "prompt": "Kolik sušených chaluh v balících spotřebuje na 40 kusů vytěženého železa?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Alex taví v peci vytěžené železo. Topí balíky sušených chaluh, které si sama slepila. V každém balíku je stejně chaluh a každý balík hoří stejně dlouho. 27 sušených chaluh v balících jí vystačí na 60 kusů vytěženého železa.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_balik_chaluh.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-anchor-chain-1",
+      "prompt": "Kolik metrů řetězu pustí Lennox na 10 metrů hloubky?",
+      "correct_answer": "35",
+      "points": 1,
+      "story": "Lennox spouští kotvu. Čím hlubší je voda, tím víc řetězu musí pustit, vždy ve stejném poměru. Na 2 metry hloubky pustí 7 metrů řetězu.",
+      "illustration": {
+        "static_path": "illustrations/alea_kotva.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-hp-elves-dishes-1",
+      "prompt": "Za kolik minut umyje všechno nádobí 12 skřítků?",
+      "correct_answer": "10",
+      "points": 2,
+      "story": "Po hostině ve Velké síni myjí domácí skřítkové v bradavické kuchyni horu nádobí. Všichni myjí stejně rychle. 5 skřítků umyje všechno nádobí za 24 minut.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_dynova_stava.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-pancakes-1",
+      "prompt": "Na kolik palačinek mu stačí 300 gramů mouky?",
+      "correct_answer": "9",
+      "points": 2,
+      "story": "Sammy peče v lodní kuchyni palačinky pro celou posádku. Všechny dělá stejně velké. Na 15 palačinek potřebuje 500 gramů mouky.",
+      "illustration": {
+        "static_path": "illustrations/alea_palacinky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-sail-repair-1",
+      "prompt": "Za kolik minut zašije Tess 48 centimetrů trhliny?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Tess zašívá roztrženou plachtu. Šije stále stejně rychle. Za 5 minut zašije 12 centimetrů trhliny.",
+      "illustration": {
+        "static_path": "illustrations/plachetnice.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hagrid-pumpkins-1",
+      "prompt": "Kolik dýní naloží za 18 hodin?",
+      "correct_answer": "63",
+      "points": 2,
+      "story": "Hagrid celý týden sklízí na záhonu obří dýně na halloweenskou hostinu a nakládá je na vůz. Pracuje stále stejně rychle. Za 24 hodin naloží 84 dýní.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_dyne.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-day-length-1",
+      "prompt": "Kolik minut musí hrát, aby ve hře prožila 30 herních hodin?",
+      "correct_answer": "25",
+      "points": 2,
+      "story": "Hráčka si pustí Minecraft. Čas ve hře běží pořád stejně rychle, jen mnohem rychleji než ve skutečnosti. Za 20 minut hraní prožije ve hře 24 herních hodin.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_zapad_slunce.jpg",
+        "credit": "Snímek ze hry Minetest: Perttu Ahola a vývojáři Minetestu, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_Game_Version_5.1.0.jpg"
+      }
+    },
+    {
+      "id": "minecraft-planks-as-fuel-1",
+      "prompt": "Kolik dubových prken spálí na 12 bloků skla?",
+      "correct_answer": "8",
+      "points": 2,
+      "story": "Steve taví v peci písek na sklo. Uhlí mu došlo, a tak do pece přikládá dubová prkna. Každé prkno hoří stejně dlouho. Na 15 bloků skla spálí 10 dubových prken.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_pec.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-hiccup-potion-1",
+      "prompt": "Na kolik litrů vody jí vystačí 30 lžic drceného kapradí?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Morgavsa vaří v kotli lektvar proti škytavce. Na každý litr vody dává stejné množství drceného kapradí. Na 12 litrů vody dá 15 lžic drceného kapradí.",
+      "illustration": {
+        "static_path": "illustrations/kotlik.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-idefix-laps-1",
+      "prompt": "Kolik kol oběhne za 42 minut?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Pejsek Idefix běhá kolem vesnice stále stejně rychle. 4 kola oběhne za 14 minut.",
+      "illustration": {
+        "static_path": "illustrations/asterix_mozaika_pes.jpg",
+        "credit": "14GTR: Římská mozaika se psem a kancem, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boar_confronting_a_hunting_dog_mosaic,_British_Museum.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-potion-bottles-1",
+      "prompt": "Kolik lahviček naplní, když má 12 litrů lektvaru?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Morgavsa přelévá hotový lektvar z kotle do lahviček. Všechny lahvičky jsou stejně velké a každou naplní až po okraj. 10 litrů lektvaru jí stačí přesně na 25 lahviček.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_lahvicka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-hermione-library-1",
+      "prompt": "Kolik stran přečte Hermiona za 8 minut?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "Hermiona čte v bradavické knihovně tlustou knihu o dějinách kouzel. Čte stále stejně rychle. Za 12 minut přečte 9 stran.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_spitzweg_knihomol.jpg",
+        "credit": "Carl Spitzweg: Knihomol, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_%22The_Bookworm%22.jpg"
+      }
+    },
+    {
+      "id": "asterix-shield-weight-1",
+      "prompt": "Kolik kilogramů váží 10 štítů?",
+      "correct_answer": "75",
+      "points": 1,
+      "story": "Vesnický kovář kuje pro Galy štíty. Všechny štíty jsou stejně těžké. 4 štíty váží 30 kilogramů.",
+      "illustration": {
+        "static_path": "illustrations/asterix_stit.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-thatched-roofs-1",
+      "prompt": "Kolik snopů slámy potřebují na 8 chýší?",
+      "correct_answer": "100",
+      "points": 1,
+      "story": "Po bouřce opravují Galové střechy chýší. Všechny chýše jsou stejně velké. Na 6 chýší potřebují 75 snopů slámy.",
+      "illustration": {
+        "static_path": "illustrations/asterix_chyse.jpg",
+        "credit": "Foto: Tim Sheerman-Chase, CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Little_Woodbury_Iron_Age_Roundhouse_-_55402819477.jpg"
+      }
+    },
+    {
+      "id": "inverse-morgana-broom-speed-1",
+      "prompt": "Kolik minut jí cesta trvá, když letí rychlostí 30 kilometrů za hodinu?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Morgana létá na koštěti pořád stejnou cestu z hradu na trh. Čím rychleji letí, tím dřív tam je. Když letí rychlostí 20 kilometrů za hodinu, trvá jí cesta 30 minut.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_carodejnice_na_kosteti.jpg",
+        "credit": "Raphael Tuck & Sons: Čarodějnice na koštěti s černou kočkou (stará pohlednice), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%22Hallowe%27en.%22_(A_Witch_riding_a_broomstick_with_a_black_cat).jpg"
+      }
+    },
+    {
+      "id": "tigers-watching-camera-1",
+      "prompt": "Kolik snímků pořídí za 6 minut?",
+      "correct_answer": "9",
+      "points": 1,
+      "story": "Luk nastavil fotoaparát, aby hlídal vchod do starého skladu. Přístroj fotí sám, pořád ve stejných odstupech. Za 2 minuty pořídí 3 snímky.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_fotoaparat.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-night-candles-1",
+      "prompt": "Kolik svíček potřebuje na 48 hodin?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Morgana se po nocích učí kouzla při svíčce. Všechny svíčky jsou stejné, hoří stejně dlouho a Morgana je zapaluje jednu po druhé. 12 svíček jí vydrží 32 hodin.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_svicka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-glistering-melon-1",
+      "prompt": "Kolik smaragdů zaplatí za 18 zlatavých kousků melounu?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Stavitelka chce vařit lektvary léčení a potřebuje k nim zlatavé kousky melounu. Kupuje je od zkušeného farmáře ve vesnici za smaragdy a cena se nemění. Za 20 smaragdů dostane 15 zlatavých kousků melounu.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_meloun.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-galleon-weight-1",
+      "prompt": "Kolik gramů váží 8 galeonů?",
+      "correct_answer": "100",
+      "points": 2,
+      "story": "Skřeti v Gringottově bance váží na vahách zlaté galeony. Všechny galeony váží stejně. 10 galeonů váží 125 gramů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_galeony.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-bamboo-planks-1",
+      "prompt": "Kolik stonků bambusu spotřebuje na 6 bambusových prken?",
+      "correct_answer": "27",
+      "points": 1,
+      "story": "Alex staví v džungli bambusovou chatku. Stonky bambusu nejdřív spojí do bambusových bloků a z nich vyrobí bambusová prkna, vždy podle stejných receptů. Na 2 bambusová prkna spotřebuje 9 stonků bambusu.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_bambus.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-harbour-fee-1",
+      "prompt": "Za kolik nocí v přístavu zaplatí posádka 150 eur?",
+      "correct_answer": "9",
+      "points": 2,
+      "story": "Crucis kotví v přístavu v Amsterdamu. Za každou noc platí posádka stejný poplatek. Za 12 nocí v přístavu zaplatí 200 eur.",
+      "illustration": {
+        "static_path": "illustrations/alea_vroom_pristav_amsterdam.jpg",
+        "credit": "Hendrick Cornelisz Vroom: Přístav v Amsterdamu, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VROOM_Hendrick_Cornelisz_The_Harbour_in_Amsterdam.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-herb-market-1",
+      "prompt": "Kolik sáčků sušené meduňky koupí za 16 měďáků?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Morgana kupuje na trhu sušenou meduňku do lektvarů. Všechny sáčky jsou stejně velké a stojí stejně. Za 3 sáčky sušené meduňky zaplatí 4 měďáky.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_kohler_medunka.jpg",
+        "credit": "Köhlerův atlas léčivých rostlin: Meduňka lékařská, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Melissa_K%C3%B6hler.jpg"
+      }
+    },
+    {
+      "id": "asterix-feast-bread-1",
+      "prompt": "Na kolik bochníků chleba jim stačí 9 kilogramů mouky?",
+      "correct_answer": "6",
+      "points": 2,
+      "story": "Galové pečou na hostinu chleba. Všechny bochníky jsou stejně velké. Na 10 bochníků chleba potřebují 15 kilogramů mouky.",
+      "illustration": {
+        "static_path": "illustrations/asterix_chleba.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-mandrake-compost-1",
+      "prompt": "Kolik kilogramů kompostu potřebuje na 6 květináčů?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Profesorka Prýtová přesazuje se žáky ve skleníku mandragory. Do každého květináče dává stejně kompostu. Na 3 květináče potřebuje 5 kilogramů kompostu.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_mandragora.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-paintings-1",
+      "prompt": "Kolik smaragdů zaplatí za 18 obrazů?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Alex zdobí svůj dům obrazy. Kupuje je od zkušeného pastýře ve vesnici za smaragdy a cena se nemění. Za 6 obrazů zaplatí 4 smaragdy.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_obraz.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alfa-cru-busking-1",
+      "prompt": "Kolik eur vybere za 16 hodin hraní?",
+      "correct_answer": "200",
+      "points": 1,
+      "story": "Alfa Cru hraje celé léto v přístavech na ulici a vybírá peníze do klobouku. Každou hodinu vybere stejně. Za 24 hodin hraní vybere 300 eur.",
+      "illustration": {
+        "static_path": "illustrations/alea_klobouk.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-carpets-1",
+      "prompt": "Kolik bloků bílé vlny spotřebuje na 12 bílých koberců?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Stavitelka pokrývá podlahu v novém domě bílými koberci. Koberce vyrábí z bílé vlny, vždy podle stejného receptu. Na 9 bílých koberců spotřebuje 6 bloků bílé vlny.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_koberce.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-rudolf-pepper-1",
+      "prompt": "Kolik krejcarů zaplatí Bára za 18 lotů pepře?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla v Praze za císaře Rudolfa II. Kupec na trhu váží vzácný pepř a každý lot prodává stejně draho. 15 lotů pepře stojí 50 krejcarů.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_arcimboldo_rudolf.jpg",
+        "credit": "Giuseppe Arcimboldo: Rudolf II. jako Vertumnus, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Rudolf_II_of_Habsburg_as_Vertumnus_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "asterix-potion-sips-1",
+      "prompt": "Kolik doušků nápoje musí Asterix vypít, aby měl sílu na 90 minut?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Kouzelný nápoj druida Panoramixe dodává sílu jen na čas. Každý doušek přidá stejně dlouhou dobu. Kdo vypije 10 doušků nápoje, má sílu na 75 minut.",
+      "illustration": {
+        "static_path": "illustrations/asterix_cutora.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hogwarts-express-1",
+      "prompt": "Kolik kilometrů ujede vlak za 8 minut?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Harry jede Bradavickým expresem do školy. Vlak jede stále stejně rychle. Za 4 minuty ujede 5 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/parni_vlak_glenfinnan.jpg",
+        "credit": "Foto: Daniel Kraft, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jacobite_on_Glenfinnan_Viaduct_2_20211024.jpg"
+      }
+    },
+    {
+      "id": "market-fish-1",
+      "prompt": "Kolik sestercií zaplatí za 28 ryb?",
+      "correct_answer": "70",
+      "points": 2,
+      "story": "Asterix a Obelix nakupují na trhu ryby na velkou hostinu pro celou vesnici. Všechny ryby stojí stejně. 16 ryb stojí 40 sestercií.",
+      "illustration": {
+        "static_path": "illustrations/asterix_ryba.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-pumpkin-juice-1",
+      "prompt": "Kolik kilogramů dýní potřebují na 20 litrů šťávy?",
+      "correct_answer": "35",
+      "points": 1,
+      "story": "Domácí skřítkové v bradavické kuchyni připravují k večeři dýňovou šťávu. Míchají ji stále podle stejného receptu. Na 12 litrů šťávy potřebují 21 kilogramů dýní.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_dynova_stava.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-atlas-pirate-loot-1",
+      "prompt": "Kolik zlaťáků dostane každý, když se stejná truhla rozdělí mezi 8 pirátů?",
+      "correct_answer": "45",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na pirátské lodi. Piráti si spravedlivě dělí truhlu zlaťáků, každý dostane stejně. Když se truhla rozdělí mezi 6 pirátů, dostane každý 60 zlaťáků.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_lod_van_de_velde.jpg",
+        "credit": "Willem van de Velde mladší: Lodě za bezvětří, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_(II)_-_Calm_-_Dutch_Ships_Coming_to_Anchor_-_WGA24523.jpg"
+      }
+    },
+    {
+      "id": "hermione-potion-1",
+      "prompt": "Kolik lístků máty potřebuje na 16 lahviček odvaru?",
+      "correct_answer": "40",
+      "points": 1,
+      "story": "Hermiona vaří v hodině lektvarů povzbuzující odvar pro celou třídu. Na 24 lahviček odvaru potřebuje 60 lístků máty.",
+      "illustration": {
+        "static_path": "illustrations/teniers_alchymista.jpg",
+        "credit": "David Teniers ml.: Alchymista, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_de_Jonge_-_The_Alchemist_-_261_-_Mauritshuis.jpg"
+      }
+    },
+    {
+      "id": "inverse-dragon-fish-supply-1",
+      "prompt": "Na kolik dní vystačí stejná zásoba 2 dráčatům?",
+      "correct_answer": "36",
+      "points": 1,
+      "story": "Čarodějnice mají ve sklepě zásobu ryb pro dračí mláďata. Každé dráče sežere každý den stejně. 8 dráčatům vystačí zásoba na 9 dní.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_drace.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-carrots-and-bread-1",
+      "prompt": "Kolik chlebů musí sníst Steve, aby zahnal stejně hladu, jako když Alex sní 30 mrkví?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Steve a Alex si balí jídlo na dlouhou výpravu. Steve si bere chleba, Alex mrkve. Všechny chleby jsou stejně sytné a všechny mrkve také. Když Alex sní 10 mrkví, zažene tím stejně hladu, jako když Steve sní 6 chlebů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_chleba_mrkev.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-tide-1",
+      "prompt": "Za kolik minut stoupne hladina o 40 centimetrů?",
+      "correct_answer": "75",
+      "points": 2,
+      "story": "Crucis kotví v zátoce a Alea sleduje příliv. Hladina stoupá stále stejně rychle. Za 60 minut stoupne hladina o 32 centimetrů.",
+      "illustration": {
+        "static_path": "illustrations/alea_monet_odliv.jpg",
+        "credit": "Claude Monet: Odliv v Pourville, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Low_Tide_at_Pourville,_by_Claude_Monet,_Cleveland_Museum_of_Art,_1947.196.jpg"
+      }
+    },
+    {
+      "id": "atlas-bedouin-caravan-1",
+      "prompt": "Za kolik hodin ujde karavana 54 kilometrů?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v Arábii mezi beduíny. Karavana velbloudů kráčí pouští stále stejně rychle. Za 4 hodiny ujde karavana 18 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_karavana.jpg",
+        "credit": "Théodore Frère: Karavana velbloudů v poušti, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%27Camel_Train_in_the_Desert%27_by_Charles-Th%C3%A9odore_Fr%C3%A8re,_1855.jpg"
+      }
+    },
+    {
+      "id": "atlas-troy-weaving-1",
+      "prompt": "Kolik loktů plátna utká za 10 dní?",
+      "correct_answer": "15",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla ve starověké Tróji. Dívá se, jak tkadlena tká na stavu plátno. Každý den utká stejný kus. Za 4 dny utká 6 loktů plátna.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_tkalcovsky_stav.jpg",
+        "credit": "Řecká váza s tkadlenami (Metropolitní muzeum umění), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greekurnwithweavers_(cropped_to_warp-weighted_loom).jpg"
+      }
+    },
+    {
+      "id": "bertie-beans-1",
+      "prompt": "Kolik sáčků fazolek koupí Ron za 32 srpců?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Ron kupuje v Medovém ráji Bertíkovy fazolky tisíckrát jinak na oslavu pro celou nebelvírskou kolej. Všechny sáčky stojí stejně. 30 sáčků stojí 40 srpců.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_fazolky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-dragon-coach-1",
+      "prompt": "Za kolik minut ujede kočár 18 kilometrů?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Na čarodějný hrad jedou Morgavsa a Morgana kočárem, který táhnou draci. Kočár jede stále stejně rychle. Za 20 minut ujede 15 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_rackham_hrad.jpg",
+        "credit": "Arthur Rackham: Vjezd do čarodějného hradu, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_rackham_the_entrance_to_the_witches_castle_034000).jpg"
+      }
+    },
+    {
+      "id": "atlas-leonardo-paint-1",
+      "prompt": "Kolik lžiček oleje dá na 12 lžic prášku?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v dílně Leonarda da Vinci. Pomáhá tam míchat modrou barvu z barevného prášku a lněného oleje, pokaždé ve stejném poměru. Na 4 lžíce prášku dá 10 lžiček oleje.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_mona_lisa.jpg",
+        "credit": "Leonardo da Vinci: Mona Lisa, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+      }
+    },
+    {
+      "id": "atlas-mesopotamia-tablets-1",
+      "prompt": "Za kolik hodin popíše písař 20 tabulek?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla ve staré Mezopotámii. Písař vyrývá rákosovým pisátkem znaky do hliněných tabulek a píše stále stejně rychle. Za 2 hodiny popíše 5 tabulek.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_klinopisna_tabulka.jpg",
+        "credit": "Klínopisná tabulka (Metropolitní muzeum umění), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_student_exercise_tablet_MET_DP360672.jpg"
+      }
+    },
+    {
+      "id": "atlas-hussite-wagons-1",
+      "prompt": "Kolik mil ujedou vozy za 15 dní?",
+      "correct_answer": "40",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla mezi husity. Jejich vozy táhnou krajinou a každý den ujedou stejný kus cesty. Za 9 dní ujedou vozy 24 mil.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_husitsky_vuz.jpg",
+        "credit": "Foto: Ludek, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Husitsky_bojovy_vuz_replika.jpg"
+      }
+    },
+    {
+      "id": "tigers-library-search-1",
+      "prompt": "Kolik polic prohledají za 25 minut?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Tygři hledají v městské knihovně starý plán domu. Police prohledávají stále stejně rychle. Za 10 minut prohledají 4 police.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_knihy.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-legion-march-1",
+      "prompt": "Za kolik dní ujde 175 mil?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Římská legie pochoduje do Galie. Každý den ujde stejný kus cesty. Za 2 dny ujde 35 mil.",
+      "illustration": {
+        "static_path": "illustrations/asterix_rimska_silnice.jpg",
+        "credit": "Foto: Livioandronico2013, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg"
+      }
+    },
+    {
+      "id": "alea-rope-price-1",
+      "prompt": "Kolik metrů lana koupí Ben za 15 eur?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Ben kupuje v přístavním obchodě nové lano na plachty. Každý metr lana stojí stejně. 6 metrů lana stojí 9 eur.",
+      "illustration": {
+        "static_path": "illustrations/alea_lano.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-ink-supply-1",
+      "prompt": "Kolik lahviček inkoustu potřebuje na 54 svitků pergamenu?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Hermiona si dělá z každé hodiny podrobné zápisky. Na každý svitek pergamenu spotřebuje stejně inkoustu. 4 lahvičky inkoustu jí stačí na 18 svitků pergamenu.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_inkoust.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-oak-fence-1",
+      "prompt": "Kolik dílů plotu vyrobí, když spotřebuje 20 dubových prken?",
+      "correct_answer": "15",
+      "points": 1,
+      "story": "Steve ohrazuje pastvinu pro ovce dubovým plotem. Díly plotu vyrábí na pracovním stole z dubových prken a tyček, vždy podle stejného receptu. Tyček má dost. Na 3 díly plotu spotřebuje 4 dubová prkna.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_recept_krumpace.jpg",
+        "credit": "Snímek ze hry Minetest: Perttu Ahola a vývojáři Minetestu, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_crafting_menu_with_stone_pickaxe.png"
+      }
+    },
+    {
+      "id": "magic-potion-1",
+      "prompt": "Kolik snítek jmelí potřebuje na 12 kotlů nápoje?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Blíží se velká bitva s Římany a druid Panoramix vaří kouzelný nápoj pro celou vesnici i pro sousední galské kmeny. Na 18 kotlů nápoje potřebuje 45 snítek jmelí.",
+      "illustration": {
+        "static_path": "illustrations/kotlik.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-lanterns-1",
+      "prompt": "Kolik železných ingotů spotřebuje na 18 luceren?",
+      "correct_answer": "16",
+      "points": 1,
+      "story": "Steve osvětluje vesnici lucernami. Železné ingoty rozdělí na nugety a z nugetů a loučí vyrábí lucerny, vždy podle stejných receptů. Loučí má dost. Na 27 luceren spotřebuje 24 železných ingotů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_lucerna.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-rain-cauldron-1",
+      "prompt": "Kolik litrů vody naprší do kotle za 4 hodiny?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "V Británii zase prší. Morgavsa nechala na dvoře prázdný kotel a déšť do něj padá stále stejně hustě. Za 2 hodiny do něj naprší 3 litry vody.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_constable_dest.jpg",
+        "credit": "John Constable: Studie moře s dešťovým mrakem, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Constable_-_Seascape_Study_with_Rain_Cloud.jpg"
+      }
+    },
+    {
+      "id": "footprints-1",
+      "prompt": "Kolik metrů měří dohromady 12 kroků?",
+      "correct_answer": "9",
+      "points": 1,
+      "story": "Biggi měří stopy, které pachatel nechal v blátě. Všechny jeho kroky byly stejně dlouhé. 4 kroky měří dohromady 3 metry.",
+      "illustration": {
+        "static_path": "illustrations/lupa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-morgavsa-bottle-size-1",
+      "prompt": "Na kolik lahviček lektvar vystačí, když ho rozlije do lahviček po 6 decilitrech?",
+      "correct_answer": "10",
+      "points": 2,
+      "story": "Morgavsa uvařila plný kotel lektvaru a rozlévá ho do lahviček. Může si vybrat menší, nebo větší lahvičky. Když lektvar rozlije do lahviček po 5 decilitrech, vystačí přesně na 12 lahviček.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_lahvicka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-crucis-water-crew-1",
+      "prompt": "Na kolik dní vystačí stejná nádrž pro 8 lidí na palubě?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Na Crucis je plná nádrž pitné vody. Každý člověk na palubě vypije každý den stejně. Pro 12 lidí na palubě vystačí voda na 20 dní.",
+      "illustration": {
+        "static_path": "illustrations/alea_kanystr.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-nile-boat-1",
+      "prompt": "Za kolik hodin uplují 36 kilometrů?",
+      "correct_answer": "8",
+      "points": 2,
+      "story": "V Egyptě se čarodějnice plaví po Nilu na loďce. Proud je nese stále stejně rychle. Za 10 hodin uplují 45 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_roberts_nil.jpg",
+        "credit": "David Roberts: Pohled na Nil s pyramidami v Dahšúru a Sakkáře, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_on_the_Nile_looking_towards_the_pyramids_of_Dashour_and_Taccara_-_David_Roberts,_R.A._LCCN2002717571.jpg"
+      }
+    },
+    {
+      "id": "hp-nettle-cauldrons-1",
+      "prompt": "Na kolik kotlíků mu stačí 75 gramů kopřiv?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Profesor Snape chystá na hodinu lektvarů sušené kopřivy. Ke každému kotlíku jich připraví stejně. Na 2 kotlíky připraví 15 gramů kopřiv.",
+      "illustration": {
+        "static_path": "illustrations/teniers_alchymista.jpg",
+        "credit": "David Teniers ml.: Alchymista, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_de_Jonge_-_The_Alchemist_-_261_-_Mauritshuis.jpg"
+      }
+    },
+    {
+      "id": "atlas-viking-ship-1",
+      "prompt": "Kolik mil upluje loď za 12 hodin?",
+      "correct_answer": "80",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla mezi Vikingy. Jejich loď má vítr v plachtě a pluje stále stejně rychle. Za 3 hodiny upluje loď 20 mil.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_vikinska_lod.jpg",
+        "credit": "Foto: Larry Lamsa, CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oseberg_Ship_-_Viking_Ship_Museum_(Oslo).jpg"
+      }
+    },
+    {
+      "id": "morgavsa-papyrus-copying-1",
+      "prompt": "Kolik řádků opíše za 15 minut?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "Morgana opisuje kouzelné formule na svitek papyru. Píše pomalu, ale stále stejně rychle. Za 5 minut opíše 2 řádky.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_papyrus.jpg",
+        "credit": "Aniho papyrus, staroegyptský svitek, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Papyrus_of_Ani_BM_Sheet_12.jpg"
+      }
+    },
+    {
+      "id": "minecraft-ladders-1",
+      "prompt": "Kolik tyček spotřebuje na 6 žebříků?",
+      "correct_answer": "14",
+      "points": 1,
+      "story": "Alex chce vylézt na vysokou skálu a vyrábí si žebříky z tyček. Každý žebřík vyrábí podle stejného receptu. Na 3 žebříky spotřebuje 7 tyček.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_zebrik_v_horach.jpg",
+        "credit": "Snímek ze hry Minetest: AirSThib, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_-_Screenshot4.png"
+      }
+    },
+    {
+      "id": "tigers-rope-price-1",
+      "prompt": "Kolik metrů lana koupí za 160 korun?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Patrik kupuje pevné lano na výpravu. Každý metr lana stojí stejně. 6 metrů lana stojí 80 korun.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_lano.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-helmet-polishing-1",
+      "prompt": "Za kolik minut vyleští 8 přileb?",
+      "correct_answer": "60",
+      "points": 1,
+      "story": "Legionář musí za trest vyleštit přilby celé posádky tábora. Leští stále stejným tempem. 4 přilby vyleští za 30 minut.",
+      "illustration": {
+        "static_path": "illustrations/asterix_prilba.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-merchant-ship-1",
+      "prompt": "Za kolik hodin upluje 18 mil?",
+      "correct_answer": "4",
+      "points": 1,
+      "story": "Kupecká loď veze do Galie olivový olej a pluje stále stejně rychle. Za 6 hodin upluje 27 mil.",
+      "illustration": {
+        "static_path": "illustrations/asterix_galera.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-broom-training-1",
+      "prompt": "Za kolik minut uletí Harry 12 kilometrů?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Harry trénuje na famfrpál a krouží na koštěti nad hřištěm. Letí stále stejně rychle. Za 4 minuty uletí 6 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_koste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-fang-food-1",
+      "prompt": "Za kolik dní sežere Tesák 10 kilogramů masa?",
+      "correct_answer": "4",
+      "points": 1,
+      "story": "Hagrid krmí svého velkého psa Tesáka. Tesák sežere každý den stejně masa. Za 6 dní sežere 15 kilogramů masa.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_merck_doga.jpg",
+        "credit": "Johann Christof Merck: Ulmská doga, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Christof_Merck_-_Ulmer_Dogge_-_WGA15061.jpg"
+      }
+    },
+    {
+      "id": "minecraft-glass-panes-1",
+      "prompt": "Kolik bloků skla spotřebuje na 40 tabulek skla?",
+      "correct_answer": "15",
+      "points": 2,
+      "story": "Steve zasklívá okna svého hradu tabulkami skla. Tabulky vyrábí z bloků skla, vždy podle stejného receptu. Na 32 tabulek skla spotřebuje 12 bloků skla.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_okno.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-victorian-lamps-1",
+      "prompt": "Kolik lamp rozsvítí lampář za 25 minut?",
+      "correct_answer": "15",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v Londýně za královny Viktorie. Večer sleduje lampáře, který rozsvěcí plynové lampy. Pracuje stále stejně rychle. Za 10 minut rozsvítí 6 lamp.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_plynova_lampa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-hogsmeade-walk-1",
+      "prompt": "Kolik metrů ujdou za 9 minut?",
+      "correct_answer": "750",
+      "points": 2,
+      "story": "Hermiona jde s kamarády z Bradavic na výlet do Prasinek. Jdou stále stejně rychle. Za 15 minut ujdou 1250 metrů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_stademann_zimni_vesnice.jpg",
+        "credit": "Adolf Stademann: Radovánky na ledě, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adolf_Stademann_-_Eisvergn%C3%BCgen.jpg"
+      }
+    },
+    {
+      "id": "minecraft-repeaters-1",
+      "prompt": "Za kolik sekund projde signál přes 20 redstonových zesilovačů?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Stavitelka staví dlouhé redstonové vedení. Všechny redstonové zesilovače nastavila na stejné, nejdelší zpoždění. Redstonový vodič mezi nimi signál nezdrží. Signál projde přes 10 redstonových zesilovačů za 4 sekundy.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_zesilovac.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-shadow-height-1",
+      "prompt": "Kolik metrů měří stín věci vysoké 18 metrů?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Luk zjišťuje výšky podle stínů. Všechny stíny měří ve stejnou chvíli, takže vyšší věc má ve stejném poměru delší stín. Věc vysoká 6 metrů vrhá stín dlouhý 10 metrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_stin.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "luk-cipher-1",
+      "prompt": "Kolik řádků rozluští za 15 minut?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "Luk luští na počítači tajnou zprávu. Každý řádek mu trvá stejně dlouho. 4 řádky rozluští za 10 minut.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_sifra.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-sweeping-broom-1",
+      "prompt": "Za kolik minut zamete koště 20 metrů chodby?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "Morganě se konečně povedlo očarovat koště, aby samo zametalo dlouhou hradní chodbu. Koště zametá stále stejně rychle. Za 9 minut zamete 30 metrů chodby.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_koste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-feast-firewood-1",
+      "prompt": "Za kolik hodin spálí oheň 54 polen?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Na hostině se nad ohněm otáčí rožeň s pečení. Oheň hoří celou dobu stejně. Za 10 hodin spálí oheň 45 polen.",
+      "illustration": {
+        "static_path": "illustrations/asterix_ohniste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-gaulish-miles-1",
+      "prompt": "Kolik galských mil měří cesta dlouhá 12 římských mil?",
+      "correct_answer": "8",
+      "points": 2,
+      "story": "Galové měří cesty na galské míle, Římané na římské míle. Galská míle je delší. Cesta dlouhá 10 galských mil měří 15 římských mil.",
+      "illustration": {
+        "static_path": "illustrations/asterix_milnik.jpg",
+        "credit": "Foto: Pierre André Leclercq, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alise-Sainte-Reine_Replica_Roman_milestone_(miliarium).jpg"
+      }
+    },
+    {
+      "id": "minecraft-rails-1",
+      "prompt": "Kolik kolejí vyrobí, když spotřebuje 9 železných ingotů?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Steve staví dlouhou železnici ke svému dolu. Koleje vyrábí na pracovním stole ze železných ingotů, vždy podle stejného receptu. Tyček má dost. Na 8 kolejí spotřebuje 3 železné ingoty.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_koleje.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-kitten-milk-1",
+      "prompt": "Kolik decilitrů mléka nalije pro 8 koťat?",
+      "correct_answer": "20",
+      "points": 2,
+      "story": "U čarodějnic se zabydlela koťata. Morgana jim každé ráno nalévá mléko a každé kotě dostane stejně. Pro 10 koťat nalije 25 decilitrů mléka.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_ronner_kotata.jpg",
+        "credit": "Henriëtte Ronner-Knip: Hrající si koťata, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henriette_Ronner-Knip_-_Kittens_at_Play.png"
+      }
+    },
+    {
+      "id": "hp-chocolate-frogs-1",
+      "prompt": "Kolik svrčků zaplatí Harry za 18 čokoládových žabek?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Harry si v Bradavickém expresu kupuje u vozíku se sladkostmi čokoládové žabky. Všechny žabky stojí stejně. 15 čokoládových žabek stojí 50 svrčků.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_cokoladova_zabka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-cake-1",
+      "prompt": "Kolik kbelíků mléka spotřebuje, když použije 10 porcí cukru?",
+      "correct_answer": "15",
+      "points": 2,
+      "story": "Steve peče dorty na oslavu ve vesnici. Každý dort peče podle stejného receptu z mléka, cukru, vajíčka a pšenice. Zatím na ně spotřeboval 12 kbelíků mléka a 8 porcí cukru.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_dort.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-chart-1",
+      "prompt": "Kolik námořních mil musí Crucis uplout, když Ben na mapě naměří 15 centimetrů?",
+      "correct_answer": "40",
+      "points": 1,
+      "story": "Ben plánuje nad námořní mapou další plavbu. Celá mapa má stejné měřítko. Když Ben na mapě naměří 9 centimetrů, musí Crucis uplout 24 námořních mil.",
+      "illustration": {
+        "static_path": "illustrations/alea_mapa_severni_more.jpg",
+        "credit": "Samuel Thornton: Mapa Severního moře, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_chart_of_the_NORTH_SEA_(NYPL_b13909432-1640558).jpg"
+      }
+    },
+    {
+      "id": "alea-whales-1",
+      "prompt": "Za kolik hodin uplavou velryby 80 kilometrů?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Alea pozoruje u Islandu velryby na cestě oceánem. Velryby plují stále stejně rychle. Za 9 hodin uplavou velryby 60 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/alea_keporkak_island.jpg",
+        "credit": "Foto: Jakub Hałun, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_whale,_Faxafl%C3%B3i_Bay,_Iceland,_20230507_1029_5616.jpg"
+      }
+    },
+    {
+      "id": "alea-beach-cleanup-1",
+      "prompt": "Za kolik minut nasbírá posádka 6 kilogramů odpadků?",
+      "correct_answer": "40",
+      "points": 1,
+      "story": "Posádka Alfa Cru uklízí pláž od plastů, které vyplavilo moře. Sbírá je stále stejným tempem. Za 60 minut nasbírá 9 kilogramů odpadků.",
+      "illustration": {
+        "static_path": "illustrations/alea_plasty_na_plazi.jpg",
+        "credit": "Foto: U.S. Fish and Wildlife Service, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beach_strewn_with_plastic_debris_(8080500982).jpg"
+      }
+    },
+    {
+      "id": "dragon-porridge-1",
+      "prompt": "Kolik hrstí ovesných vloček potřebuje pro 10 dráčat?",
+      "correct_answer": "15",
+      "points": 1,
+      "story": "Morgavsa a Morgana dělají chůvy dračím mláďatům. Morgavsa jim v kotli vaří kaši a každé dráče dostane stejně. Pro 4 dráčata potřebuje 6 hrstí ovesných vloček.",
+      "illustration": {
+        "static_path": "illustrations/waterhouse_magicky_kruh.jpg",
+        "credit": "John William Waterhouse: Magický kruh, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_magic_circle,_by_John_William_Waterhouse.jpg"
+      }
+    },
+    {
+      "id": "atlas-maria-theresa-candles-1",
+      "prompt": "Kolik palců svíce shoří za 15 hodin?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na zámku za Marie Terezie. V sále hoří vysoké voskové svíce a všechny ubývají stále stejně rychle. Za 6 hodin shoří 4 palce svíce.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_bellotto_schonbrunn.jpg",
+        "credit": "Bernardo Bellotto: Zámek Schönbrunn, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto,_gen._Canaletto,_,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Das_kaiserliche_Lustschlo%C3%9F_Sch%C3%B6nbrunn,_Ehrenhofseite_-_GG_1666_-_Kunsthistorisches_Museum.jpg"
+      }
+    },
+    {
+      "id": "tigers-map-route-1",
+      "prompt": "Kolik kilometrů ujedou, když na mapě naměří 12 centimetrů?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Patrik plánuje na mapě cestu, kterou Tygři pojedou na kolech za novým případem. Mapa má všude stejné měřítko. Když na mapě naměří 6 centimetrů, ujedou ve skutečnosti 15 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_mapa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-bowls-1",
+      "prompt": "Kolik misek vyrobí, když spotřebuje 18 prken?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Alex chystá pro celou vesnici polévku z červené řepy a potřebuje spoustu misek. Misky vyrábí z prken, vždy podle stejného receptu. Na 16 misek spotřebuje 12 prken.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_miska.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-trophy-polishing-1",
+      "prompt": "Kolik pohárů vyleští Ron za 20 minut?",
+      "correct_answer": "8",
+      "points": 2,
+      "story": "Ron má školní trest a leští bez kouzel bradavické poháry. Pracuje stále stejně rychle. Za 25 minut vyleští 10 pohárů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_pohar.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-roman-ditch-1",
+      "prompt": "Za kolik dní vykope celý příkop 5 legionářů?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Římští legionáři kopou kolem tábora příkop. Všichni kopou stejně rychle. 20 legionářů vykope celý příkop za 6 dní.",
+      "illustration": {
+        "static_path": "illustrations/rimsky_legionar.jpg",
+        "credit": "Foto: Tim Sheerman-Chase, CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roman_Legionary_Reenactor,_Butser_Roman_Villa.jpg"
+      }
+    },
+    {
+      "id": "charles-iv-wall-1",
+      "prompt": "Za kolik dní vyzdí 42 sáhů hradby?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v době Karla IV. Dívá se, jak zedníci staví hradbu. Pracují stále stejně rychle. Za 8 dní vyzdí 28 sáhů hradby.",
+      "illustration": {
+        "static_path": "illustrations/karlstejn.jpg",
+        "credit": "Foto: Radomír Šalda, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karl%C5%A1tejn_in_winter.jpg"
+      }
+    },
+    {
+      "id": "atlas-egypt-nile-flood-1",
+      "prompt": "Za kolik dní stoupne hladina o 25 dlaní?",
+      "correct_answer": "15",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla ve starém Egyptě v době záplav. Kněz měří na kamenných schodech, jak stoupá hladina Nilu. Voda stoupá každý den stejně. Za 12 dní stoupne hladina o 20 dlaní.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_nilometr.jpg",
+        "credit": "Foto: Olaf Tausch, CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Assuan_Elephantine_Nilometer_03.JPG"
+      }
+    },
+    {
+      "id": "morgana-broom-1",
+      "prompt": "Kolik kilometrů uletí za 6 minut?",
+      "correct_answer": "4",
+      "points": 1,
+      "story": "Morgana se učí létat na koštěti. Zatím letí pomalu, ale stále stejně rychle. Za 3 minuty uletí 2 kilometry.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_carodejnice_na_kosteti.jpg",
+        "credit": "Raphael Tuck & Sons: Čarodějnice na koštěti s černou kočkou (stará pohlednice), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%22Hallowe%27en.%22_(A_Witch_riding_a_broomstick_with_a_black_cat).jpg"
+      }
+    },
+    {
+      "id": "tigers-leaflet-earnings-1",
+      "prompt": "Kolik korun dostanou za 4 hodiny?",
+      "correct_answer": "150",
+      "points": 1,
+      "story": "Tygři si roznášením letáků vydělávají na novou detektivní výbavu. Za každou hodinu práce dostanou stejně. Za 6 hodin dostanou 225 korun.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_letaky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-plaster-cast-1",
+      "prompt": "Kolik lžic vody přidá na 18 lžic sádry?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Biggi míchá sádru, aby mohla odlít stopu boty z bláta. Sádru a vodu míchá pořád ve stejném poměru. Na 6 lžic sádry přidá 4 lžíce vody.",
+      "illustration": {
+        "static_path": "illustrations/lupa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-ron-essay-1",
+      "prompt": "Kolik centimetrů pergamenu popíše Ron za 30 minut?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Ron píše brkem na pergamen domácí úkol z lektvarů. Píše stále stejně rychle. Za 10 minut popíše 6 centimetrů pergamenu.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_pergamen.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-lighthouse-1",
+      "prompt": "Za kolik minut vystoupají 140 schodů?",
+      "correct_answer": "8",
+      "points": 2,
+      "story": "Alea a Sammy stoupají po točitých schodech na maják. Jdou stále stejným tempem. Za 10 minut vystoupají 175 schodů.",
+      "illustration": {
+        "static_path": "illustrations/alea_majak.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-korea-cabbage-1",
+      "prompt": "Na kolik hlávek zelí jí stačí 16 hrstí soli?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla ve staré Koreji. Pomáhá nakládat zelí do velkých hliněných nádob a každou hlávku solí stejně. Na 3 hlávky zelí dá 4 hrsti soli.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_korejske_nadoby.jpg",
+        "credit": "Foto: Drab Makyo, CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Korea-Hanok-Jars-Kimchi-01.jpg"
+      }
+    },
+    {
+      "id": "inverse-crucis-speed-1",
+      "prompt": "Kolik hodin trvá stejná plavba rychlostí 12 uzlů?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Crucis pluje z jednoho přístavu do druhého. Čím silnější vítr, tím rychleji pluje a tím kratší je plavba. Rychlostí 8 uzlů trvá plavba 15 hodin.",
+      "illustration": {
+        "static_path": "illustrations/plachetnice.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-gaulish-supplies-1",
+      "prompt": "Na kolik dní vystačí stejná zásoba 12 Galům?",
+      "correct_answer": "5",
+      "points": 1,
+      "story": "Galové mají ve sklepě zásobu uzeného masa na zimu. Každý Gal sní každý den stejně. 6 Galům vystačí zásoba na 10 dní.",
+      "illustration": {
+        "static_path": "illustrations/asterix_ohniste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-cloth-price-1",
+      "prompt": "Kolik loktů látky koupí za 60 sestercií?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Náčelník Majestatix kupuje na trhu látku na nové pláště. Látka se měří na lokte a každý loket stojí stejně. 2 lokte látky stojí 15 sestercií.",
+      "illustration": {
+        "static_path": "illustrations/asterix_latka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-hagrid-cakes-1",
+      "prompt": "Kolik gramů mouky potřebuje Hagrid na 12 koláčků?",
+      "correct_answer": "800",
+      "points": 1,
+      "story": "Hagrid peče pro Harryho, Rona a Hermionu koláčky k čaji. Do každého koláčku dává stejně mouky. Na 3 koláčky potřebuje 200 gramů mouky.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_kolacky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-concert-1",
+      "prompt": "Kolik písní zahraje kapela za 30 minut?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Alfa Cru hraje večer na nábřeží. Tess hraje na akordeon, Sammy bubnuje a všechny písně jsou stejně dlouhé. Za 45 minut zahraje kapela 12 písní.",
+      "illustration": {
+        "static_path": "illustrations/alea_capek_harmonikar.jpg",
+        "credit": "Josef Čapek: Harmonikář, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Josef_%C4%8Capek_-_Harmonik%C3%A1%C5%99_(1913).jpg"
+      }
+    },
+    {
+      "id": "minecraft-sprint-1",
+      "prompt": "Kolik bloků uběhne Alex za dobu, za kterou Steve ujde 40 bloků?",
+      "correct_answer": "52",
+      "points": 1,
+      "story": "Steve a Alex vyrazí ve stejnou chvíli po rovné cestě. Steve jde, Alex běží a oba se pohybují stále stejně rychle. Za dobu, za kterou Steve ujde 30 bloků, Alex uběhne 39 bloků.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_kamenna_cesta.jpg",
+        "credit": "Snímek ze hry Minetest: Matteo Ruffoni, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_Parco_NoBullis_03.png"
+      }
+    },
+    {
+      "id": "morgavsa-dragon-fish-1",
+      "prompt": "Za kolik dní sežerou dráčata 35 kilogramů ryb?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Dračí mláďata mají pořád hlad. Čarodějnice jim nosí ryby a dráčata jich každý den sežerou stejně. Za 4 dny sežerou dráčata 14 kilogramů ryb.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_drace.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-pyramid-shadow-1",
+      "prompt": "Kolik loktů je vysoký sloup, který vrhá stín dlouhý 10 loktů?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "Morgavsa učí Morganu měřit u pyramid stíny. Ve stejnou chvíli platí: kolikrát je sloup vyšší, tolikrát je jeho stín delší. Sloup vysoký 3 lokty vrhá stín dlouhý 5 loktů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_pyramidy.jpg",
+        "credit": "Foto: Ricardo Liberato, CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-dragon-eggs-1",
+      "prompt": "Kolik kilogramů váží dohromady 10 dračích vajec?",
+      "correct_answer": "45",
+      "points": 2,
+      "story": "Dračí chůvy opatrně váží dračí vejce. Všechna vejce váží stejně. 8 dračích vajec váží dohromady 36 kilogramů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_vejce.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-old-coins-1",
+      "prompt": "Kolik mincí váží 75 gramů?",
+      "correct_answer": "10",
+      "points": 2,
+      "story": "Tygři našli na půdě krabičku starých mincí. Biggi je váží, všechny jsou stejně těžké. 8 mincí váží 60 gramů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_vaha.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-hedwig-letter-1",
+      "prompt": "Kolik kilometrů uletí Hedvika za 6 hodin?",
+      "correct_answer": "225",
+      "points": 2,
+      "story": "Sova Hedvika nese Harryho dopis. Letí stále stejně rychle. Za 10 hodin uletí 375 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_sova_snezni.jpg",
+        "credit": "Foto: Andrew C, CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snowy_Owl_(Bubo_scandiacus)_(23438527612).jpg"
+      }
+    },
+    {
+      "id": "alea-rowing-1",
+      "prompt": "Za kolik minut uvesluje Sammy 1200 metrů?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Sammy vesluje v malém člunu od Crucis ke břehu. Vesluje stále stejným tempem. Za 15 minut uvesluje 1000 metrů.",
+      "illustration": {
+        "static_path": "illustrations/alea_homer_veslovani.jpg",
+        "credit": "Winslow Homer: Veslování domů, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Rowing_Home_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "inverse-atlas-masons-1",
+      "prompt": "Za kolik dní postaví stejnou hradbu 12 zedníků?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v době Karla IV. Zedníci tam staví hradbu a všichni pracují stejně rychle. 8 zedníků postaví hradbu za 30 dní.",
+      "illustration": {
+        "static_path": "illustrations/karlstejn.jpg",
+        "credit": "Foto: Radomír Šalda, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karl%C5%A1tejn_in_winter.jpg"
+      }
+    },
+    {
+      "id": "asterix-legionary-pay-1",
+      "prompt": "Za kolik dní služby dostane 30 sestercií?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Římský legionář dostává za každý den služby stejný žold. Za 8 dní služby dostane 20 sestercií.",
+      "illustration": {
+        "static_path": "illustrations/asterix_sestercius.jpg",
+        "credit": "volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Titus_sesterce_Gallica_16153_revers.jpg"
+      }
+    },
+    {
+      "id": "atlas-charles-tournament-gingerbread-1",
+      "prompt": "Kolik grošů zaplatí Bára za 20 perníků?",
+      "correct_answer": "15",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na rytířském turnaji za krále Karla IV. U stánku se prodávají medové perníky a všechny stojí stejně. 12 perníků stojí 9 grošů.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_prazsky_gros.jpg",
+        "credit": "Daderot: Pražský groš, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Prague_Groschen,_Bohemia,_14th_century_-_Bode-Museum_-_DSC02611.JPG"
+      }
+    },
+    {
+      "id": "atlas-pirates-water-1",
+      "prompt": "Kolik sudů vody potřebuje posádka na 25 dní plavby?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na pirátské lodi v době třicetileté války. Posádka nakládá sudy s pitnou vodou a každý den jí vypije stejně. Na 10 dní plavby potřebuje posádka 4 sudy vody.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_lod_van_de_velde.jpg",
+        "credit": "Willem van de Velde mladší: Lodě za bezvětří, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_(II)_-_Calm_-_Dutch_Ships_Coming_to_Anchor_-_WGA24523.jpg"
+      }
+    },
+    {
+      "id": "roman-palisade-1",
+      "prompt": "Za kolik dní postaví 60 metrů palisády?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Římští legionáři staví kolem svého tábora palisádu. Pracují stále stejně rychle. Za 4 dny postaví 30 metrů palisády.",
+      "illustration": {
+        "static_path": "illustrations/rimsky_legionar.jpg",
+        "credit": "Foto: Tim Sheerman-Chase, CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roman_Legionary_Reenactor,_Butser_Roman_Villa.jpg"
+      }
+    },
+    {
+      "id": "japan-tea-1",
+      "prompt": "Na kolik konvic čaje jí stačí 15 lžiček čajových lístků?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla ve starém Japonsku. Pomáhá v čajovně připravovat čaj. Na 2 konvice čaje dá 3 lžičky čajových lístků.",
+      "illustration": {
+        "static_path": "illustrations/hokusai_fudzi.jpg",
+        "credit": "Kacušika Hokusai: Rudá Fudži, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_published_by_Nishimuraya_Yohachi_(Eijud%C5%8D)_-_Fine_Wind,_Clear_Weather_(Gaif%C5%AB_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg"
+      }
+    },
+    {
+      "id": "asterix-camp-grain-1",
+      "prompt": "Na kolik dní jim stačí 35 pytlů obilí?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Legionáři v římském táboře snědí každý den stejně obilí. Na 4 dny potřebují 14 pytlů obilí.",
+      "illustration": {
+        "static_path": "illustrations/asterix_pytel.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-butterbeer-mugs-1",
+      "prompt": "Kolik litrů ležáku spotřebuje hostinská na 9 korbelů?",
+      "correct_answer": "6",
+      "points": 1,
+      "story": "V hostinci U Tří košťat v Prasinkách se čepuje máslový ležák. Všechny korbely jsou stejně velké. Na 6 korbelů spotřebuje hostinská 4 litry ležáku.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_maslovy_lezak.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-sneak-1",
+      "prompt": "Kolik bloků ujde Steve za dobu, za kterou Alex urazí plížením 6 bloků?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Alex se plíží podél okraje lesa, aby nevyplašila zvířata. Steve jde opodál normální chůzí. Oba se pohybují stále stejně rychle. Za dobu, za kterou Steve ujde 30 bloků, urazí Alex plížením 9 bloků.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_okraj_lesa.jpg",
+        "credit": "Snímek ze hry Minetest: Kotolegokot, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_screenshot_2.png"
+      }
+    },
+    {
+      "id": "obelix-menhirs-1",
+      "prompt": "Za kolik dní vytesá 12 menhirů?",
+      "correct_answer": "9",
+      "points": 2,
+      "story": "Obelix tesá v lomu menhiry a pracuje stále stejným tempem. Za 15 dní vytesá 20 menhirů.",
+      "illustration": {
+        "static_path": "illustrations/menhir.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-iron-pickaxe-1",
+      "prompt": "Kolik bloků kamene vykope za 4 sekundy?",
+      "correct_answer": "10",
+      "points": 1,
+      "story": "Steve razí železným krumpáčem dlouhou chodbu v kameni. Vykopnutí každého bloku kamene mu trvá stejně dlouho. Počítáme jen čas samotného kopání. Vykopat 5 bloků kamene mu trvá dohromady 2 sekundy.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_krumpac_u_reky.jpg",
+        "credit": "Snímek ze hry Minetest: vývojáři Minetestu, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_high-res_texture_pack.png"
+      }
+    },
+    {
+      "id": "crucis-voyage-1",
+      "prompt": "Kolik námořních mil upluje Crucis za 8 hodin?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Alea pluje s posádkou Alfa Cru na plachetnici Crucis. Kapitán Ben drží celou cestu stejnou rychlost. Za 10 hodin upluje Crucis 75 námořních mil.",
+      "illustration": {
+        "static_path": "illustrations/plachetnice.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-bedouin-caravan-2",
+      "prompt": "Kolik kilometrů ujde karavana za 12 hodin?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla v Arábii mezi beduíny. Karavana velbloudů kráčí pouští stále stejně rychle. Za 20 hodin ujde karavana 90 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_karavana.jpg",
+        "credit": "Théodore Frère: Karavana velbloudů v poušti, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%27Camel_Train_in_the_Desert%27_by_Charles-Th%C3%A9odore_Fr%C3%A8re,_1855.jpg"
+      }
+    },
+    {
+      "id": "alea-lighthouse-2",
+      "prompt": "Kolik schodů vystoupají za 12 minut?",
+      "correct_answer": "210",
+      "points": 2,
+      "story": "Alea a Sammy stoupají po točitých schodech na maják. Jdou stále stejným tempem. Za 16 minut vystoupají 280 schodů.",
+      "illustration": {
+        "static_path": "illustrations/alea_majak.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-pyramid-shadow-2",
+      "prompt": "Kolik loktů měří stín sloupu vysokého 27 loktů?",
+      "correct_answer": "45",
+      "points": 1,
+      "story": "Morgavsa učí Morganu měřit u pyramid stíny. Ve stejnou chvíli platí: kolikrát je sloup vyšší, tolikrát je jeho stín delší. Sloup vysoký 18 loktů vrhá stín dlouhý 30 loktů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_pyramidy.jpg",
+        "credit": "Foto: Ricardo Liberato, CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-nile-boat-2",
+      "prompt": "Kolik kilometrů uplují za 12 hodin?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "V Egyptě se čarodějnice plaví po Nilu na loďce. Proud je nese stále stejně rychle. Za 16 hodin uplují 72 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_roberts_nil.jpg",
+        "credit": "David Roberts: Pohled na Nil s pyramidami v Dahšúru a Sakkáře, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_on_the_Nile_looking_towards_the_pyramids_of_Dashour_and_Taccara_-_David_Roberts,_R.A._LCCN2002717571.jpg"
+      }
+    },
+    {
+      "id": "alea-concert-2",
+      "prompt": "Za kolik minut zahraje kapela 24 písní?",
+      "correct_answer": "90",
+      "points": 2,
+      "story": "Alfa Cru hraje večer na nábřeží. Tess hraje na akordeon, Sammy bubnuje a všechny písně jsou stejně dlouhé. Za 120 minut zahraje kapela 32 písní.",
+      "illustration": {
+        "static_path": "illustrations/alea_capek_harmonikar.jpg",
+        "credit": "Josef Čapek: Harmonikář, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Josef_%C4%8Capek_-_Harmonik%C3%A1%C5%99_(1913).jpg"
+      }
+    },
+    {
+      "id": "hp-fang-food-2",
+      "prompt": "Kolik kilogramů masa sežere Tesák za 16 dní?",
+      "correct_answer": "40",
+      "points": 1,
+      "story": "Hagrid krmí svého velkého psa Tesáka. Tesák sežere každý den stejně masa. Za 24 dní sežere 60 kilogramů masa.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_merck_doga.jpg",
+        "credit": "Johann Christof Merck: Ulmská doga, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Christof_Merck_-_Ulmer_Dogge_-_WGA15061.jpg"
+      }
+    },
+    {
+      "id": "tigers-chase-2",
+      "prompt": "Za kolik minut ujedou 8000 metrů?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Luk, Biggi a Patrik sledují na kolech podezřelou dodávku. Jedou stále stejně rychle. Za 18 minut ujedou 6000 metrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_kolo.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-galleon-weight-2",
+      "prompt": "Kolik galeonů váží dohromady 200 gramů?",
+      "correct_answer": "16",
+      "points": 1,
+      "story": "Skřeti v Gringottově bance váží na vahách zlaté galeony. Všechny galeony váží stejně. 12 galeonů váží 150 gramů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_galeony.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-merchant-ship-2",
+      "prompt": "Kolik mil upluje za 24 hodin?",
+      "correct_answer": "108",
+      "points": 2,
+      "story": "Kupecká loď veze do Galie olivový olej a pluje stále stejně rychle. Za 32 hodin upluje 144 mil.",
+      "illustration": {
+        "static_path": "illustrations/asterix_galera.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-roman-ditch-2",
+      "prompt": "Za kolik dní vykope celý příkop 6 legionářů?",
+      "correct_answer": "10",
+      "points": 2,
+      "story": "Římští legionáři kopou kolem tábora příkop. Všichni kopou stejně rychle. 20 legionářů vykope celý příkop za 3 dny.",
+      "illustration": {
+        "static_path": "illustrations/rimsky_legionar.jpg",
+        "credit": "Foto: Tim Sheerman-Chase, CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roman_Legionary_Reenactor,_Butser_Roman_Villa.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-sweeping-broom-2",
+      "prompt": "Kolik metrů chodby zamete koště za 45 minut?",
+      "correct_answer": "150",
+      "points": 2,
+      "story": "Morganě se konečně povedlo očarovat koště, aby samo zametalo dlouhou hradní chodbu. Koště zametá stále stejně rychle. Za 54 minut zamete 180 metrů chodby.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_koste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-morgana-broom-speed-2",
+      "prompt": "Kolik minut jí cesta trvá, když letí rychlostí 40 kilometrů za hodinu?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Morgana létá na koštěti pořád stejnou cestu z hradu na trh. Čím rychleji letí, tím dřív tam je. Když letí rychlostí 60 kilometrů za hodinu, trvá jí cesta 20 minut.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_carodejnice_na_kosteti.jpg",
+        "credit": "Raphael Tuck & Sons: Čarodějnice na koštěti s černou kočkou (stará pohlednice), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%22Hallowe%27en.%22_(A_Witch_riding_a_broomstick_with_a_black_cat).jpg"
+      }
+    },
+    {
+      "id": "morgavsa-potion-bottles-2",
+      "prompt": "Kolik litrů lektvaru spotřebuje na 20 lahviček?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Morgavsa přelévá hotový lektvar z kotle do lahviček. Všechny lahvičky jsou stejně velké a každou naplní až po okraj. 28 litrů lektvaru jí stačí přesně na 70 lahviček.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_lahvicka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "market-fish-2",
+      "prompt": "Kolik ryb koupí za 70 sestercií?",
+      "correct_answer": "28",
+      "points": 2,
+      "story": "Asterix a Obelix nakupují na trhu ryby na velkou hostinu pro celou vesnici. Všechny ryby stojí stejně. 40 ryb stojí 100 sestercií.",
+      "illustration": {
+        "static_path": "illustrations/asterix_ryba.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-hagrid-cakes-2",
+      "prompt": "Na kolik koláčků mu stačí 1200 gramů mouky?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Hagrid peče pro Harryho, Rona a Hermionu koláčky k čaji. Do každého koláčku dává stejně mouky. Na 24 koláčků potřebuje 1600 gramů mouky.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_kolacky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-rope-price-2",
+      "prompt": "Kolik eur zaplatí Ben za 18 metrů lana?",
+      "correct_answer": "27",
+      "points": 2,
+      "story": "Ben kupuje v přístavním obchodě nové lano na plachty. Každý metr lana stojí stejně. 30 metrů lana stojí 45 eur.",
+      "illustration": {
+        "static_path": "illustrations/alea_lano.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-tide-2",
+      "prompt": "O kolik centimetrů stoupne hladina za 240 minut?",
+      "correct_answer": "128",
+      "points": 1,
+      "story": "Crucis kotví v zátoce a Alea sleduje příliv. Hladina stoupá stále stejně rychle. Za 90 minut stoupne hladina o 48 centimetrů.",
+      "illustration": {
+        "static_path": "illustrations/alea_monet_odliv.jpg",
+        "credit": "Claude Monet: Odliv v Pourville, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Low_Tide_at_Pourville,_by_Claude_Monet,_Cleveland_Museum_of_Art,_1947.196.jpg"
+      }
+    },
+    {
+      "id": "crucis-voyage-2",
+      "prompt": "Za kolik hodin upluje Crucis 90 námořních mil?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Alea pluje s posádkou Alfa Cru na plachetnici Crucis. Kapitán Ben drží celou cestu stejnou rychlost. Za 20 hodin upluje Crucis 150 námořních mil.",
+      "illustration": {
+        "static_path": "illustrations/plachetnice.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-harbour-fee-2",
+      "prompt": "Kolik eur zaplatí posádka za 24 nocí v přístavu?",
+      "correct_answer": "400",
+      "points": 1,
+      "story": "Crucis kotví v přístavu v Amsterdamu. Za každou noc platí posádka stejný poplatek. Za 18 nocí v přístavu zaplatí 300 eur.",
+      "illustration": {
+        "static_path": "illustrations/alea_vroom_pristav_amsterdam.jpg",
+        "credit": "Hendrick Cornelisz Vroom: Přístav v Amsterdamu, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VROOM_Hendrick_Cornelisz_The_Harbour_in_Amsterdam.jpg"
+      }
+    },
+    {
+      "id": "hp-nettle-cauldrons-2",
+      "prompt": "Kolik gramů kopřiv připraví na 36 kotlíků?",
+      "correct_answer": "270",
+      "points": 2,
+      "story": "Profesor Snape chystá na hodinu lektvarů sušené kopřivy. Ke každému kotlíku jich připraví stejně. Na 28 kotlíků připraví 210 gramů kopřiv.",
+      "illustration": {
+        "static_path": "illustrations/teniers_alchymista.jpg",
+        "credit": "David Teniers ml.: Alchymista, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_de_Jonge_-_The_Alchemist_-_261_-_Mauritshuis.jpg"
+      }
+    },
+    {
+      "id": "minecraft-carrots-and-bread-2",
+      "prompt": "Kolik mrkví musí sníst Alex, aby zahnala stejně hladu, jako když Steve sní 18 chlebů?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Steve a Alex si balí jídlo na dlouhou výpravu. Steve si bere chleba, Alex mrkve. Všechny chleby jsou stejně sytné a všechny mrkve také. Když Alex sní 40 mrkví, zažene tím stejně hladu, jako když Steve sní 24 chlebů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_chleba_mrkev.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hunters-supplies-2",
+      "prompt": "Kolik váčků sušeného masa potřebuje na 30 dní cesty?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla mezi Indiány. Lovec se chystá na dlouhou cestu a balí si sušené maso. Každý den ho sní stejně. Na 18 dní cesty potřebuje 12 váčků sušeného masa.",
+      "illustration": {
+        "static_path": "illustrations/catlin_lov_bizonu.jpg",
+        "credit": "George Catlin: Lov bizonů, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Catlin_-_Buffalo_Hunt,_A_Numerous_Group.jpg"
+      }
+    },
+    {
+      "id": "hp-butterbeer-mugs-2",
+      "prompt": "Kolik korbelů naplní hostinská, když má 32 litrů ležáku?",
+      "correct_answer": "48",
+      "points": 2,
+      "story": "V hostinci U Tří košťat v Prasinkách se čepuje máslový ležák. Všechny korbely jsou stejně velké. Na 30 korbelů spotřebuje hostinská 20 litrů ležáku.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_maslovy_lezak.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "obelix-menhirs-2",
+      "prompt": "Kolik menhirů vytesá za 54 dní?",
+      "correct_answer": "72",
+      "points": 2,
+      "story": "Obelix tesá v lomu menhiry a pracuje stále stejným tempem. Za 48 dní vytesá 64 menhirů.",
+      "illustration": {
+        "static_path": "illustrations/menhir.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-whales-2",
+      "prompt": "Kolik kilometrů uplavou velryby za 27 hodin?",
+      "correct_answer": "180",
+      "points": 1,
+      "story": "Alea pozoruje u Islandu velryby na cestě oceánem. Velryby plují stále stejně rychle. Za 18 hodin uplavou velryby 120 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/alea_keporkak_island.jpg",
+        "credit": "Foto: Jakub Hałun, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_whale,_Faxafl%C3%B3i_Bay,_Iceland,_20230507_1029_5616.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-britain-map-2",
+      "prompt": "Kolik palců měří na mapě cesta, která je ve skutečnosti dlouhá 90 mil?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Morgavsa plánuje nad starou mapou Británie cestu ke kamennému kruhu. Mapa má všude stejné měřítko. Cesta, která na mapě měří 16 palců, je ve skutečnosti dlouhá 120 mil.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_stonehenge.jpg",
+        "credit": "Foto: Diego Delso, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stonehenge,_Condado_de_Wiltshire,_Inglaterra,_2014-08-12,_DD_09.JPG"
+      }
+    },
+    {
+      "id": "atlas-pirates-water-2",
+      "prompt": "Na kolik dní plavby stačí posádce 20 sudů vody?",
+      "correct_answer": "50",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na pirátské lodi v době třicetileté války. Posádka nakládá sudy s pitnou vodou a každý den jí vypije stejně. Na 30 dní plavby potřebuje posádka 12 sudů vody.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_lod_van_de_velde.jpg",
+        "credit": "Willem van de Velde mladší: Lodě za bezvětří, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_(II)_-_Calm_-_Dutch_Ships_Coming_to_Anchor_-_WGA24523.jpg"
+      }
+    },
+    {
+      "id": "inverse-hp-elves-dishes-2",
+      "prompt": "Za kolik minut umyje všechno nádobí 20 skřítků?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Po hostině ve Velké síni myjí domácí skřítkové v bradavické kuchyni horu nádobí. Všichni myjí stejně rychle. 15 skřítků umyje všechno nádobí za 16 minut.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_dynova_stava.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-camp-grain-2",
+      "prompt": "Kolik pytlů obilí potřebují na 32 dní?",
+      "correct_answer": "112",
+      "points": 2,
+      "story": "Legionáři v římském táboře snědí každý den stejně obilí. Na 20 dní potřebují 70 pytlů obilí.",
+      "illustration": {
+        "static_path": "illustrations/asterix_pytel.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-dragon-eggs-2",
+      "prompt": "Kolik dračích vajec váží dohromady 90 kilogramů?",
+      "correct_answer": "20",
+      "points": 2,
+      "story": "Dračí chůvy opatrně váží dračí vejce. Všechna vejce váží stejně. 16 dračích vajec váží dohromady 72 kilogramů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_vejce.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "pompeii-oil-2",
+      "prompt": "Kolik džbánů oleje koupí Bára za 48 asů?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla na tržišti v Pompejích. Kupec tam prodává olivový olej a všechny džbány stojí stejně. 30 džbánů oleje stojí 80 asů.",
+      "illustration": {
+        "static_path": "illustrations/kobke_pompeje.jpg",
+        "credit": "Christen Købke: Fórum v Pompejích, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christen_Schjellerup_K%C3%B8bke_-_The_Forum,_Pompeii,_with_Vesuvius_in_the_Distance_-_85.PA.43_-_J._Paul_Getty_Museum.jpg"
+      }
+    },
+    {
+      "id": "alea-chart-2",
+      "prompt": "Kolik centimetrů naměří Ben na mapě, když musí Crucis uplout 144 námořních mil?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "Ben plánuje nad námořní mapou další plavbu. Celá mapa má stejné měřítko. Když Ben na mapě naměří 45 centimetrů, musí Crucis uplout 120 námořních mil.",
+      "illustration": {
+        "static_path": "illustrations/alea_mapa_severni_more.jpg",
+        "credit": "Samuel Thornton: Mapa Severního moře, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_chart_of_the_NORTH_SEA_(NYPL_b13909432-1640558).jpg"
+      }
+    },
+    {
+      "id": "minecraft-sneak-2",
+      "prompt": "Kolik bloků urazí Alex plížením za dobu, za kterou Steve ujde 200 bloků?",
+      "correct_answer": "60",
+      "points": 1,
+      "story": "Alex se plíží podél okraje lesa, aby nevyplašila zvířata. Steve jde opodál normální chůzí. Oba se pohybují stále stejně rychle. Za dobu, za kterou Steve ujde 80 bloků, urazí Alex plížením 24 bloků.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_okraj_lesa.jpg",
+        "credit": "Snímek ze hry Minetest: Kotolegokot, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_screenshot_2.png"
+      }
+    },
+    {
+      "id": "inverse-morgavsa-bottle-size-2",
+      "prompt": "Na kolik lahviček lektvar vystačí, když ho rozlije do lahviček po 8 decilitrech?",
+      "correct_answer": "15",
+      "points": 1,
+      "story": "Morgavsa uvařila plný kotel lektvaru a rozlévá ho do lahviček. Může si vybrat menší, nebo větší lahvičky. Když lektvar rozlije do lahviček po 6 decilitrech, vystačí přesně na 20 lahviček.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_lahvicka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hogwarts-express-2",
+      "prompt": "Za kolik minut ujede vlak 50 kilometrů?",
+      "correct_answer": "40",
+      "points": 2,
+      "story": "Harry jede Bradavickým expresem do školy. Vlak jede stále stejně rychle. Za 72 minut ujede 90 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/parni_vlak_glenfinnan.jpg",
+        "credit": "Foto: Daniel Kraft, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jacobite_on_Glenfinnan_Viaduct_2_20211024.jpg"
+      }
+    },
+    {
+      "id": "asterix-legionary-pay-2",
+      "prompt": "Kolik sestercií dostane za 24 dní služby?",
+      "correct_answer": "60",
+      "points": 1,
+      "story": "Římský legionář dostává za každý den služby stejný žold. Za 16 dní služby dostane 40 sestercií.",
+      "illustration": {
+        "static_path": "illustrations/asterix_sestercius.jpg",
+        "credit": "volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Titus_sesterce_Gallica_16153_revers.jpg"
+      }
+    },
+    {
+      "id": "asterix-legion-march-2",
+      "prompt": "Kolik mil ujde za 12 dní?",
+      "correct_answer": "210",
+      "points": 1,
+      "story": "Římská legie pochoduje do Galie. Každý den ujde stejný kus cesty. Za 18 dní ujde 315 mil.",
+      "illustration": {
+        "static_path": "illustrations/asterix_rimska_silnice.jpg",
+        "credit": "Foto: Livioandronico2013, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg"
+      }
+    },
+    {
+      "id": "asterix-cloth-price-2",
+      "prompt": "Kolik sestercií zaplatí za 20 loktů látky?",
+      "correct_answer": "150",
+      "points": 2,
+      "story": "Náčelník Majestatix kupuje na trhu látku na nové pláště. Látka se měří na lokte a každý loket stojí stejně. 24 loktů látky stojí 180 sestercií.",
+      "illustration": {
+        "static_path": "illustrations/asterix_latka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-trophy-polishing-2",
+      "prompt": "Za kolik minut vyleští Ron 24 pohárů?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Ron má školní trest a leští bez kouzel bradavické poháry. Pracuje stále stejně rychle. Za 70 minut vyleští 28 pohárů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_pohar.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-ladders-2",
+      "prompt": "Kolik žebříků vyrobí, když spotřebuje 98 tyček?",
+      "correct_answer": "42",
+      "points": 2,
+      "story": "Alex chce vylézt na vysokou skálu a vyrábí si žebříky z tyček. Každý žebřík vyrábí podle stejného receptu. Na 36 žebříků spotřebuje 84 tyček.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_zebrik_v_horach.jpg",
+        "credit": "Snímek ze hry Minetest: AirSThib, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_-_Screenshot4.png"
+      }
+    },
+    {
+      "id": "inverse-crucis-water-crew-2",
+      "prompt": "Na kolik dní vystačí stejná nádrž pro 5 lidí na palubě?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Na Crucis je plná nádrž pitné vody. Každý člověk na palubě vypije každý den stejně. Pro 8 lidí na palubě vystačí voda na 15 dní.",
+      "illustration": {
+        "static_path": "illustrations/alea_kanystr.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-atlas-pirate-loot-2",
+      "prompt": "Kolik zlaťáků dostane každý, když se stejná truhla rozdělí mezi 6 pirátů?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na pirátské lodi. Piráti si spravedlivě dělí truhlu zlaťáků, každý dostane stejně. Když se truhla rozdělí mezi 12 pirátů, dostane každý 10 zlaťáků.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_lod_van_de_velde.jpg",
+        "credit": "Willem van de Velde mladší: Lodě za bezvětří, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_(II)_-_Calm_-_Dutch_Ships_Coming_to_Anchor_-_WGA24523.jpg"
+      }
+    },
+    {
+      "id": "luk-cipher-2",
+      "prompt": "Za kolik minut rozluští 24 řádků?",
+      "correct_answer": "60",
+      "points": 1,
+      "story": "Luk luští na počítači tajnou zprávu. Každý řádek mu trvá stejně dlouho. 36 řádků rozluští za 90 minut.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_sifra.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-sprint-2",
+      "prompt": "Kolik bloků ujde Steve za dobu, za kterou Alex uběhne 78 bloků?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Steve a Alex vyrazí ve stejnou chvíli po rovné cestě. Steve jde, Alex běží a oba se pohybují stále stejně rychle. Za dobu, za kterou Steve ujde 140 bloků, Alex uběhne 182 bloků.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_kamenna_cesta.jpg",
+        "credit": "Snímek ze hry Minetest: Matteo Ruffoni, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_Parco_NoBullis_03.png"
+      }
+    },
+    {
+      "id": "atlas-charles-tournament-gingerbread-2",
+      "prompt": "Kolik perníků koupí Bára za 24 grošů?",
+      "correct_answer": "32",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na rytířském turnaji za krále Karla IV. U stánku se prodávají medové perníky a všechny stojí stejně. 24 perníků stojí 18 grošů.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_prazsky_gros.jpg",
+        "credit": "Daderot: Pražský groš, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Prague_Groschen,_Bohemia,_14th_century_-_Bode-Museum_-_DSC02611.JPG"
+      }
+    },
+    {
+      "id": "tigers-leaflet-earnings-2",
+      "prompt": "Za kolik hodin dostanou 900 korun?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Tygři si roznášením letáků vydělávají na novou detektivní výbavu. Za každou hodinu práce dostanou stejně. Za 20 hodin dostanou 750 korun.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_letaky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-dragon-fish-2",
+      "prompt": "Kolik kilogramů ryb sežerou dráčata za 12 dní?",
+      "correct_answer": "42",
+      "points": 2,
+      "story": "Dračí mláďata mají pořád hlad. Čarodějnice jim nosí ryby a dráčata jich každý den sežerou stejně. Za 28 dní sežerou dráčata 98 kilogramů ryb.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_drace.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-paintings-2",
+      "prompt": "Kolik obrazů koupí za 20 smaragdů?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Alex zdobí svůj dům obrazy. Kupuje je od zkušeného pastýře ve vesnici za smaragdy a cena se nemění. Za 18 obrazů zaplatí 12 smaragdů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_obraz.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-pumpkin-juice-2",
+      "prompt": "Kolik litrů šťávy připraví, když mají 63 kilogramů dýní?",
+      "correct_answer": "36",
+      "points": 2,
+      "story": "Domácí skřítkové v bradavické kuchyni připravují k večeři dýňovou šťávu. Míchají ji stále podle stejného receptu. Na 60 litrů šťávy potřebují 105 kilogramů dýní.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_dynova_stava.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-watching-camera-2",
+      "prompt": "Za kolik minut pořídí 36 snímků?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Luk nastavil fotoaparát, aby hlídal vchod do starého skladu. Přístroj fotí sám, pořád ve stejných odstupech. Za 20 minut pořídí 30 snímků.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_fotoaparat.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-tigers-leaflets-2",
+      "prompt": "Kolik minut to trvá, když stejné letáky roznáší 5 dětí?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Tygři roznášejí po sídlišti letáky a pomáhají jim kamarádi ze třídy. Všichni roznášejí stejně rychle. Když letáky roznáší 15 dětí, trvá to 8 minut.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_letaky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "dragon-porridge-2",
+      "prompt": "Pro kolik dráčat jí stačí 36 hrstí ovesných vloček?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Morgavsa a Morgana dělají chůvy dračím mláďatům. Morgavsa jim v kotli vaří kaši a každé dráče dostane stejně. Pro 20 dráčat potřebuje 30 hrstí ovesných vloček.",
+      "illustration": {
+        "static_path": "illustrations/waterhouse_magicky_kruh.jpg",
+        "credit": "John William Waterhouse: Magický kruh, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_magic_circle,_by_John_William_Waterhouse.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-dragon-coach-2",
+      "prompt": "Kolik kilometrů ujede kočár za 40 minut?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Na čarodějný hrad jedou Morgavsa a Morgana kočárem, který táhnou draci. Kočár jede stále stejně rychle. Za 48 minut ujede 36 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_rackham_hrad.jpg",
+        "credit": "Arthur Rackham: Vjezd do čarodějného hradu, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_rackham_the_entrance_to_the_witches_castle_034000).jpg"
+      }
+    },
+    {
+      "id": "hagrid-pumpkins-2",
+      "prompt": "Za kolik hodin naloží 70 dýní?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Hagrid celý týden sklízí na záhonu obří dýně na halloweenskou hostinu a nakládá je na vůz. Pracuje stále stejně rychle. Za 8 hodin naloží 28 dýní.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_dyne.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-glass-panes-2",
+      "prompt": "Kolik tabulek skla vyrobí, když spotřebuje 42 bloků skla?",
+      "correct_answer": "112",
+      "points": 2,
+      "story": "Steve zasklívá okna svého hradu tabulkami skla. Tabulky vyrábí z bloků skla, vždy podle stejného receptu. Na 144 tabulek skla spotřebuje 54 bloků skla.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_okno.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-herb-market-2",
+      "prompt": "Kolik měďáků zaplatí za 18 sáčků sušené meduňky?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Morgana kupuje na trhu sušenou meduňku do lektvarů. Všechny sáčky jsou stejně velké a stojí stejně. Za 24 sáčků sušené meduňky zaplatí 32 měďáků.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_kohler_medunka.jpg",
+        "credit": "Köhlerův atlas léčivých rostlin: Meduňka lékařská, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Melissa_K%C3%B6hler.jpg"
+      }
+    },
+    {
+      "id": "asterix-helmet-polishing-2",
+      "prompt": "Kolik přileb vyleští za 135 minut?",
+      "correct_answer": "18",
+      "points": 1,
+      "story": "Legionář musí za trest vyleštit přilby celé posádky tábora. Leští stále stejným tempem. 12 přileb vyleští za 90 minut.",
+      "illustration": {
+        "static_path": "illustrations/asterix_prilba.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-korea-cabbage-2",
+      "prompt": "Kolik hrstí soli dá na 48 hlávek zelí?",
+      "correct_answer": "64",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla ve staré Koreji. Pomáhá nakládat zelí do velkých hliněných nádob a každou hlávku solí stejně. Na 36 hlávek zelí dá 48 hrstí soli.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_korejske_nadoby.jpg",
+        "credit": "Foto: Drab Makyo, CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Korea-Hanok-Jars-Kimchi-01.jpg"
+      }
+    },
+    {
+      "id": "minecraft-cake-2",
+      "prompt": "Kolik porcí cukru spotřebuje, když použije 42 kbelíků mléka?",
+      "correct_answer": "28",
+      "points": 2,
+      "story": "Steve peče dorty na oslavu ve vesnici. Každý dort peče podle stejného receptu z mléka, cukru, vajíčka a pšenice. Zatím na ně spotřeboval 36 kbelíků mléka a 24 porcí cukru.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_dort.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-shadow-height-2",
+      "prompt": "Kolik metrů je vysoká věc, která vrhá stín dlouhý 30 metrů?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Luk zjišťuje výšky podle stínů. Všechny stíny měří ve stejnou chvíli, takže vyšší věc má ve stejném poměru delší stín. Věc vysoká 24 metrů vrhá stín dlouhý 40 metrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_stin.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-papyrus-copying-2",
+      "prompt": "Za kolik minut opíše 30 řádků?",
+      "correct_answer": "75",
+      "points": 2,
+      "story": "Morgana opisuje kouzelné formule na svitek papyru. Píše pomalu, ale stále stejně rychle. Za 90 minut opíše 36 řádků.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_papyrus.jpg",
+        "credit": "Aniho papyrus, staroegyptský svitek, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Papyrus_of_Ani_BM_Sheet_12.jpg"
+      }
+    },
+    {
+      "id": "minecraft-rails-2",
+      "prompt": "Kolik železných ingotů spotřebuje na 112 kolejí?",
+      "correct_answer": "42",
+      "points": 1,
+      "story": "Steve staví dlouhou železnici ke svému dolu. Koleje vyrábí na pracovním stole ze železných ingotů, vždy podle stejného receptu. Tyček má dost. Na 32 kolejí spotřebuje 12 železných ingotů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_koleje.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-kitten-milk-2",
+      "prompt": "Pro kolik koťat jí stačí 40 decilitrů mléka?",
+      "correct_answer": "16",
+      "points": 1,
+      "story": "U čarodějnic se zabydlela koťata. Morgana jim každé ráno nalévá mléko a každé kotě dostane stejně. Pro 12 koťat nalije 30 decilitrů mléka.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_ronner_kotata.jpg",
+        "credit": "Henriëtte Ronner-Knip: Hrající si koťata, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henriette_Ronner-Knip_-_Kittens_at_Play.png"
+      }
+    },
+    {
+      "id": "morgana-broom-2",
+      "prompt": "Za kolik minut uletí 20 kilometrů?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Morgana se učí létat na koštěti. Zatím letí pomalu, ale stále stejně rychle. Za 36 minut uletí 24 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_carodejnice_na_kosteti.jpg",
+        "credit": "Raphael Tuck & Sons: Čarodějnice na koštěti s černou kočkou (stará pohlednice), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%22Hallowe%27en.%22_(A_Witch_riding_a_broomstick_with_a_black_cat).jpg"
+      }
+    },
+    {
+      "id": "minecraft-iron-pickaxe-2",
+      "prompt": "Kolik sekund mu trvá vykopat 80 bloků kamene?",
+      "correct_answer": "32",
+      "points": 2,
+      "story": "Steve razí železným krumpáčem dlouhou chodbu v kameni. Vykopnutí každého bloku kamene mu trvá stejně dlouho. Počítáme jen čas samotného kopání. Vykopat 70 bloků kamene mu trvá dohromady 28 sekund.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_krumpac_u_reky.jpg",
+        "credit": "Snímek ze hry Minetest: vývojáři Minetestu, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_high-res_texture_pack.png"
+      }
+    },
+    {
+      "id": "hp-weasley-knitting-2",
+      "prompt": "Kolik centimetrů šály upletou jehlice za 18 minut?",
+      "correct_answer": "48",
+      "points": 2,
+      "story": "Paní Weasleyová očarovala jehlice, aby samy pletly šálu pro Rona. Jehlice pletou stále stejně rychle. Za 48 minut upletou 128 centimetrů šály.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_pleteni.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-day-length-2",
+      "prompt": "Kolik herních hodin prožije ve hře za 75 minut hraní?",
+      "correct_answer": "90",
+      "points": 1,
+      "story": "Hráčka si pustí Minecraft. Čas ve hře běží pořád stejně rychle, jen mnohem rychleji než ve skutečnosti. Za 30 minut hraní prožije ve hře 36 herních hodin.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_zapad_slunce.jpg",
+        "credit": "Snímek ze hry Minetest: Perttu Ahola a vývojáři Minetestu, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_Game_Version_5.1.0.jpg"
+      }
+    },
+    {
+      "id": "inverse-crucis-speed-2",
+      "prompt": "Kolik hodin trvá stejná plavba rychlostí 8 uzlů?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Crucis pluje z jednoho přístavu do druhého. Čím silnější vítr, tím rychleji pluje a tím kratší je plavba. Rychlostí 12 uzlů trvá plavba 20 hodin.",
+      "illustration": {
+        "static_path": "illustrations/plachetnice.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-repeaters-2",
+      "prompt": "Přes kolik redstonových zesilovačů projde signál za 40 sekund?",
+      "correct_answer": "100",
+      "points": 2,
+      "story": "Stavitelka staví dlouhé redstonové vedení. Všechny redstonové zesilovače nastavila na stejné, nejdelší zpoždění. Redstonový vodič mezi nimi signál nezdrží. Signál projde přes 80 redstonových zesilovačů za 32 sekund.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_zesilovac.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-rudolf-pepper-2",
+      "prompt": "Kolik lotů pepře koupí Bára za 80 krejcarů?",
+      "correct_answer": "24",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla v Praze za císaře Rudolfa II. Kupec na trhu váží vzácný pepř a každý lot prodává stejně draho. 30 lotů pepře stojí 100 krejcarů.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_arcimboldo_rudolf.jpg",
+        "credit": "Giuseppe Arcimboldo: Rudolf II. jako Vertumnus, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Rudolf_II_of_Habsburg_as_Vertumnus_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "alea-anchor-chain-2",
+      "prompt": "Na kolik metrů hloubky mu stačí 42 metrů řetězu?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Lennox spouští kotvu. Čím hlubší je voda, tím víc řetězu musí pustit, vždy ve stejném poměru. Na 16 metrů hloubky pustí 56 metrů řetězu.",
+      "illustration": {
+        "static_path": "illustrations/alea_kotva.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-maria-theresa-candles-2",
+      "prompt": "Za kolik hodin shoří 16 palců svíce?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla na zámku za Marie Terezie. V sále hoří vysoké voskové svíce a všechny ubývají stále stejně rychle. Za 18 hodin shoří 12 palců svíce.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_bellotto_schonbrunn.jpg",
+        "credit": "Bernardo Bellotto: Zámek Schönbrunn, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto,_gen._Canaletto,_,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Das_kaiserliche_Lustschlo%C3%9F_Sch%C3%B6nbrunn,_Ehrenhofseite_-_GG_1666_-_Kunsthistorisches_Museum.jpg"
+      }
+    },
+    {
+      "id": "hp-hedwig-letter-2",
+      "prompt": "Za kolik hodin uletí Hedvika 450 kilometrů?",
+      "correct_answer": "12",
+      "points": 2,
+      "story": "Sova Hedvika nese Harryho dopis. Letí stále stejně rychle. Za 16 hodin uletí 600 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_sova_snezni.jpg",
+        "credit": "Foto: Andrew C, CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snowy_Owl_(Bubo_scandiacus)_(23438527612).jpg"
+      }
+    },
+    {
+      "id": "tigers-old-coins-2",
+      "prompt": "Kolik gramů váží 32 mincí?",
+      "correct_answer": "240",
+      "points": 2,
+      "story": "Tygři našli na půdě krabičku starých mincí. Biggi je váží, všechny jsou stejně těžké. 40 mincí váží 300 gramů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_vaha.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-idefix-laps-2",
+      "prompt": "Za kolik minut oběhne 12 kol?",
+      "correct_answer": "42",
+      "points": 2,
+      "story": "Pejsek Idefix běhá kolem vesnice stále stejně rychle. 16 kol oběhne za 56 minut.",
+      "illustration": {
+        "static_path": "illustrations/asterix_mozaika_pes.jpg",
+        "credit": "14GTR: Římská mozaika se psem a kancem, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boar_confronting_a_hunting_dog_mosaic,_British_Museum.jpg"
+      }
+    },
+    {
+      "id": "tigers-library-search-2",
+      "prompt": "Za kolik minut prohledají 24 polic?",
+      "correct_answer": "60",
+      "points": 2,
+      "story": "Tygři hledají v městské knihovně starý plán domu. Police prohledávají stále stejně rychle. Za 50 minut prohledají 20 polic.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_knihy.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-broom-training-2",
+      "prompt": "Kolik kilometrů uletí Harry za 20 minut?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Harry trénuje na famfrpál a krouží na koštěti nad hřištěm. Letí stále stejně rychle. Za 30 minut uletí 45 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_koste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-ron-essay-2",
+      "prompt": "Za kolik minut popíše Ron 54 centimetrů pergamenu?",
+      "correct_answer": "90",
+      "points": 2,
+      "story": "Ron píše brkem na pergamen domácí úkol z lektvarů. Píše stále stejně rychle. Za 80 minut popíše 48 centimetrů pergamenu.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_pergamen.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-rain-cauldron-2",
+      "prompt": "Za kolik hodin naprší do kotle 30 litrů vody?",
+      "correct_answer": "20",
+      "points": 2,
+      "story": "V Británii zase prší. Morgavsa nechala na dvoře prázdný kotel a déšť do něj padá stále stejně hustě. Za 24 hodin do něj naprší 36 litrů vody.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_constable_dest.jpg",
+        "credit": "John Constable: Studie moře s dešťovým mrakem, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Constable_-_Seascape_Study_with_Rain_Cloud.jpg"
+      }
+    },
+    {
+      "id": "hp-hermione-library-2",
+      "prompt": "Za kolik minut přečte Hermiona 24 stran?",
+      "correct_answer": "32",
+      "points": 1,
+      "story": "Hermiona čte v bradavické knihovně tlustou knihu o dějinách kouzel. Čte stále stejně rychle. Za 80 minut přečte 60 stran.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_spitzweg_knihomol.jpg",
+        "credit": "Carl Spitzweg: Knihomol, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_%22The_Bookworm%22.jpg"
+      }
+    },
+    {
+      "id": "tigers-plaster-cast-2",
+      "prompt": "Na kolik lžic sádry přidá 16 lžic vody?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Biggi míchá sádru, aby mohla odlít stopu boty z bláta. Sádru a vodu míchá pořád ve stejném poměru. Na 18 lžic sádry přidá 12 lžic vody.",
+      "illustration": {
+        "static_path": "illustrations/lupa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-potion-sips-2",
+      "prompt": "Na kolik minut má sílu ten, kdo vypije 12 doušků nápoje?",
+      "correct_answer": "90",
+      "points": 2,
+      "story": "Kouzelný nápoj druida Panoramixe dodává sílu jen na čas. Každý doušek přidá stejně dlouhou dobu. Kdo vypije 16 doušků nápoje, má sílu na 120 minut.",
+      "illustration": {
+        "static_path": "illustrations/asterix_cutora.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-gaulish-supplies-2",
+      "prompt": "Na kolik dní vystačí stejná zásoba 6 Galům?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Galové mají ve sklepě zásobu uzeného masa na zimu. Každý Gal sní každý den stejně. 12 Galům vystačí zásoba na 10 dní.",
+      "illustration": {
+        "static_path": "illustrations/asterix_ohniste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-viking-ship-2",
+      "prompt": "Za kolik hodin upluje loď 200 mil?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla mezi Vikingy. Jejich loď má vítr v plachtě a pluje stále stejně rychle. Za 12 hodin upluje loď 80 mil.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_vikinska_lod.jpg",
+        "credit": "Foto: Larry Lamsa, CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oseberg_Ship_-_Viking_Ship_Museum_(Oslo).jpg"
+      }
+    },
+    {
+      "id": "asterix-trubadix-verses-2",
+      "prompt": "Kolik veršů složí za 24 dní?",
+      "correct_answer": "180",
+      "points": 2,
+      "story": "Bard Trubadix skládá dlouhou píseň na oslavu. Skládá ji stále stejným tempem. Za 32 dní složí 240 veršů.",
+      "illustration": {
+        "static_path": "illustrations/asterix_lyra.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-pancakes-2",
+      "prompt": "Kolik gramů mouky potřebuje Sammy na 30 palačinek?",
+      "correct_answer": "1000",
+      "points": 1,
+      "story": "Sammy peče v lodní kuchyni palačinky pro celou posádku. Všechny dělá stejně velké. Na 12 palačinek potřebuje 400 gramů mouky.",
+      "illustration": {
+        "static_path": "illustrations/alea_palacinky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-glistering-melon-2",
+      "prompt": "Kolik zlatavých kousků melounu dostane za 48 smaragdů?",
+      "correct_answer": "36",
+      "points": 1,
+      "story": "Stavitelka chce vařit lektvary léčení a potřebuje k nim zlatavé kousky melounu. Kupuje je od zkušeného farmáře ve vesnici za smaragdy a cena se nemění. Za 32 smaragdů dostane 24 zlatavých kousků melounu.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_meloun.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "bertie-beans-2",
+      "prompt": "Kolik srpců zaplatí Ron za 30 sáčků?",
+      "correct_answer": "40",
+      "points": 2,
+      "story": "Ron kupuje v Medovém ráji Bertíkovy fazolky tisíckrát jinak na oslavu pro celou nebelvírskou kolej. Všechny sáčky stojí stejně. 36 sáčků stojí 48 srpců.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_fazolky.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alea-motor-fuel-2",
+      "prompt": "Za kolik hodin plavby spotřebuje motor 50 litrů nafty?",
+      "correct_answer": "20",
+      "points": 1,
+      "story": "Je bezvětří, a tak Crucis pluje na motor. Motor spotřebuje každou hodinu stejně nafty. Za 8 hodin plavby spotřebuje motor 20 litrů nafty.",
+      "illustration": {
+        "static_path": "illustrations/alea_aivazovskij_klidne_more.jpg",
+        "credit": "Ivan Ajvazovskij: Klidné moře, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ruhige_See_by_Iwan_Aiwasowski,_1887.jpg"
+      }
+    },
+    {
+      "id": "alea-rowing-2",
+      "prompt": "Kolik metrů uvesluje Sammy za 24 minut?",
+      "correct_answer": "1600",
+      "points": 2,
+      "story": "Sammy vesluje v malém člunu od Crucis ke břehu. Vesluje stále stejným tempem. Za 30 minut uvesluje 2000 metrů.",
+      "illustration": {
+        "static_path": "illustrations/alea_homer_veslovani.jpg",
+        "credit": "Winslow Homer: Veslování domů, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Rowing_Home_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "id": "magic-potion-2",
+      "prompt": "Na kolik kotlů nápoje mu stačí 45 snítek jmelí?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Blíží se velká bitva s Římany a druid Panoramix vaří kouzelný nápoj pro celou vesnici i pro sousední galské kmeny. Na 24 kotlů nápoje potřebuje 60 snítek jmelí.",
+      "illustration": {
+        "static_path": "illustrations/kotlik.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "morgavsa-hiccup-potion-2",
+      "prompt": "Kolik lžic drceného kapradí dá na 24 litrů vody?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Morgavsa vaří v kotli lektvar proti škytavce. Na každý litr vody dává stejné množství drceného kapradí. Na 40 litrů vody dá 50 lžic drceného kapradí.",
+      "illustration": {
+        "static_path": "illustrations/kotlik.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-troy-weaving-2",
+      "prompt": "Za kolik dní utká 24 loktů plátna?",
+      "correct_answer": "16",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla ve starověké Tróji. Dívá se, jak tkadlena tká na stavu plátno. Každý den utká stejný kus. Za 28 dní utká 42 loktů plátna.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_tkalcovsky_stav.jpg",
+        "credit": "Řecká váza s tkadlenami (Metropolitní muzeum umění), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greekurnwithweavers_(cropped_to_warp-weighted_loom).jpg"
+      }
+    },
+    {
+      "id": "minecraft-bowls-2",
+      "prompt": "Kolik prken spotřebuje na 64 misek?",
+      "correct_answer": "48",
+      "points": 2,
+      "story": "Alex chystá pro celou vesnici polévku z červené řepy a potřebuje spoustu misek. Misky vyrábí z prken, vždy podle stejného receptu. Na 56 misek spotřebuje 42 prken.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_miska.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "charles-iv-wall-2",
+      "prompt": "Kolik sáhů hradby vyzdí za 12 dní?",
+      "correct_answer": "42",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla v době Karla IV. Dívá se, jak zedníci staví hradbu. Pracují stále stejně rychle. Za 28 dní vyzdí 98 sáhů hradby.",
+      "illustration": {
+        "static_path": "illustrations/karlstejn.jpg",
+        "credit": "Foto: Radomír Šalda, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karl%C5%A1tejn_in_winter.jpg"
+      }
+    },
+    {
+      "id": "minecraft-dried-kelp-fuel-2",
+      "prompt": "Na kolik kusů vytěženého železa jí vystačí 54 sušených chaluh v balících?",
+      "correct_answer": "120",
+      "points": 2,
+      "story": "Alex taví v peci vytěžené železo. Topí balíky sušených chaluh, které si sama slepila. V každém balíku je stejně chaluh a každý balík hoří stejně dlouho. 144 sušených chaluh v balících jí vystačí na 320 kusů vytěženého železa.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_balik_chaluh.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-ink-supply-2",
+      "prompt": "Na kolik svitků pergamenu jí stačí 12 lahviček inkoustu?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "Hermiona si dělá z každé hodiny podrobné zápisky. Na každý svitek pergamenu spotřebuje stejně inkoustu. 16 lahviček inkoustu jí stačí na 72 svitků pergamenu.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_inkoust.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-hussite-wagons-2",
+      "prompt": "Za kolik dní ujedou vozy 80 mil?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla mezi husity. Jejich vozy táhnou krajinou a každý den ujedou stejný kus cesty. Za 12 dní ujedou vozy 32 mil.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_husitsky_vuz.jpg",
+        "credit": "Foto: Ludek, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Husitsky_bojovy_vuz_replika.jpg"
+      }
+    },
+    {
+      "id": "morgavsa-night-candles-2",
+      "prompt": "Kolik hodin jí vydrží 24 svíček?",
+      "correct_answer": "64",
+      "points": 2,
+      "story": "Morgana se po nocích učí kouzla při svíčce. Všechny svíčky jsou stejné, hoří stejně dlouho a Morgana je zapaluje jednu po druhé. 30 svíček jí vydrží 80 hodin.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_svicka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "hp-chocolate-frogs-2",
+      "prompt": "Kolik čokoládových žabek koupí Harry za 80 svrčků?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Harry si v Bradavickém expresu kupuje u vozíku se sladkostmi čokoládové žabky. Všechny žabky stojí stejně. 18 čokoládových žabek stojí 60 svrčků.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_cokoladova_zabka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-planks-as-fuel-2",
+      "prompt": "Kolik bloků skla vyrobí, když spálí 36 dubových prken?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "Steve taví v peci písek na sklo. Uhlí mu došlo, a tak do pece přikládá dubová prkna. Každé prkno hoří stejně dlouho. Na 45 bloků skla spálí 30 dubových prken.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_pec.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-feast-firewood-2",
+      "prompt": "Kolik polen spálí oheň za 12 hodin?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "Na hostině se nad ohněm otáčí rožeň s pečení. Oheň hoří celou dobu stejně. Za 16 hodin spálí oheň 72 polen.",
+      "illustration": {
+        "static_path": "illustrations/asterix_ohniste.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-oak-fence-2",
+      "prompt": "Kolik dubových prken spotřebuje na 60 dílů plotu?",
+      "correct_answer": "80",
+      "points": 1,
+      "story": "Steve ohrazuje pastvinu pro ovce dubovým plotem. Díly plotu vyrábí na pracovním stole z dubových prken a tyček, vždy podle stejného receptu. Tyček má dost. Na 24 dílů plotu spotřebuje 32 dubových prken.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_recept_krumpace.jpg",
+        "credit": "Snímek ze hry Minetest: Perttu Ahola a vývojáři Minetestu, CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Minetest_crafting_menu_with_stone_pickaxe.png"
+      }
+    },
+    {
+      "id": "atlas-leonardo-paint-2",
+      "prompt": "Na kolik lžic prášku jí stačí 40 lžiček oleje?",
+      "correct_answer": "16",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v dílně Leonarda da Vinci. Pomáhá tam míchat modrou barvu z barevného prášku a lněného oleje, pokaždé ve stejném poměru. Na 24 lžic prášku dá 60 lžiček oleje.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_mona_lisa.jpg",
+        "credit": "Leonardo da Vinci: Mona Lisa, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+      }
+    },
+    {
+      "id": "inverse-dragon-fish-supply-2",
+      "prompt": "Na kolik dní vystačí stejná zásoba 3 dráčatům?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Čarodějnice mají ve sklepě zásobu ryb pro dračí mláďata. Každé dráče sežere každý den stejně. 2 dráčatům vystačí zásoba na 12 dní.",
+      "illustration": {
+        "static_path": "illustrations/morgavsa_drace.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-rope-price-2",
+      "prompt": "Kolik korun stojí 30 metrů lana?",
+      "correct_answer": "400",
+      "points": 1,
+      "story": "Patrik kupuje pevné lano na výpravu. Každý metr lana stojí stejně. 12 metrů lana stojí 160 korun.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_lano.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-gaulish-miles-2",
+      "prompt": "Kolik římských mil měří cesta dlouhá 28 galských mil?",
+      "correct_answer": "42",
+      "points": 2,
+      "story": "Galové měří cesty na galské míle, Římané na římské míle. Galská míle je delší. Cesta dlouhá 36 galských mil měří 54 římských mil.",
+      "illustration": {
+        "static_path": "illustrations/asterix_milnik.jpg",
+        "credit": "Foto: Pierre André Leclercq, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alise-Sainte-Reine_Replica_Roman_milestone_(miliarium).jpg"
+      }
+    },
+    {
+      "id": "hp-hogsmeade-walk-2",
+      "prompt": "Za kolik minut ujdou 2000 metrů?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Hermiona jde s kamarády z Bradavic na výlet do Prasinek. Jdou stále stejně rychle. Za 18 minut ujdou 1500 metrů.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_stademann_zimni_vesnice.jpg",
+        "credit": "Adolf Stademann: Radovánky na ledě, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adolf_Stademann_-_Eisvergn%C3%BCgen.jpg"
+      }
+    },
+    {
+      "id": "roman-palisade-2",
+      "prompt": "Kolik metrů palisády postaví za 30 dní?",
+      "correct_answer": "225",
+      "points": 2,
+      "story": "Římští legionáři staví kolem svého tábora palisádu. Pracují stále stejně rychle. Za 36 dní postaví 270 metrů palisády.",
+      "illustration": {
+        "static_path": "illustrations/rimsky_legionar.jpg",
+        "credit": "Foto: Tim Sheerman-Chase, CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roman_Legionary_Reenactor,_Butser_Roman_Villa.jpg"
+      }
+    },
+    {
+      "id": "alea-sail-repair-2",
+      "prompt": "Kolik centimetrů trhliny zašije Tess za 100 minut?",
+      "correct_answer": "240",
+      "points": 2,
+      "story": "Tess zašívá roztrženou plachtu. Šije stále stejně rychle. Za 80 minut zašije 192 centimetrů trhliny.",
+      "illustration": {
+        "static_path": "illustrations/plachetnice.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "alfa-cru-busking-2",
+      "prompt": "Za kolik hodin hraní vybere 150 eur?",
+      "correct_answer": "12",
+      "points": 1,
+      "story": "Alfa Cru hraje celé léto v přístavech na ulici a vybírá peníze do klobouku. Každou hodinu vybere stejně. Za 18 hodin hraní vybere 225 eur.",
+      "illustration": {
+        "static_path": "illustrations/alea_klobouk.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-bamboo-planks-2",
+      "prompt": "Kolik bambusových prken vyrobí, když spotřebuje 180 stonků bambusu?",
+      "correct_answer": "40",
+      "points": 1,
+      "story": "Alex staví v džungli bambusovou chatku. Stonky bambusu nejdřív spojí do bambusových bloků a z nich vyrobí bambusová prkna, vždy podle stejných receptů. Na 16 bambusových prken spotřebuje 72 stonků bambusu.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_bambus.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "inverse-atlas-masons-2",
+      "prompt": "Za kolik dní postaví stejnou hradbu 15 zedníků?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v době Karla IV. Zedníci tam staví hradbu a všichni pracují stejně rychle. 6 zedníků postaví hradbu za 20 dní.",
+      "illustration": {
+        "static_path": "illustrations/karlstejn.jpg",
+        "credit": "Foto: Radomír Šalda, CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Karl%C5%A1tejn_in_winter.jpg"
+      }
+    },
+    {
+      "id": "asterix-shield-weight-2",
+      "prompt": "Kolik štítů váží dohromady 120 kilogramů?",
+      "correct_answer": "16",
+      "points": 2,
+      "story": "Vesnický kovář kuje pro Galy štíty. Všechny štíty jsou stejně těžké. 28 štítů váží 210 kilogramů.",
+      "illustration": {
+        "static_path": "illustrations/asterix_stit.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-carpets-2",
+      "prompt": "Kolik bílých koberců vyrobí, když spotřebuje 24 bloků bílé vlny?",
+      "correct_answer": "36",
+      "points": 2,
+      "story": "Stavitelka pokrývá podlahu v novém domě bílými koberci. Koberce vyrábí z bílé vlny, vždy podle stejného receptu. Na 48 bílých koberců spotřebuje 32 bloků bílé vlny.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_koberce.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-egypt-nile-flood-2",
+      "prompt": "O kolik dlaní stoupne hladina za 18 dní?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla ve starém Egyptě v době záplav. Kněz měří na kamenných schodech, jak stoupá hladina Nilu. Voda stoupá každý den stejně. Za 30 dní stoupne hladina o 50 dlaní.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_nilometr.jpg",
+        "credit": "Foto: Olaf Tausch, CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Assuan_Elephantine_Nilometer_03.JPG"
+      }
+    },
+    {
+      "id": "alea-beach-cleanup-2",
+      "prompt": "Kolik kilogramů odpadků nasbírá posádka za 120 minut?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Posádka Alfa Cru uklízí pláž od plastů, které vyplavilo moře. Sbírá je stále stejným tempem. Za 160 minut nasbírá 24 kilogramů odpadků.",
+      "illustration": {
+        "static_path": "illustrations/alea_plasty_na_plazi.jpg",
+        "credit": "Foto: U.S. Fish and Wildlife Service, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beach_strewn_with_plastic_debris_(8080500982).jpg"
+      }
+    },
+    {
+      "id": "hp-mandrake-compost-2",
+      "prompt": "Na kolik květináčů jí stačí 100 kilogramů kompostu?",
+      "correct_answer": "60",
+      "points": 1,
+      "story": "Profesorka Prýtová přesazuje se žáky ve skleníku mandragory. Do každého květináče dává stejně kompostu. Na 45 květináčů potřebuje 75 kilogramů kompostu.",
+      "illustration": {
+        "static_path": "illustrations/harry_potter_mandragora.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-mesopotamia-tablets-2",
+      "prompt": "Kolik tabulek popíše písař za 12 hodin?",
+      "correct_answer": "30",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla ve staré Mezopotámii. Písař vyrývá rákosovým pisátkem znaky do hliněných tabulek a píše stále stejně rychle. Za 16 hodin popíše 40 tabulek.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_klinopisna_tabulka.jpg",
+        "credit": "Klínopisná tabulka (Metropolitní muzeum umění), volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_student_exercise_tablet_MET_DP360672.jpg"
+      }
+    },
+    {
+      "id": "atlas-stone-age-firewood-2",
+      "prompt": "Na kolik nocí stačí lovcům 105 náručí dřeva?",
+      "correct_answer": "30",
+      "points": 1,
+      "story": "Bára se s kouzelným atlasem ocitla v době kamenné. V tábořišti lovců hoří oheň, který nesmí vyhasnout. Každou noc spálí stejně dřeva. Na 12 nocí potřebují lovci 42 náručí dřeva.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_lascaux.jpg",
+        "credit": "Jeskynní malba v Lascaux, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+      }
+    },
+    {
+      "id": "hermione-potion-2",
+      "prompt": "Na kolik lahviček odvaru jí stačí 60 lístků máty?",
+      "correct_answer": "24",
+      "points": 1,
+      "story": "Hermiona vaří v hodině lektvarů povzbuzující odvar pro celou třídu. Na 16 lahviček odvaru potřebuje 40 lístků máty.",
+      "illustration": {
+        "static_path": "illustrations/teniers_alchymista.jpg",
+        "credit": "David Teniers ml.: Alchymista, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_de_Jonge_-_The_Alchemist_-_261_-_Mauritshuis.jpg"
+      }
+    },
+    {
+      "id": "tigers-rowing-boat-2",
+      "prompt": "Kolik metrů ujede na 28 záběrů?",
+      "correct_answer": "98",
+      "points": 2,
+      "story": "Patrik vesluje na loďce přes rybník k ostrůvku. Každým záběrem vesel popojede stejně daleko. Na 36 záběrů ujede 126 metrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_lodka.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "tigers-map-route-2",
+      "prompt": "Kolik centimetrů naměří na mapě, když mají ujet 45 kilometrů?",
+      "correct_answer": "18",
+      "points": 2,
+      "story": "Patrik plánuje na mapě cestu, kterou Tygři pojedou na kolech za novým případem. Mapa má všude stejné měřítko. Když na mapě naměří 24 centimetrů, ujedou ve skutečnosti 60 kilometrů.",
+      "illustration": {
+        "static_path": "illustrations/klub_tygru_mapa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-brewing-2",
+      "prompt": "Kolik lektvarů uvaří za 360 sekund?",
+      "correct_answer": "54",
+      "points": 2,
+      "story": "Stavitelka vaří na varném stojanu lektvary vidění ve tmě. Při každém vaření zaplní všechna místa na lahvičky a každé vaření trvá stejně dlouho. Za 320 sekund uvaří 48 lektvarů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_lektvar.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "asterix-feast-bread-2",
+      "prompt": "Kolik kilogramů mouky potřebují na 28 bochníků chleba?",
+      "correct_answer": "42",
+      "points": 2,
+      "story": "Galové pečou na hostinu chleba. Všechny bochníky jsou stejně velké. Na 40 bochníků chleba potřebují 60 kilogramů mouky.",
+      "illustration": {
+        "static_path": "illustrations/asterix_chleba.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "minecraft-lanterns-2",
+      "prompt": "Kolik luceren vyrobí, když spotřebuje 64 železných ingotů?",
+      "correct_answer": "72",
+      "points": 2,
+      "story": "Steve osvětluje vesnici lucernami. Železné ingoty rozdělí na nugety a z nugetů a loučí vyrábí lucerny, vždy podle stejných receptů. Loučí má dost. Na 90 luceren spotřebuje 80 železných ingotů.",
+      "illustration": {
+        "static_path": "illustrations/minecraft_lucerna.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "crucis-water-2",
+      "prompt": "Kolik litrů vody potřebuje posádka na 24 dní plavby?",
+      "correct_answer": "320",
+      "points": 2,
+      "story": "Sammy doplňuje na Crucis zásoby pitné vody. Posádka spotřebuje každý den stejně. Na 30 dní plavby potřebuje posádka 400 litrů vody.",
+      "illustration": {
+        "static_path": "illustrations/alea_kanystr.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "atlas-victorian-lamps-2",
+      "prompt": "Za kolik minut rozsvítí lampář 42 lamp?",
+      "correct_answer": "70",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla v Londýně za královny Viktorie. Večer sleduje lampáře, který rozsvěcí plynové lampy. Pracuje stále stejně rychle. Za 80 minut rozsvítí 48 lamp.",
+      "illustration": {
+        "static_path": "illustrations/kouzelny_atlas_plynova_lampa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    },
+    {
+      "id": "japan-tea-2",
+      "prompt": "Kolik lžiček čajových lístků dá na 18 konvic čaje?",
+      "correct_answer": "27",
+      "points": 2,
+      "story": "Bára se s kouzelným atlasem ocitla ve starém Japonsku. Pomáhá v čajovně připravovat čaj. Na 24 konvic čaje dá 36 lžiček čajových lístků.",
+      "illustration": {
+        "static_path": "illustrations/hokusai_fudzi.jpg",
+        "credit": "Kacušika Hokusai: Rudá Fudži, volné dílo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_published_by_Nishimuraya_Yohachi_(Eijud%C5%8D)_-_Fine_Wind,_Clear_Weather_(Gaif%C5%AB_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg"
+      }
+    },
+    {
+      "id": "asterix-thatched-roofs-2",
+      "prompt": "Na kolik chýší jim stačí 100 snopů slámy?",
+      "correct_answer": "8",
+      "points": 1,
+      "story": "Po bouřce opravují Galové střechy chýší. Všechny chýše jsou stejně velké. Na 20 chýší potřebují 250 snopů slámy.",
+      "illustration": {
+        "static_path": "illustrations/asterix_chyse.jpg",
+        "credit": "Foto: Tim Sheerman-Chase, CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Little_Woodbury_Iron_Age_Roundhouse_-_55402819477.jpg"
+      }
+    },
+    {
+      "id": "footprints-2",
+      "prompt": "Kolik kroků měří dohromady 36 metrů?",
+      "correct_answer": "48",
+      "points": 2,
+      "story": "Biggi měří stopy, které pachatel nechal v blátě. Všechny jeho kroky byly stejně dlouhé. 64 kroků měří dohromady 48 metrů.",
+      "illustration": {
+        "static_path": "illustrations/lupa.svg",
+        "credit": null,
+        "source_url": null
+      }
+    }
+  ]
+}

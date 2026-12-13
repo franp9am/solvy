@@ -1,0 +1,1056 @@
+{
+  "reward_pictures": [
+    {
+      "static_path": "illustrations/pocty_nejstarsi_tabulka.jpg",
+      "caption": "Písmo lidé nevymysleli kvůli básničkám, ale aby si zapsali, kdo komu dluží kolik ovcí.",
+      "credit": "G. A. Barton: kresba archaické mezopotámské tabulky, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Archaic_cuneiform_tablet_E.A._Hoffman.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_eukleides_papyrus.jpg",
+      "caption": "Kousek učebnice geometrie staré přes dva tisíce let. Žádná jiná učebnice nevydržela ve školách tak dlouho.",
+      "credit": "Papyrus Oxyrhynchus 29 s Eukleidovými Základy, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P._Oxy._I_29.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_archimedes.jpg",
+      "caption": "Archimédés prý na jeden objev přišel ve vaně. Vyskočil a běžel nahý městem s křikem „Heuréka!“, tedy „Mám to!“",
+      "credit": "Domenico Fetti: Archimédés (1620), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_pocitadlo.jpg",
+      "caption": "Na kuličkovém počítadle se počítá tisíce let. Kdo to s ním umí, sečte čísla dřív, než je ty naťukáš do kalkulačky.",
+      "credit": "Pearson Scott Foresman: počítadlo, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Abacus_(PSF).png"
+    },
+    {
+      "static_path": "illustrations/pocty_indicke_cislice.jpg",
+      "caption": "Takhle se v Indii měnily číslice. V prvním řádku je nula ještě tečka, v posledním už vypadá jako dnes. Bez ní se čísla jako 10 nebo 100 psala hodně složitě.",
+      "credit": "GurkhanofAsia: vývoj indických číslic (výřez), CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hindu_Numbers_Evolution.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_cinsky_trojuhelnik.jpg",
+      "caption": "V tomhle čínském trojúhelníku je každé číslo součtem dvou čísel nad sebou. Zkus si ho nakreslit, je to lehčí, než to vypadá.",
+      "credit": "Trojúhelník z čínské knihy z roku 1303, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yanghui_triangle.gif"
+    },
+    {
+      "static_path": "illustrations/pocty_kipu.jpg",
+      "caption": "Inkové neuměli psát, tak si čísla vázali na šňůrky. Vpravo vidíš, jak vypadal uzel pro čísla 1 až 9.",
+      "credit": "L. L. Locke: The Ancient Quipu (1923), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Ancient_Quipu_Plate_XXI.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_vrubovka.jpg",
+      "caption": "Dluhy se dřív zapisovaly zářezy do hůlky, které se říkalo vrubovka. Proto se dodnes říká, že má někdo u někoho vroubek.",
+      "credit": "Mistr Magdaléniny legendy: Portrét starce s vrubovkou, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Master_of_the_Legend_of_Magdalen_-_Portrait_of_an_Elderly_Man_Holding_a_Tally_Stick,_DO_4170.png"
+    },
+    {
+      "static_path": "illustrations/pocty_souboj_pocataru.jpg",
+      "caption": "Závod z roku 1503: jeden počítá s číslicemi na papíře, druhý postaru s žetony na desce. Hádej, kdo vyhrál, když dnes počítáme s číslicemi.",
+      "credit": "Gregor Reisch: Margarita philosophica (1508), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gregor_Reisch,_Margarita_Philosophica,_1508_(1230x1615).png"
+    },
+    {
+      "static_path": "illustrations/pocty_durer_magicky_ctverec.jpg",
+      "caption": "Kouzelný čtverec z roku 1514: ať sečteš kterýkoli řádek, sloupec nebo úhlopříčku, vždycky vyjde 34. Malíř do spodního řádku schoval i ten rok.",
+      "credit": "Albrecht Dürer: Melencolia I (1514, výřez), CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Melencolia_I_MET_DP820348.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_smenarnik.jpg",
+      "caption": "Směnárník váží mince a manželka mu kouká přes rameno, jestli se nespletl. Kdo se tehdy přepočítal, přišel o peníze.",
+      "credit": "Quentin Massys: Směnárník a jeho žena (1514), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_pascalina.jpg",
+      "caption": "Devatenáctiletý Blaise sestrojil počítací stroj z ozubených koleček, protože se už nemohl dívat, jak se táta dře s účty.",
+      "credit": "Pascalina, dobová rytina, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pascaline_-_top_view_and_mechanism.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_leibniz_stroj.jpg",
+      "caption": "Tenhle stroj z roku 1673 uměl i násobit a dělit. Jeho autor navíc vymyslel, jak počítat jen s nulami a jedničkami, a tak dnes počítají všechny počítače.",
+      "credit": "J. A. V. Turck: Leibnizův počítací stroj, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leibniz_Stepped_Reckoner.png"
+    },
+    {
+      "static_path": "illustrations/pocty_jacquard.jpg",
+      "caption": "Tenhle portrét není namalovaný, ale utkaný z hedvábí. Stroji říkalo, kterou nitku zvednout, 24 000 karet s dírkami, skoro jako program.",
+      "credit": "M. M. Carquillat: tkaný portrét J. M. Jacquarda (1839), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_la_m%C3%A9moire_de_J.M._Jacquard.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_babbage_stroj.jpg",
+      "caption": "Pan Babbage navrhl před 200 lety obrovský počítací stroj na kliku. Nikdy ho nedostavěl, došly mu peníze a úřadům trpělivost.",
+      "credit": "Dřevoryt podle kresby B. H. Babbage (1853), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Difference_engine_plate_1853.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_ada_lovelace.jpg",
+      "caption": "Ada napsala první počítačový program na světě už v roce 1843. Počítač, pro který ho psala, přitom ještě neexistoval.",
+      "credit": "Alfred Edward Chalon: Ada Lovelace (1840), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_gauss.jpg",
+      "caption": "Učitel chtěl mít klid, tak dal třídě sečíst čísla od 1 do 100. Malý Carl byl hned hotový: 1 + 100, 2 + 99… to je padesátkrát 101, tedy 5 050.",
+      "credit": "Christian Albrecht Jensen: Carl Friedrich Gauss (1840), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_pocitani_z_hlavy.jpg",
+      "caption": "Děti na obraze z roku 1895 počítají z hlavy příklad z tabule a tváří se u toho stejně nadšeně jako ty. Vyjde přesně 2.",
+      "credit": "Nikolaj Bogdanov-Belskij: Počítání z hlavy (1895), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BogdanovBelsky_UstnySchet.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_scitani_lidu.jpg",
+      "caption": "V Americe roku 1890 poprvé nechali spočítat všechny obyvatele stroje. Četly dírky v papírových kartičkách.",
+      "credit": "Scientific American (1890), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1890_Census_Hollerith_Electrical_Counting_Machines_Sci_Amer.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_colossus.jpg",
+      "caption": "Tenhle počítač za války luštil tajné německé zprávy. Byl tak tajný, že o něm jeho stavitelé nesměli nikomu říct ještě třicet let po válce.",
+      "credit": "Colossus, britská válečná fotografie, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colossus.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_eniac.jpg",
+      "caption": "Jeden z prvních počítačů vážil jako šest slonů a zabral celou tělocvičnu. Obyčejný mobil je dnes milionkrát rychlejší.",
+      "credit": "ENIAC, fotografie americké armády, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_prvni_bug.jpg",
+      "caption": "Chybám ve strojích se říkalo „bug“, tedy brouk, už dávno. V roce 1947 ale technici našli v počítači opravdovou můru, nalepili ji do sešitu a připsali: první skutečný brouk.",
+      "credit": "Deník počítače Mark II (1947), americké námořnictvo, volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_lidske_pocitace.jpg",
+      "caption": "Slovo computer dřív neznamenalo stroj, ale člověka. Tyhle paní celé dny počítaly na papíře to, co dnes telefon zvládne za vteřinu.",
+      "credit": "NACA (NASA), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Human_computers_-_Dryden.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_katherine_johnson.jpg",
+      "caption": "Katherine počítala v NASA dráhy raket tužkou na papíře. Astronaut odmítl odstartovat, dokud výpočet po počítači nezkontroluje ona.",
+      "credit": "NASA: Katherine Johnsonová (1966), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg"
+    },
+    {
+      "static_path": "illustrations/pocty_margaret_hamilton.jpg",
+      "caption": "Ten stoh papíru je program, který dovedl lidi na Měsíc. Margaret vedla tým, který ho napsal, a stoh je vysoký jako ona.",
+      "credit": "Margaret Hamiltonová s programem pro Apollo (1969), volné dílo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "division-before-subtraction-2",
+      "prompt": "84 : 6 − 2 · 5",
+      "correct_answer": "4",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "division-before-subtraction-1",
+      "prompt": "96 : 4 − 3 · 7",
+      "correct_answer": "3",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "one-more-group-2",
+      "prompt": "999 · 7 + 7",
+      "correct_answer": "7000",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "999 sedmiček a ještě jedna je 1 000 sedmiček."
+    },
+    {
+      "id": "division-and-bracket-2",
+      "prompt": "80 − 35 : 7 + 48 : (14 − 6)",
+      "correct_answer": "81",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "division-and-bracket-3",
+      "prompt": "56 + 27 : 3 − 40 : (2 + 6)",
+      "correct_answer": "60",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "division-and-bracket-1",
+      "prompt": "64 − 24 : 4 + 36 : (11 − 5)",
+      "correct_answer": "64",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "swapped-factors-cancel-2",
+      "prompt": "7 · 24 + 135 − 24 · 7",
+      "correct_answer": "135",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "7 · 24 a 24 · 7 je totéž, takže se odečtou a zbyde 135."
+    },
+    {
+      "id": "bracket-product-and-division-2",
+      "prompt": "9 + 12 · (15 − 8) − 24 : 4",
+      "correct_answer": "87",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "one-more-group-1",
+      "prompt": "99 · 8 + 8",
+      "correct_answer": "800",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "99 osmiček a ještě jedna je 100 osmiček."
+    },
+    {
+      "id": "factors-making-hundred-2",
+      "prompt": "25 · 39 · 4",
+      "correct_answer": "3900",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Nejdřív 25 · 4 = 100, pak už jen 39 · 100."
+    },
+    {
+      "id": "zero-product-2",
+      "prompt": "7 · 14 − 14 : 2 + 0 · 380 − 30",
+      "correct_answer": "61",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Nula krát cokoli je nula, takže 0 · 380 můžeš rovnou škrtnout."
+    },
+    {
+      "id": "bracket-product-and-division-3",
+      "prompt": "100 − 6 · (3 + 9) + 45 : 9",
+      "correct_answer": "33",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "bracket-product-and-division-1",
+      "prompt": "7 + 13 · (12 − 4) − 18 : 6",
+      "correct_answer": "108",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "zero-dividend-1",
+      "prompt": "0 : 6 + 6 · 12 − 12 : 6",
+      "correct_answer": "70",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Nula dělená čímkoli je nula, takže 0 : 6 můžeš rovnou škrtnout."
+    },
+    {
+      "id": "division-by-bracket-2",
+      "prompt": "360 − 240 : (4 + 4 · 5)",
+      "correct_answer": "350",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "division-by-bracket-3",
+      "prompt": "150 + 450 : (2 · 7 + 1)",
+      "correct_answer": "180",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "zero-product-1",
+      "prompt": "5 · 18 − 18 : 3 + 0 · 250 − 40",
+      "correct_answer": "44",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Nula krát cokoli je nula, takže 0 · 250 můžeš rovnou škrtnout."
+    },
+    {
+      "id": "same-addend-in-both-brackets-2",
+      "prompt": "(567 + 88) − (88 + 267)",
+      "correct_answer": "300",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "88 se přičte i odečte, takže stačí 567 − 267."
+    },
+    {
+      "id": "swapped-factors-cancel-1",
+      "prompt": "9 · 18 + 47 − 18 · 9",
+      "correct_answer": "47",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "9 · 18 a 18 · 9 je totéž, takže se odečtou a zbyde 47."
+    },
+    {
+      "id": "product-and-quotient-mixed-1",
+      "prompt": "96 − 3 · 22 + 54 : 3",
+      "correct_answer": "48",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "nested-brackets-2",
+      "prompt": "150 − [62 − (23 + 14)] − 25",
+      "correct_answer": "100",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "same-number-ten-times-2",
+      "prompt": "48 + 48 + 5 · 48 + 3 · 48",
+      "correct_answer": "480",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Dohromady je to 1 + 1 + 5 + 3 = 10 krát 48."
+    },
+    {
+      "id": "nested-brackets-3",
+      "prompt": "90 − [5 · (20 − 12) − 16]",
+      "correct_answer": "66",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "division-by-bracket-1",
+      "prompt": "420 − 180 : (3 + 3 · 4)",
+      "correct_answer": "408",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "two-quotients-and-bracket-2",
+      "prompt": "540 : 36 − (4 + 63 : 9)",
+      "correct_answer": "4",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "one-fewer-group-1",
+      "prompt": "101 · 36 − 36",
+      "correct_answer": "3600",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "101 krát 36 bez jedné 36 je 100 krát 36."
+    },
+    {
+      "id": "nested-brackets-1",
+      "prompt": "200 − [48 − (17 + 9)] − 48",
+      "correct_answer": "130",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "two-quotients-and-bracket-3",
+      "prompt": "325 : 13 + (50 − 96 : 4)",
+      "correct_answer": "51",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "quotient-minus-product-1",
+      "prompt": "1 000 : 8 − 5 · 25",
+      "correct_answer": "0",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "bracket-divided-by-bracket-2",
+      "prompt": "(17 · 4 − 8) : (45 : 3)",
+      "correct_answer": "4",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "multiply-and-divide-by-same-2",
+      "prompt": "48 · 250 : 48 − 150",
+      "correct_answer": "100",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Násobit 48 a hned dělit 48 se zruší, zbývá 250 − 150."
+    },
+    {
+      "id": "two-quotients-and-bracket-1",
+      "prompt": "420 : 28 − (9 + 48 : 8)",
+      "correct_answer": "0",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "difference-divided-1",
+      "prompt": "(1 304 − 692) : 9",
+      "correct_answer": "68",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "factors-making-hundred-1",
+      "prompt": "4 · 67 · 25",
+      "correct_answer": "6700",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Nejdřív 4 · 25 = 100, pak už jen 67 · 100."
+    },
+    {
+      "id": "same-number-hundred-times-1",
+      "prompt": "23 · 64 + 77 · 64",
+      "correct_answer": "6400",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "23 + 77 = 100, takže je to 100 krát 64."
+    },
+    {
+      "id": "difference-divided-2",
+      "prompt": "(2 115 − 867) : 12",
+      "correct_answer": "104",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "bracket-quotient-and-product-2",
+      "prompt": "(70 + 50 · 6) : 5 + 4 · 13 − 8",
+      "correct_answer": "118",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "bracket-quotient-and-product-1",
+      "prompt": "(90 + 30 · 8) : 6 + 3 · 14 − 9",
+      "correct_answer": "88",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "zero-product-in-divisor-2",
+      "prompt": "(4 · 156 − 24) : (25 · 318 · 0 + 30 : 5)",
+      "correct_answer": "100",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Součin s nulou je nula, takže ve druhé závorce zbyde jen 30 : 5."
+    },
+    {
+      "id": "bracket-quotient-and-product-3",
+      "prompt": "(140 − 4 · 20) : 3 + 7 · 11",
+      "correct_answer": "97",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "common-factor-2",
+      "prompt": "45 · 18 + 55 · 18 − 90 · 18",
+      "correct_answer": "180",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "45 + 55 − 90 = 10, takže je to 10 krát 18."
+    },
+    {
+      "id": "zero-product-in-divisor-1",
+      "prompt": "(3 · 214 − 22) : (12 · 135 · 0 + 20 : 4)",
+      "correct_answer": "124",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Součin s nulou je nula, takže ve druhé závorce zbyde jen 20 : 4."
+    },
+    {
+      "id": "bracket-divided-by-bracket-3",
+      "prompt": "(5 · 127 + 5) : (16 − 8 · 2 + 8)",
+      "correct_answer": "80",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "bracket-divided-by-bracket-4",
+      "prompt": "(735 + 165) : (72 : 4)",
+      "correct_answer": "50",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "same-addend-in-both-brackets-1",
+      "prompt": "(348 + 79) − (79 + 148)",
+      "correct_answer": "200",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "79 se přičte i odečte, takže stačí 348 − 148."
+    },
+    {
+      "id": "zero-bracket-1",
+      "prompt": "(53 − 53) · 487 + 487 : 487",
+      "correct_answer": "1",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "53 − 53 je nula a nula krát cokoli je nula. A 487 : 487 je 1."
+    },
+    {
+      "id": "bracket-divided-by-bracket-5",
+      "prompt": "(1 000 − 280) : (3 · 8)",
+      "correct_answer": "30",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "bracket-divided-by-bracket-6",
+      "prompt": "(625 − 25 · 9 + 400) : (125 : 5)",
+      "correct_answer": "32",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "common-factor-1",
+      "prompt": "65 · 14 + 35 · 14 − 60 · 14",
+      "correct_answer": "560",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "65 + 35 − 60 = 40, takže je to 40 krát 14."
+    },
+    {
+      "id": "three-quotients-1",
+      "prompt": "630 : 7 − 630 : 9 + 630 : 10",
+      "correct_answer": "83",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "numbers-around-three-hundred-1",
+      "prompt": "297 + 298 + 299 + 300 + 301 + 302 + 303",
+      "correct_answer": "2100",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Čísla jsou souměrně kolem 300, takže je to 7 krát 300."
+    },
+    {
+      "id": "bracket-divided-by-bracket-1",
+      "prompt": "(648 + 252) : (60 : 4)",
+      "correct_answer": "60",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "sum-divided-then-subtract-1",
+      "prompt": "(3 · 820 + 500) : 8 − 2",
+      "correct_answer": "368",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "same-number-ten-times-1",
+      "prompt": "37 + 6 · 37 + 37 + 2 · 37",
+      "correct_answer": "370",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Dohromady je to 1 + 6 + 1 + 2 = 10 krát 37."
+    },
+    {
+      "id": "common-factor-in-bracket-2",
+      "prompt": "(16 · 35 − 16 · 5) : 8 − 10",
+      "correct_answer": "50",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "V závorce je 16 krát (35 − 5), tedy 16 · 30."
+    },
+    {
+      "id": "sum-divided-then-subtract-2",
+      "prompt": "(4 · 650 + 280) : 12 − 40",
+      "correct_answer": "200",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "product-of-bracket-2",
+      "prompt": "540 + 20 · (90 + 4 · 30 − 60)",
+      "correct_answer": "3540",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "repeated-bracket-2",
+      "prompt": "(300 + 40 + 5) · 9 − (300 + 40 + 5) · 8",
+      "correct_answer": "345",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Devětkrát závorka minus osmkrát stejná závorka je ta závorka jednou."
+    },
+    {
+      "id": "common-factor-in-bracket-1",
+      "prompt": "(18 · 27 − 18 · 7) : 9 − 4",
+      "correct_answer": "36",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "V závorce je 18 krát (27 − 7), tedy 18 · 20."
+    },
+    {
+      "id": "product-of-bracket-3",
+      "prompt": "1 000 − 15 · (8 + 6 · 7 − 10)",
+      "correct_answer": "400",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "product-plus-bracket-quotient-2",
+      "prompt": "4 · 150 + (800 − 5 · 40) : (9 − 6 + 3)",
+      "correct_answer": "700",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "product-plus-bracket-quotient-3",
+      "prompt": "7 · 110 + (345 + 15 · 9) : (4 + 40 : 5)",
+      "correct_answer": "810",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "consecutive-numbers-average-1",
+      "prompt": "(476 + 477 + 478) : 3 − 440 : 8",
+      "correct_answer": "422",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Součet tří po sobě jdoucích čísel dělený třemi je to prostřední, tedy 477."
+    },
+    {
+      "id": "difference-of-brackets-1",
+      "prompt": "(10 · 100 − 64) − (120 − 7 · 12) : 4",
+      "correct_answer": "927",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "repeated-addend-1",
+      "prompt": "(315 + 315 + 315 + 315) : 4 − 315 : 9",
+      "correct_answer": "280",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Čtyřikrát 315 děleno čtyřmi je zase 315."
+    },
+    {
+      "id": "round-numbers-2",
+      "prompt": "8 000 : 400 − 360 : (30 · 6 − 6 · 20)",
+      "correct_answer": "14",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "nearly-equal-brackets-1",
+      "prompt": "(1 970 + 6 · 24) − (1 969 − 28 : 7)",
+      "correct_answer": "149",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "1 970 − 1 969 = 1, k tomu 6 · 24 = 144 a ještě 28 : 7 = 4."
+    },
+    {
+      "id": "round-numbers-3",
+      "prompt": "4 500 : 90 + 600 : (25 · 4 − 80)",
+      "correct_answer": "80",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "consecutive-numbers-average-2",
+      "prompt": "(598 + 600 + 602) : 3 − 600 : 5",
+      "correct_answer": "480",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Čísla 598, 600 a 602 jsou souměrně kolem 600, takže první část je 600."
+    },
+    {
+      "id": "multiply-and-divide-by-same-1",
+      "prompt": "36 · 125 : 36 + 75",
+      "correct_answer": "200",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Násobit 36 a hned dělit 36 se zruší, zbývá 125 + 75."
+    },
+    {
+      "id": "nested-division-2",
+      "prompt": "6 000 : [300 : (100 : 4)]",
+      "correct_answer": "500",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "nested-division-3",
+      "prompt": "7 200 : [480 : (160 : 8)]",
+      "correct_answer": "300",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "long-mixed-1",
+      "prompt": "250 − 30 + 24 : 6 − 3 · (5 + 2 · 4)",
+      "correct_answer": "185",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "product-of-bracket-1",
+      "prompt": "760 + 30 · (120 + 3 · 50 − 70)",
+      "correct_answer": "6760",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "multiply-and-divide-by-same-3",
+      "prompt": "17 · 365 : 365 + 83",
+      "correct_answer": "100",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Násobit 365 a hned dělit 365 se zruší, zbývá 17 + 83."
+    },
+    {
+      "id": "long-mixed-2",
+      "prompt": "86 : 2 + 9 − 12 : 1 + 4 · 5",
+      "correct_answer": "60",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "product-plus-bracket-quotient-1",
+      "prompt": "6 · 130 + (900 − 8 · 25) : (12 − 9 + 4)",
+      "correct_answer": "880",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "long-mixed-3",
+      "prompt": "500 − 2 000 : 50 + 0 : (240 − 40) + 15",
+      "correct_answer": "475",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "disguised-same-number-1",
+      "prompt": "6 · 91 + 8 · (81 + 10) − 4 · (101 − 10)",
+      "correct_answer": "910",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Obě závorky dají 91, takže je to 6 + 8 − 4 = 10 krát 91."
+    },
+    {
+      "id": "long-mixed-4",
+      "prompt": "(60 + 20 · 9) : 8 + 5 · (31 − 19) − 72 : 6",
+      "correct_answer": "78",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "repeated-bracket-1",
+      "prompt": "(250 + 30 + 4) · 7 − (250 + 30 + 4) · 6",
+      "correct_answer": "284",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Sedmkrát závorka minus šestkrát stejná závorka je ta závorka jednou."
+    },
+    {
+      "id": "long-mixed-5",
+      "prompt": "3 · (18 + 2 · 16) − (144 : 12 + 8) · 4",
+      "correct_answer": "70",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "long-mixed-6",
+      "prompt": "1 200 : (15 + 5 · 9) + 7 · (64 − 8 · 7) − 36",
+      "correct_answer": "40",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "round-numbers-1",
+      "prompt": "6 000 : 300 − 240 : (40 · 5 − 5 · 28)",
+      "correct_answer": "16",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "nearly-equal-brackets-2",
+      "prompt": "(2 480 + 9 · 12) − (2 479 − 36 : 4)",
+      "correct_answer": "118",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "2 480 − 2 479 = 1, k tomu 9 · 12 = 108 a ještě 36 : 4 = 9."
+    },
+    {
+      "id": "long-nested-brackets-1",
+      "prompt": "[96 − (28 + 4 · 6)] : 11 + 15 · 6",
+      "correct_answer": "94",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "long-mixed-7",
+      "prompt": "(432 : 18 + 6) · (50 − 4 · 12) − 45 : 15",
+      "correct_answer": "57",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "nested-division-1",
+      "prompt": "9 000 : [600 : (300 : 15)]",
+      "correct_answer": "300",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "common-factor-3",
+      "prompt": "84 · 25 − 44 · 25 + 40 · 75",
+      "correct_answer": "4000",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "84 − 44 = 40, takže je to 40 · 25 + 40 · 75, tedy 40 krát 100."
+    },
+    {
+      "id": "long-nested-brackets-2",
+      "prompt": "2 · [300 − (75 + 5 · 25)] + 640 : 16",
+      "correct_answer": "240",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "numbers-around-two-hundred-1",
+      "prompt": "198 + 199 + 200 + 201 + 202",
+      "correct_answer": "1000",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Čísla jsou souměrně kolem 200, takže je to 5 krát 200."
+    },
+    {
+      "id": "large-round-numbers-3",
+      "prompt": "4 · 1 500 − 825 − 45 · 40",
+      "correct_answer": "3375",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "disguised-same-number-2",
+      "prompt": "5 · (700 − 450) − (9 · 250 − 6 · 250)",
+      "correct_answer": "500",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Všude je 250: pětkrát minus (devětkrát minus šestkrát) je dvakrát 250."
+    },
+    {
+      "id": "large-round-numbers-4",
+      "prompt": "40 · 1 800 − 1 800 : 60 + 60",
+      "correct_answer": "72030",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "large-round-numbers-1",
+      "prompt": "3 · 1 400 − 675 − 75 · 30",
+      "correct_answer": "1275",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "large-round-numbers-5",
+      "prompt": "25 · 320 − 5 040 : 20 + 6 · 70",
+      "correct_answer": "8168",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "difference-divided-3",
+      "prompt": "(12 408 − 8 304) : 12",
+      "correct_answer": "342",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "factors-making-thousand-1",
+      "prompt": "8 · 47 · 125",
+      "correct_answer": "47000",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": "Nejdřív 8 · 125 = 1 000, pak už jen 47 · 1 000."
+    },
+    {
+      "id": "large-round-numbers-2",
+      "prompt": "30 · 1 200 − 1 200 : 30 + 30",
+      "correct_answer": "35990",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    },
+    {
+      "id": "difference-divided-4",
+      "prompt": "(20 150 − 9 650) : 25",
+      "correct_answer": "420",
+      "points": 1,
+      "story": null,
+      "illustration": null,
+      "shortcut": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{% if topic.is_practised_in_groups %}
+<nav class="group-steps" aria-label="Příklady ve skupině">
+  {% if group_progress.previous_group_exercises %}
+  <a class="group-jump" href="/topics/{{ topic.id }}/exercises/{{ group_progress.previous_group_exercises[0].id }}" aria-label="Předchozí skupina příkladů">«</a>
+  {% else %}
+  <span class="group-jump-placeholder"></span>
+  {% endif %}
+  {% for member in group_progress.exercises %}
+  <a href="/topics/{{ topic.id }}/exercises/{{ member.exercise.id }}"
+     class="group-step{% if member.is_solved %} solved-step{% endif %}{% if member.exercise.id == exercise.id %} current-step{% endif %}"
+     {% if member.exercise.id == exercise.id %}aria-current="step"{% endif %}>{{ member.number_in_group }}</a>
+  {% endfor %}
+  {% if group_progress.next_group_exercises %}
+  <a class="group-jump" href="/topics/{{ topic.id }}/exercises/{{ group_progress.next_group_exercises[0].id }}" aria-label="Další skupina příkladů">»</a>
+  {% else %}
+  <span class="group-jump-placeholder"></span>
+  {% endif %}
+</nav>
+{% else %}
+{% for member in group_progress.exercises if member.exercise.id == exercise.id %}
+<p class="exercise-position">Příklad {{ member.number_in_group }} z {{ group_progress.exercises|length }}</p>
+{% endfor %}
+{% endif %}

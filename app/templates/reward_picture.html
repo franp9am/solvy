@@ -1,0 +1,22 @@
+{% if group_progress.reward_picture %}
+<figure class="reward-picture">
+  {% if group_progress.is_complete %}
+  <div class="reward-picture-frame">
+    <img src="/static/{{ group_progress.reward_picture.static_path }}" alt="">
+  </div>
+  <figcaption>
+    <p class="reward-picture-caption">{{ group_progress.reward_picture.caption }}</p>
+    <a href="{{ group_progress.reward_picture.source_url }}">{{ group_progress.reward_picture.credit }}</a>
+  </figcaption>
+  {% else %}
+  <div class="reward-picture-frame">
+    <img class="blurred-reward-picture hidden-until-blurred"
+         src="/static/{{ group_progress.reward_picture.static_path }}"
+         data-exercise-count="{{ group_progress.exercises|length }}"
+         data-solved-exercise-count="{{ group_progress.solved_exercise_count }}"
+         alt="Zatím rozmazaný obrázek">
+  </div>
+  <script src="{{ static_url('blurred_reward_picture.js') }}"></script>
+  {% endif %}
+</figure>
+{% endif %}

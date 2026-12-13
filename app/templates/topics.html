@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+{% for subject, topics in topics_by_subject.items() %}
+<h2 class="subject-heading">{{ subject.value }}</h2>
+<div class="topic-list">
+  {% for topic in topics %}
+  <a class="topic-card" href="/topics/{{ topic.id }}/exercise">{{ topic.title }}</a>
+  {% endfor %}
+</div>
+{% endfor %}
+{% endblock %}

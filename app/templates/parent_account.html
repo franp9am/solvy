@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<p><a href="/progress">‹ Zpět na přehled</a></p>
+{% for entry in children_with_login_links %}
+<section class="child-overview">
+  <h1>{{ entry.child.name }}</h1>
+  <label class="login-link">Odkaz, kterým se {{ entry.child.name }} přihlašuje. Otevřete ho v prohlížeči dítěte a uložte do záložek.
+    <input value="{{ entry.login_link_url }}" readonly onfocus="this.select()">
+  </label>
+  <form method="post" action="/children/{{ entry.child.id }}/login-link" class="note-beside-button"
+        onsubmit="return confirm('Vytvořit nový odkaz? Starý přestane platit, přihlášené prohlížeče zůstanou přihlášené.')">
+    <button class="quiet-button">Nový odkaz</button>
+    <p class="form-note">Pro případ, že se odkaz dostal k někomu cizímu. Starý přestane platit.</p>
+  </form>
+</section>
+{% else %}
+<p>Zatím tu není žádné dítě.</p>
+{% endfor %}
+
+<details class="add-child" {% if child_name_fault or not children_with_login_links %}open{% endif %}>
+  <summary>Přidat dítě</summary>
+  {% if child_name_fault %}<p class="wrong">{{ child_name_fault }}</p>{% endif %}
+  <form method="post" action="/children" class="stacked-form">
+    <label>Jméno dítěte <input name="name" maxlength="64" required></label>
+    <button>Přidat</button>
+  </form>
+</details>
+
+<h2 class="subject-heading">Odhlášení</h2>
+<form method="post" action="/logout">
+  <button class="quiet-button">Odhlásit {{ parent.login }}</button>
+</form>
+{% endblock %}

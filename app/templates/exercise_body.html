@@ -1,0 +1,20 @@
+{% if exercise.illustration %}
+<figure class="illustration">
+  <img src="/static/{{ exercise.illustration.static_path }}" alt="">
+  {% if exercise.illustration.credit %}
+  <figcaption>
+    {% if exercise.illustration.source_url %}
+    <a href="{{ exercise.illustration.source_url }}">{{ exercise.illustration.credit }}</a>
+    {% else %}
+    {{ exercise.illustration.credit }}
+    {% endif %}
+  </figcaption>
+  {% endif %}
+</figure>
+{% endif %}
+{% if exercise.story %}
+<p class="exercise-story">{{ exercise.story }}</p>
+<p class="exercise-question">{{ exercise.prompt }}</p>
+{% else %}
+<p class="exercise-prompt">{{ exercise.prompt }}</p>
+{% endif %}

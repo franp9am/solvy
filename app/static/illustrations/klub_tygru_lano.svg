@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <path d="M150 128 C176 136 186 156 168 172 C156 182 138 178 132 166" fill="none" stroke="#2b2d42" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 128 C176 136 186 156 168 172 C156 182 138 178 132 166" fill="none" stroke="#e9c46a" stroke-width="8" stroke-linecap="round"/>
+  <path fill-rule="evenodd" d="M24 96 a76 56 0 1 0 152 0 a76 56 0 1 0 -152 0 Z M72 96 a28 16 0 1 0 56 0 a28 16 0 1 0 -56 0 Z" fill="#e9c46a" stroke="#2b2d42" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="100" cy="96" rx="60" ry="42" fill="none" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="100" cy="96" rx="44" ry="29" fill="none" stroke="#2b2d42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 60 l10 10 M66 46 l8 12 M100 41 l2 13 M134 46 l-6 12 M160 62 l-10 9 M40 132 l10 -10 M68 146 l6 -12 M100 151 l0 -13 M132 146 l-6 -12 M160 130 l-10 -9" fill="none" stroke="#b08968" stroke-width="3" stroke-linecap="round"/>
+</svg>

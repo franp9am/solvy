@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+{% for entry in children_with_progress %}
+<section class="child-overview">
+  <h1>{{ entry.child.name }} · ⭐ {{ entry.child.points }}</h1>
+  {% with progress_in_topics = entry.progress_in_topics %}{% include "topic_progress_table.html" %}{% endwith %}
+  <div class="note-beside-button">
+    <form method="post" action="/children/{{ entry.child.id }}/points/reset"
+          onsubmit="return confirm('Vynulovat body? Vyřešené příklady zůstanou vyřešené.')">
+      <button class="quiet-button" {% if entry.child.points == 0 %}disabled{% endif %}>Vynulovat body</button>
+    </form>
+    <p class="form-note">Když dítě dostane za body odměnu, vynulujte je a sbírá se znovu od nuly. Vyřešené příklady zůstanou vyřešené.</p>
+  </div>
+</section>
+{% else %}
+<p>Zatím tu není žádné dítě. <a href="/account">Přidejte ho ve svém účtu.</a></p>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,16 @@
+<table>
+  <thead>
+    <tr><th>Předmět</th><th>Téma</th><th>Vyřešeno</th><th>Správně</th><th>Špatně</th></tr>
+  </thead>
+  <tbody>
+    {% for topic_progress in progress_in_topics %}
+    <tr>
+      <td>{{ topic_progress.topic.subject.value }}</td>
+      <td>{{ topic_progress.topic.title }}</td>
+      <td>{{ topic_progress.solved_exercise_count }} z {{ topic_progress.topic.exercises|length }}</td>
+      <td>{{ topic_progress.correct_answer_count }}</td>
+      <td>{{ topic_progress.wrong_answer_count }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>

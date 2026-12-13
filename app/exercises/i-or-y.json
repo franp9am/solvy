@@ -1,0 +1,68 @@
+{
+  "exercises": [
+    {
+      "id": "word-bydlet",
+      "prompt": "b_dlet",
+      "correct_answer": "y",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-bic",
+      "prompt": "b_č",
+      "correct_answer": "i",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-mlyn",
+      "prompt": "ml_n",
+      "correct_answer": "ý",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-listek",
+      "prompt": "l_stek",
+      "correct_answer": "í",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-pytel",
+      "prompt": "p_tel",
+      "correct_answer": "y",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-syrovy",
+      "prompt": "s_rový",
+      "correct_answer": "y",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-vydra",
+      "prompt": "v_dra",
+      "correct_answer": "y",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    },
+    {
+      "id": "word-zima",
+      "prompt": "z_ma",
+      "correct_answer": "i",
+      "points": 1,
+      "story": null,
+      "illustration": null
+    }
+  ]
+}

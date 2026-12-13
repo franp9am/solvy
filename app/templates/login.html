@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Přihlášení rodiče</h1>
+{% if fault %}<p class="wrong">{{ fault }}</p>{% endif %}
+<form method="post" action="/login" class="stacked-form">
+  <label>Jméno <input name="login" autocomplete="username" autocapitalize="none" required autofocus></label>
+  <label>Heslo <input name="password" type="password" autocomplete="current-password" required></label>
+  <button>Přihlásit</button>
+</form>
+<p class="form-note">Nový účet rodiče se zakládá odkazem s pozvánkou.</p>
+<p class="form-note">Děti se přihlašují odkazem, který jim rodič vytvoří na své stránce.</p>
+{% endblock %}

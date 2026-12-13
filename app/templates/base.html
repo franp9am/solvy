@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solvy</title>
+  <link rel="stylesheet" href="{{ static_url('style.css') }}">
+</head>
+<body>
+  {% if child or parent %}
+  <header>
+    {% if topic %}<a class="back-to-topics" href="/">‹ {{ topic.title }}</a>{% endif %}
+    <div class="account">
+      {% if child %}<span class="points">⭐ {{ child.points }}</span>{% endif %}
+      {% if child %}
+      <a class="account-button" href="/my-progress" title="Můj přehled">
+        {% include "person_glyph.html" %}
+        {{ child.name }}
+      </a>
+      {% else %}
+      <a class="account-button" href="/account" title="Účet a děti">
+        {% include "person_glyph.html" %}
+        {{ parent.login }}
+      </a>
+      {% endif %}
+    </div>
+  </header>
+  {% endif %}
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

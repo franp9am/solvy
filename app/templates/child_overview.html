@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ child.name }} · ⭐ {{ child.points }}</h1>
+{% include "topic_progress_table.html" %}
+<p><a href="/topics">‹ Zpět na témata</a></p>
+
+<h2 class="subject-heading">Odhlášení</h2>
+<form method="post" action="/logout" class="note-beside-button">
+  <button class="quiet-button">Odhlásit</button>
+  <p class="form-note">Zpátky se dostaneš jen odkazem od rodiče.</p>
+</form>
+{% endblock %}
