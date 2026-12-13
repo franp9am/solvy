@@ -27,6 +27,15 @@ def test_every_exercise_of_topic_is_well_formed(topic):
             assert (STATIC_DIRECTORY / exercise.illustration.static_path).is_file(), exercise.id
 
 
+TOPICS_WITH_WHOLE_NUMBER_ANSWERS = [topic for topic in TOPICS if topic.answers_are_whole_numbers]
+
+
+@pytest.mark.parametrize("topic", TOPICS_WITH_WHOLE_NUMBER_ANSWERS, ids=lambda topic: topic.id)
+def test_every_answer_of_topic_with_digit_keyboard_can_be_typed_with_digits(topic):
+    for exercise in topic.exercises:
+        assert re.fullmatch(r"[0-9]+", exercise.correct_answer), exercise.id
+
+
 @pytest.mark.parametrize("topic", TOPICS, ids=lambda topic: topic.id)
 def test_every_reward_picture_of_topic_exists_and_has_caption_and_credit(topic):
     static_paths = [picture.static_path for picture in topic.reward_pictures]

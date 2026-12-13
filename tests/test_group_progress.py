@@ -17,7 +17,9 @@ def topic_with_one_full_group_with_picture_and_a_shorter_group() -> Topic:
         Exercise(id=f"exercise-{number}", prompt="1 + 1", correct_answer="2", points=1)
         for number in range(exercise_count)
     ]
-    return Topic("topic", Subject.MATH, "Topic", "číslo", exercises, reward_pictures=[PICTURE])
+    return Topic(
+        "topic", Subject.MATH, "Topic", "číslo", exercises, reward_pictures=[PICTURE], is_practised_in_groups=True
+    )
 
 
 def test_only_solved_exercises_of_the_group_are_counted():
@@ -68,7 +70,7 @@ def test_topic_practised_without_groups_is_one_group_of_all_exercises():
         Exercise(id=f"exercise-{number}", prompt="1 + 1", correct_answer="2", points=1)
         for number in range(EXERCISES_PER_GROUP + 2)
     ]
-    topic = Topic("topic", Subject.MATH, "Topic", "číslo", exercises, reward_pictures=[], is_practised_in_groups=False)
+    topic = Topic("topic", Subject.MATH, "Topic", "číslo", exercises, reward_pictures=[])
     progress = progress_in_group_of_exercise(topic, exercises[-1], solved_ids={exercises[0].id})
     assert [member.exercise for member in progress.exercises] == exercises
     assert progress.first_unsolved_exercise == exercises[1]

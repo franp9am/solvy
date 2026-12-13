@@ -16,7 +16,8 @@
   {% if exercise.construction %}
   {% include "construction_widget.html" %}
   {% else %}
-  <input name="answer" placeholder="{{ topic.answer_placeholder }}" autocomplete="off" autocapitalize="none" required autofocus>
+  <input name="answer" placeholder="{{ topic.answer_placeholder }}" autocomplete="off" autocapitalize="none" required data-answer-field
+         {% if topic.answers_are_whole_numbers %}inputmode="numeric" pattern="[0-9]*" title="Jen číslice"{% endif %}>
   {% endif %}
   <div class="answer-row">
     {% set previous_exercise = group_progress.exercise_before(exercise) %}
@@ -36,4 +37,5 @@
 </form>
 {% include "reward_picture.html" %}
 <script src="{{ static_url('exercise_navigation.js') }}"></script>
+<script src="{{ static_url('answer_field_focus.js') }}"></script>
 {% endblock %}

@@ -21,6 +21,12 @@ body {
   background: var(--page);
 }
 
+header,
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
 header {
   display: flex;
   align-items: center;
@@ -51,8 +57,6 @@ header form {
 }
 
 main {
-  max-width: 40rem;
-  margin: 0 auto;
   padding: 1.5rem;
 }
 
@@ -380,7 +384,8 @@ td {
   background: var(--surface);
 }
 
-main:has(.construction) {
+body:has(.construction) header,
+body:has(.construction) main {
   max-width: 62rem;
 }
 

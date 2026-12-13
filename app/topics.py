@@ -26,7 +26,8 @@ class Topic:
     answer_placeholder: str | None
     exercises: list[Exercise]
     reward_pictures: list[RewardPicture]
-    is_practised_in_groups: bool = True
+    is_practised_in_groups: bool = False
+    answers_are_whole_numbers: bool = False
 
     @property
     def group_size(self) -> int:
@@ -57,7 +58,8 @@ def load_topic(
     subject: Subject,
     title: str,
     answer_placeholder: str | None,
-    is_practised_in_groups: bool = True,
+    is_practised_in_groups: bool = False,
+    answers_are_whole_numbers: bool = False,
 ) -> Topic:
     topic_file = EXERCISE_DIRECTORY / f"{topic_id}.json"
     return Topic(
@@ -68,13 +70,23 @@ def load_topic(
         exercises=load_exercises(topic_file),
         reward_pictures=load_reward_pictures(topic_file),
         is_practised_in_groups=is_practised_in_groups,
+        answers_are_whole_numbers=answers_are_whole_numbers,
     )
 
 
 TOPICS = [
-    load_topic("proportionality", Subject.MATH, "Úměrnost", answer_placeholder="číslo"),
-    load_topic("arithmetic", Subject.MATH, "Počty", answer_placeholder="číslo"),
-    load_topic("construction", Subject.MATH, "Rýsování", answer_placeholder=None, is_practised_in_groups=False),
+    load_topic(
+        "proportionality", Subject.MATH, "Úměrnost", answer_placeholder="číslo", answers_are_whole_numbers=True
+    ),
+    load_topic(
+        "arithmetic",
+        Subject.MATH,
+        "Počty",
+        answer_placeholder="číslo",
+        is_practised_in_groups=True,
+        answers_are_whole_numbers=True,
+    ),
+    load_topic("construction", Subject.MATH, "Rýsování", answer_placeholder=None),
     load_topic("i-or-y", Subject.CZECH, "Vyjmenovaná slova", answer_placeholder="i, í, y nebo ý"),
 ]
 
